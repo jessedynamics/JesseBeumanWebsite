@@ -23,7 +23,7 @@ export default function SuguruPrivacyPage() {
           </p>
 
           <h1>Suguru Privacy Policy</h1>
-          <p className="meta">Last updated: 6 November 2026</p>
+          <p className="meta">Last updated: 8 November 2026</p>
 
           <p>
             Suguru is a puzzle game that works offline. This policy covers the Suguru app on Google Play,
@@ -56,10 +56,11 @@ export default function SuguruPrivacyPage() {
             prevent fraud, Google may collect:
           </p>
           <ul>
-            <li>your device&apos;s advertising ID</li>
+            <li>your device&apos;s advertising ID and app set ID</li>
             <li>your IP address, and the approximate location derived from it</li>
             <li>device information, such as the model, operating system and language</li>
             <li>how you interact with ads, such as views and taps</li>
+            <li>diagnostic data, such as crash logs and ad loading times</li>
           </ul>
           <p>
             This data goes directly to Google. We do not receive it, store it or combine it with anything.
@@ -72,8 +73,8 @@ export default function SuguruPrivacyPage() {
           <ul>
             <li>
               In the EEA, the UK and Switzerland, the app asks for your consent before it shows
-              personalised ads. You can change that choice at any time with the <strong>Privacy</strong> button on the
-              home screen.
+              personalised ads. You can change that choice at any time under{" "}
+              <strong>Settings → Privacy → Ad privacy choices</strong>.
             </li>
             <li>
               You can reset or delete your advertising ID, or opt out of personalised ads, in your
