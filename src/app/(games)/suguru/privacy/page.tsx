@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
-// Source text: C:\projecten\games\suguru\docs\06-privacy-policy.md (suguru repo). Change both together.
+// Source text: C:\Projects\games\suguru\docs\06-privacy-policy.md (suguru repo). Change both together.
 // The URL /suguru/privacy is in the Play Store listing and the app: never move it.
 
 export const metadata: Metadata = {

@@ -7,11 +7,11 @@ This version has breaking changes — APIs, conventions, and file structure may 
 # Content rules (owner, 2026-11-06)
 
 The site is the home of Jesse Beuman's games. The old portfolio lives under `/portfolio`.
-Same rule as AP-30 in `C:\projecten\games\docs\app-principles.md`.
+Same rule as AP-30 in `C:\Projects\games\docs\app-principles.md`.
 
 - **Never mention ads** anywhere on the site: no "ads only between puzzles", no remove-ads
   price, no "no ads" claim. The only exception is `/suguru/privacy`, which must keep its AdMob
-  disclosure word for word (source: `C:\projecten\games\suguru\docs\06-privacy-policy.md`).
+  disclosure word for word (source: `C:\Projects\games\suguru\docs\06-privacy-policy.md`).
 - **Never reveal how a game is made**: no tech stack, colour values, palettes, tools or
   process. Only advertise the games, explain the rules and features, and show the other games.
 - **Contact email only where required** (the privacy policy). No mailto links elsewhere.
