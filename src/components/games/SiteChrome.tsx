@@ -16,10 +16,10 @@ export function SiteHeader() {
         <nav className="site-nav" aria-label="Main">
           <Link href="/#games">Games</Link>
           <Link href="/suguru">Suguru</Link>
-          <Link className="hide-sm" href="/suguru/how-to-play">
-            How to play
+          <Link href="/train-tracks">Train Tracks</Link>
+          <Link className="hide-sm" href="/portfolio">
+            Who makes these?
           </Link>
-          <Link href="/portfolio">Who makes these?</Link>
         </nav>
       </div>
     </header>
@@ -33,7 +33,9 @@ export function SiteFooter() {
         <nav className="links" aria-label="Footer">
           <Link href="/suguru">Suguru</Link>
           <Link href="/suguru/how-to-play">How to play Suguru</Link>
-          <Link href="/suguru/privacy">Privacy policy</Link>
+          <Link href="/train-tracks">Train Tracks</Link>
+          <Link href="/suguru/privacy">Suguru privacy</Link>
+          <Link href="/train-tracks/privacy">Train Tracks privacy</Link>
         </nav>
         <p className="maker">
           Made in the Netherlands by <Link href="/portfolio">Jesse Beuman</Link>. © {new Date().getFullYear()}

@@ -6,7 +6,7 @@ import { RegionBreak } from "@/components/games/SiteChrome";
 import { games, SUGURU_STORES } from "@/data/games";
 
 const description =
-  "Number puzzles with one answer you can always reach by logic. Try a Suguru right here, and see what else is on the workbench.";
+  "Logic puzzles with one answer you can always reach by thinking it through. Try a Suguru right here, see Train Tracks coming soon, and check what else is on the workbench.";
 
 export const metadata: Metadata = {
   title: { absolute: "Jesse Beuman Games: Logic Puzzles for Phone and PC" },
@@ -25,7 +25,9 @@ const jsonLd = {
 };
 
 export default function GamesHome() {
-  const [suguru, ...others] = games;
+  const featured = games.filter((g) => g.status !== "workbench");
+  const workbench = games.filter((g) => g.status === "workbench");
+
   return (
     <>
       <script
@@ -38,8 +40,8 @@ export default function GamesHome() {
           <div className="hero-text">
             <h1>Puzzles you solve with your head, not with luck.</h1>
             <p className="lead">
-              Small number puzzles for your phone and PC. Every one has a single answer, and you can always
-              reach it by thinking it through.
+              Small logic puzzles for your phone and PC. Every one has a single answer, and you can always reach it by
+              thinking it through.
             </p>
             <div className="btns">
               <Link className="btn btn-main" href="/suguru">
@@ -59,12 +61,20 @@ export default function GamesHome() {
         <div className="wrap">
           <div className="games-head">
             <h2>The games</h2>
-            <p>One out soon, three more on the workbench. Each one is a puzzle you can finish on a bus ride.</p>
+            <p>Two coming soon, three more on the workbench. Each one is a puzzle you can finish on a bus ride.</p>
           </div>
-          <div className="games-grid">
-            <GameCard game={suguru} variant="main" />
-            {others.map((g, i) => (
-              <GameCard key={g.slug} game={g} variant={i === others.length - 1 ? "wide" : "wip"} />
+          <div className="games-featured">
+            {featured.map((g) => (
+              <GameCard key={g.slug} game={g} variant="featured" />
+            ))}
+          </div>
+          <div className="games-workbench-head">
+            <h3>On the workbench</h3>
+            <p>Earlier ideas being tested before they get their own app.</p>
+          </div>
+          <div className="games-workbench">
+            {workbench.map((g) => (
+              <GameCard key={g.slug} game={g} variant="wip" />
             ))}
           </div>
         </div>
@@ -78,8 +88,8 @@ export default function GamesHome() {
             <div>
               <h2>Made by one person</h2>
               <p>
-                I&apos;m Jesse, an engineer from the Netherlands. I make the puzzles I want to play myself: fair
-                ones you can pick up for five minutes or an hour.
+                I&apos;m Jesse, an engineer from the Netherlands. I make the puzzles I want to play myself: fair ones
+                you can pick up for five minutes or an hour.
               </p>
             </div>
             <Link className="btn btn-plain" href="/portfolio">

@@ -1,0 +1,1258 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About Jesse Beuman — Style Preview (Games Site Theme)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Bricolage+Grotesque:opsz,wdth,wght@12..96,90..100,600..800&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    /* =========================================================================
+       Jesse Beuman — Portfolio / About Me style preview
+       Mirrors the exact Linen + Region-Lines design system from the games site.
+       Standalone HTML: open directly in any browser to inspect.
+       ========================================================================= */
+    :root {
+      --paper: #f4f1ea;
+      --ink: #1d2733;
+      --quiet: #6b665c;
+      --line: #e3ddd0;
+      --line-strong: #c9c2b4;
+      --action: #1f3a5f;
+      --pen: #2a5db0;
+      --mark: #ffe58a;
+      --peer: #eef2f7;
+      --done: #cdeed8;
+      --card: #ffffff;
+      --display: "Bricolage Grotesque", system-ui, -apple-system, sans-serif;
+      --body: "Atkinson Hyperlegible Next", system-ui, -apple-system, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background: var(--paper);
+      color: var(--ink);
+      font: 18px/1.6 var(--body);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--action); text-decoration: underline; text-underline-offset: 3px; }
+    :focus-visible { outline: 3px solid var(--pen); outline-offset: 2px; }
+
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+    h1, h2, h3 { font-family: var(--display); line-height: 1.06; margin: 0; letter-spacing: -0.02em; }
+    h1 { font-weight: 800; font-size: clamp(42px, 6vw, 72px); font-stretch: 92%; }
+    h2 { font-weight: 700; font-size: clamp(30px, 3.8vw, 44px); font-stretch: 95%; }
+    h3 { font-weight: 700; font-size: 22px; }
+    p { margin: 0; }
+    section { padding: 56px 0; }
+    section[id] { scroll-margin-top: 84px; }
+    .quiet { color: var(--quiet); }
+
+    /* ---------- Preview notice bar ---------- */
+    .preview-bar {
+      background: var(--mark);
+      border-bottom: 2px solid var(--ink);
+      font-size: 14px;
+      padding: 8px 0;
+    }
+    .preview-bar .wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .preview-bar button {
+      background: var(--card);
+      border: 2px solid var(--ink);
+      border-radius: 5px;
+      padding: 3px 10px;
+      font: 600 13px/1.2 var(--body);
+      color: var(--ink);
+      cursor: pointer;
+    }
+
+    /* ---------- Header / Footer (identical chrome to games site) ---------- */
+    .site-header {
+      border-bottom: 3px solid var(--ink);
+      background: var(--paper);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+    .site-header .wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 70px;
+      gap: 16px;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font: 800 21px/1 var(--display);
+      font-stretch: 90%;
+      color: var(--ink);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .logo-mark {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      width: 30px;
+      height: 30px;
+      border: 3px solid var(--ink);
+      background: var(--card);
+      flex-shrink: 0;
+    }
+    .logo-mark span { border: 1px solid var(--line-strong); }
+    .logo-mark span:nth-child(4) { background: var(--mark); }
+
+    .site-nav { display: flex; gap: 24px; font-size: 16px; align-items: center; }
+    .site-nav a { color: var(--ink); text-decoration: none; white-space: nowrap; }
+    .site-nav a:hover, .site-nav a[aria-current="page"] { text-decoration: underline; }
+
+    .site-footer {
+      border-top: 3px solid var(--ink);
+      margin-top: 48px;
+      padding: 36px 0 52px;
+      font-size: 16px;
+    }
+    .site-footer .wrap {
+      display: flex;
+      justify-content: space-between;
+      gap: 28px;
+      flex-wrap: wrap;
+      align-items: start;
+    }
+    .site-footer .links { display: flex; gap: 22px; flex-wrap: wrap; }
+    .site-footer .links a { color: var(--ink); }
+    .site-footer .maker { color: var(--quiet); }
+
+    /* ---------- Buttons ---------- */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 13px 22px;
+      font: 600 16px/1 var(--body);
+      text-decoration: none;
+      border: 3px solid var(--ink);
+      border-radius: 6px;
+      cursor: pointer;
+      transition: transform .18s ease-out, box-shadow .18s ease-out;
+    }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 3px 0 var(--ink); }
+    .btn:active { transform: translateY(0); box-shadow: none; }
+    .btn-main { background: var(--action); color: #fff; border-color: var(--action); }
+    .btn-plain { background: var(--card); color: var(--ink); }
+    .btns { display: flex; gap: 12px; flex-wrap: wrap; }
+
+    /* ---------- Stepped RegionBreak divider ---------- */
+    .region-break { display: block; width: 100%; height: 28px; }
+    .region-break path { stroke: var(--ink); }
+
+    /* ---------- Hero ---------- */
+    .hero { padding: 60px 0 44px; }
+    .hero .wrap {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 48px;
+      align-items: start;
+    }
+    .hero-text { padding-top: 12px; }
+    .lead {
+      font-size: 21px;
+      color: var(--quiet);
+      max-width: 29em;
+      margin: 22px 0 30px;
+    }
+    .availability {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 6px 12px;
+      border: 2px solid var(--ink);
+      border-radius: 6px;
+      background: var(--card);
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+    .availability-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #2f7d4b;
+      border: 2px solid var(--ink);
+    }
+
+    /* Offset framed dossier card (mirrors the Suguru hero board shadow motif) */
+    .dossier {
+      background: var(--card);
+      border: 3px solid var(--ink);
+      border-radius: 6px;
+      margin-right: 14px;
+      box-shadow: 12px 12px 0 0 var(--mark), 12px 12px 0 3px var(--ink);
+      overflow: hidden;
+    }
+    .dossier-head {
+      padding: 16px 20px;
+      border-bottom: 3px solid var(--ink);
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      background: var(--peer);
+    }
+    .dossier-head strong { font: 700 18px var(--display); }
+    .dossier-head span { font-size: 14px; color: var(--quiet); }
+    .dossier-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+    .dossier-cell {
+      padding: 16px 18px;
+      border-bottom: 2px solid var(--ink);
+    }
+    .dossier-cell:nth-child(odd) { border-right: 2px solid var(--ink); }
+    .dossier-cell.full { grid-column: span 2; border-right: 0; border-bottom: 0; }
+    .dossier-label { font-size: 13px; color: var(--quiet); display: block; margin-bottom: 4px; }
+    .dossier-val { font: 700 17px/1.3 var(--display); color: var(--ink); }
+    .dossier-sub { font-size: 14px; color: var(--quiet); margin-top: 2px; }
+
+    /* ---------- About story + principles ---------- */
+    .story-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 48px;
+      align-items: start;
+    }
+    .story-copy p + p { margin-top: 16px; }
+    .story-copy h2 { margin-bottom: 20px; }
+
+    .principles {
+      border: 3px solid var(--ink);
+      border-radius: 6px;
+      background: var(--card);
+    }
+    .principle {
+      padding: 20px 22px;
+    }
+    .principle + .principle { border-top: 3px solid var(--ink); }
+    .principle strong {
+      font-family: var(--display);
+      font-size: 20px;
+      display: block;
+      margin-bottom: 4px;
+    }
+    .principle p { font-size: 16px; color: var(--quiet); }
+
+    /* ---------- Experience + Interactive Netherlands Map ---------- */
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin-bottom: 28px;
+    }
+    .section-head p { color: var(--quiet); max-width: 28em; }
+
+    .exp-layout {
+      display: grid;
+      grid-template-columns: 0.92fr 1.25fr;
+      gap: 36px;
+      align-items: start;
+    }
+    .map-card {
+      position: sticky;
+      top: 96px;
+      background: var(--card);
+      border: 3px solid var(--ink);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+    .map-stage {
+      background: var(--peer);
+      padding: 18px;
+      border-bottom: 3px solid var(--ink);
+      position: relative;
+    }
+    .nl-map {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 390px;
+    }
+    .nl-land {
+      fill: var(--paper);
+      stroke: var(--ink);
+      stroke-width: 2.5;
+      stroke-linejoin: round;
+    }
+    .nl-water-grid {
+      stroke: var(--line);
+      stroke-width: 1;
+    }
+    .nl-route {
+      fill: none;
+      stroke: var(--pen);
+      stroke-width: 2.5;
+      stroke-dasharray: 6 5;
+    }
+    .nl-radius {
+      fill: var(--mark);
+      fill-opacity: 0.35;
+      stroke: var(--ink);
+      stroke-width: 1.5;
+      stroke-dasharray: 4 3;
+      opacity: 0;
+      transition: opacity .25s ease;
+    }
+    .nl-radius.show { opacity: 1; }
+    .map-pin { cursor: pointer; }
+    .map-pin circle.outer {
+      fill: var(--card);
+      stroke: var(--ink);
+      stroke-width: 2.5;
+      transition: r .18s ease, fill .18s ease;
+    }
+    .map-pin.active circle.outer {
+      fill: var(--mark);
+      stroke-width: 3;
+    }
+    .map-pin circle.inner { fill: var(--ink); }
+    .map-pin.active circle.inner { fill: var(--action); }
+    .map-pin text {
+      font: 700 12px/1 var(--display);
+      fill: var(--ink);
+      paint-order: stroke;
+      stroke: var(--paper);
+      stroke-width: 3px;
+    }
+
+    .map-caption {
+      padding: 18px 20px;
+      background: var(--card);
+    }
+    .map-caption .loc-tag {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--pen);
+    }
+    .map-caption h3 { font-size: 20px; margin-top: 4px; }
+    .map-caption p { font-size: 15px; color: var(--quiet); margin-top: 4px; }
+
+    .timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .exp-item {
+      width: 100%;
+      text-align: left;
+      background: var(--card);
+      border: 3px solid var(--ink);
+      border-radius: 6px;
+      padding: 20px 22px;
+      cursor: pointer;
+      font: inherit;
+      color: var(--ink);
+      transition: transform .16s ease-out, box-shadow .16s ease-out, background-color .16s ease-out;
+    }
+    .exp-item:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 3px 0 var(--ink);
+    }
+    .exp-item.active {
+      background: #fffdf5;
+      box-shadow: 6px 6px 0 0 var(--mark), 6px 6px 0 3px var(--ink);
+    }
+    .exp-item.future {
+      border-style: solid;
+      border-width: 2px;
+      border-color: var(--line-strong);
+      background: transparent;
+    }
+    .exp-item.future.active {
+      border-width: 3px;
+      border-color: var(--ink);
+      background: var(--card);
+    }
+    .exp-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .exp-date {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--action);
+      white-space: nowrap;
+    }
+    .exp-org {
+      font-size: 15px;
+      color: var(--quiet);
+      margin: 4px 0 10px;
+    }
+    .exp-bullets {
+      margin: 0;
+      padding-left: 1.15em;
+      font-size: 16px;
+      color: #2b3542;
+    }
+    .exp-bullets li + li { margin-top: 4px; }
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .tag {
+      font-size: 13px;
+      font-weight: 600;
+      padding: 3px 9px;
+      border: 2px solid var(--line-strong);
+      border-radius: 4px;
+      background: var(--paper);
+      color: var(--ink);
+    }
+    .exp-item.active .tag { border-color: var(--ink); background: var(--card); }
+
+    /* ---------- Skills (puzzle-grid inspired blocks) ---------- */
+    .skills-wrap {
+      display: grid;
+      grid-template-columns: 1fr 1.45fr;
+      gap: 48px;
+      align-items: start;
+    }
+    .skills-board {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border: 3px solid var(--ink);
+      border-radius: 6px;
+      overflow: hidden;
+      background: var(--card);
+    }
+    .skill-cell {
+      padding: 18px 14px;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      transition: background-color .15s ease;
+    }
+    .skill-cell:nth-child(4n) { border-right: 0; }
+    .skill-cell:nth-last-child(-n+4) { border-bottom: 0; }
+    /* Thick region edges dividing Vision/AI, Engineering, and Systems */
+    .skill-cell.edge-left { border-left: 3px solid var(--ink); }
+    .skill-cell.edge-top { border-top: 3px solid var(--ink); }
+    .skill-cell:hover { background: var(--mark); }
+    .skill-cell strong { font-family: var(--display); font-size: 17px; }
+    .skill-cell span { font-size: 13px; color: var(--quiet); }
+
+    /* ---------- Selected Work ---------- */
+    .work-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 24px;
+    }
+    .work-card {
+      background: var(--card);
+      border: 3px solid var(--ink);
+      border-radius: 6px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform .18s ease-out, box-shadow .18s ease-out;
+    }
+    .work-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 4px 0 var(--ink);
+    }
+    .work-media {
+      aspect-ratio: 16 / 10;
+      border-bottom: 3px solid var(--ink);
+      background: var(--peer);
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .work-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .work-games-media {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+      padding: 24px;
+      background: var(--paper);
+    }
+    .work-games-media img {
+      width: 96px;
+      height: 96px;
+      border-radius: 20px;
+      border: 3px solid var(--ink);
+      object-fit: cover;
+    }
+    .work-body {
+      padding: 22px 24px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+    }
+    .work-kicker { font-size: 14px; font-weight: 600; color: var(--action); }
+    .work-body p { font-size: 16px; color: var(--quiet); }
+    .work-actions {
+      margin-top: auto;
+      padding-top: 12px;
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .link-btn {
+      background: none;
+      border: 0;
+      padding: 0;
+      font: 600 16px/1.2 var(--body);
+      color: var(--action);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      cursor: pointer;
+    }
+
+    /* ---------- Outside of work (photos) ---------- */
+    .hobbies-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .hobby-card {
+      background: var(--card);
+      border: 3px solid var(--ink);
+      border-radius: 6px;
+      overflow: hidden;
+      padding: 0;
+      text-align: left;
+      font: inherit;
+      color: var(--ink);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      transition: transform .18s ease-out, box-shadow .18s ease-out;
+    }
+    .hobby-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 4px 0 var(--ink);
+    }
+    .hobby-img {
+      aspect-ratio: 4 / 3;
+      width: 100%;
+      border-bottom: 3px solid var(--ink);
+      overflow: hidden;
+      background: var(--peer);
+    }
+    .hobby-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .hobby-text { padding: 16px 18px 20px; }
+    .hobby-text p { font-size: 15px; color: var(--quiet); margin-top: 4px; }
+
+    /* ---------- Contact strip ---------- */
+    .contact-strip {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 24px;
+      align-items: center;
+      border: 3px solid var(--ink);
+      border-radius: 6px;
+      padding: 28px;
+      background: var(--card);
+    }
+    .contact-strip p { color: var(--quiet); max-width: 36em; margin-top: 8px; }
+
+    /* ---------- Modal (Case Study / Photo Lightbox) ---------- */
+    dialog.modal {
+      border: 3px solid var(--ink);
+      border-radius: 8px;
+      background: var(--paper);
+      color: var(--ink);
+      padding: 0;
+      max-width: 720px;
+      width: calc(100% - 32px);
+      box-shadow: 10px 10px 0 0 var(--mark), 10px 10px 0 3px var(--ink);
+    }
+    dialog.modal::backdrop { background: rgba(29, 39, 51, 0.55); }
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding: 18px 22px;
+      border-bottom: 3px solid var(--ink);
+      background: var(--card);
+    }
+    .modal-close {
+      background: var(--card);
+      border: 2px solid var(--ink);
+      border-radius: 6px;
+      width: 38px;
+      height: 38px;
+      font: 700 20px/1 var(--body);
+      cursor: pointer;
+      color: var(--ink);
+    }
+    .modal-body { padding: 22px; }
+    .modal-body img {
+      width: 100%;
+      max-height: 55vh;
+      object-fit: contain;
+      border: 3px solid var(--ink);
+      border-radius: 4px;
+      background: var(--card);
+      display: block;
+    }
+    .modal-body h4 {
+      font: 700 17px var(--display);
+      margin: 18px 0 4px;
+    }
+    .modal-body p { font-size: 16px; color: #2b3542; }
+    .gallery-controls {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 12px;
+    }
+
+    @media (max-width: 900px) {
+      .hero .wrap, .story-grid, .exp-layout, .skills-wrap, .work-grid { grid-template-columns: 1fr; }
+      .map-card { position: static; }
+      .hobbies-grid { grid-template-columns: 1fr 1fr; }
+      .contact-strip { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 600px) {
+      .site-header .wrap { height: auto; flex-wrap: wrap; padding-top: 12px; padding-bottom: 10px; row-gap: 8px; }
+      .site-nav { gap: 16px; font-size: 15px; }
+      .skills-board { grid-template-columns: repeat(2, 1fr); }
+      .hobbies-grid { grid-template-columns: 1fr; }
+      .dossier { margin-right: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .btn, .exp-item, .work-card, .hobby-card { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-bar" id="previewBar">
+    <div class="wrap">
+      <span><strong>Style preview:</strong> Portfolio &amp; About Me styled to match the games site (dummy HTML — live <code>/portfolio</code> is unchanged).</span>
+      <button type="button" onclick="document.getElementById('previewBar').remove()">Hide bar</button>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="#top">
+        <span class="logo-mark" aria-hidden="true">
+          <span></span><span></span><span></span><span></span>
+        </span>
+        Jesse Beuman
+      </a>
+      <nav class="site-nav" aria-label="Portfolio sections">
+        <a href="#about" aria-current="page">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#work">Work</a>
+        <a href="#outside">Outside work</a>
+        <a href="#games-link">Games →</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-text">
+          <div class="availability">
+            <span class="availability-dot" aria-hidden="true"></span>
+            R&amp;D Vision Engineer · Netherlands
+          </div>
+          <h1>Hi, I’m Jesse Beuman.</h1>
+          <p class="lead">
+            Mechanical engineer by training, computer vision and automation engineer by trade.
+            By day I teach machines to see and handle produce on factory lines; in my spare time I build calm logic puzzle games.
+          </p>
+          <div class="btns">
+            <a class="btn btn-main" href="#experience">See my experience</a>
+            <a class="btn btn-plain" href="#work">Selected work</a>
+            <a class="btn btn-plain" href="https://linkedin.com/in/jessebeuman" target="_blank" rel="noreferrer">LinkedIn</a>
+          </div>
+        </div>
+
+        <aside class="dossier" aria-label="Quick summary">
+          <div class="dossier-head">
+            <strong>At a glance</strong>
+            <span>Brabant / Limburg, NL</span>
+          </div>
+          <div class="dossier-grid">
+            <div class="dossier-cell">
+              <span class="dossier-label">Current role</span>
+              <div class="dossier-val">R&amp;D Vision Engineer</div>
+              <div class="dossier-sub">Sormac · Venlo</div>
+            </div>
+            <div class="dossier-cell">
+              <span class="dossier-label">Degrees</span>
+              <div class="dossier-val">MSc &amp; BSc Mech. Eng.</div>
+              <div class="dossier-sub">TU Eindhoven · TU Delft</div>
+            </div>
+            <div class="dossier-cell">
+              <span class="dossier-label">Core focus</span>
+              <div class="dossier-val">Vision &amp; Automation</div>
+              <div class="dossier-sub">Halcon · Deep Learning · Robotics</div>
+            </div>
+            <div class="dossier-cell">
+              <span class="dossier-label">Side projects</span>
+              <div class="dossier-val">Logic puzzle games</div>
+              <div class="dossier-sub">Suguru · Train Tracks</div>
+            </div>
+            <div class="dossier-cell full">
+              <span class="dossier-label">What I enjoy most</span>
+              <div class="dossier-val">Turning messy physical problems into reliable software.</div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <svg class="region-break" viewBox="0 0 1200 28" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 4 H300 V24 H520 V4 H780 V24 H960 V4 H1200" fill="none" stroke-width="3" vector-effect="non-scaling-stroke" />
+    </svg>
+
+    <!-- About Me story + principles -->
+    <section id="about">
+      <div class="wrap story-grid">
+        <div class="story-copy">
+          <h2>About me</h2>
+          <p>
+            I started out in Mechanical Engineering at TU Delft because I wanted to understand how real machines move and behave.
+            During my Master’s in Dynamics and Control at TU Eindhoven, I wrote optimisation algorithms for a mobile robot arm handling consecutive pick-and-place tasks—and realised I liked the software side of hardware just as much as the mechanics.
+          </p>
+          <p>
+            At VinciTech in Eindhoven I moved straight into custom vision and robotics projects: defect detection, object localisation, sizing, kinematics, and adaptive robot path planning.
+            Now at Sormac in Venlo, I work on the PepperCorer Robotics line, applying deep learning and MVTec Halcon to classify and orient bell peppers at production speed, while automating the repetitive data work around it.
+          </p>
+          <p>
+            Outside factory automation, I spend evenings building small, fair logic puzzle games—the kind I want on my own phone—and keeping up with practical AI tooling.
+          </p>
+        </div>
+
+        <div class="principles" aria-label="Principles">
+          <div class="principle">
+            <strong>Precision</strong>
+            <p>Mechanical engineering teaches you that tolerances matter. I bring the same habit to vision pipelines and software structure.</p>
+          </div>
+          <div class="principle">
+            <strong>Practical automation</strong>
+            <p>If a team does the same manual step every day, there is usually a cleaner way to automate it and surface better data at the same time.</p>
+          </div>
+          <div class="principle">
+            <strong>Curiosity</strong>
+            <p>From deep learning models on factory lines to puzzle generators and web interfaces, I like testing new tools on real problems.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Timeline + Interactive Netherlands Map -->
+    <section id="experience">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Experience &amp; education</h2>
+          <p>Click any step—or any pin on the map—to see where each part of my work took place.</p>
+        </div>
+
+        <div class="exp-layout">
+          <div class="map-card">
+            <div class="map-stage">
+              <svg class="nl-map" viewBox="0 0 360 400" role="img" aria-label="Stylised map of the Netherlands showing Delft, Eindhoven, Venlo, and Asten">
+                <!-- Subtle grid lines -->
+                <g class="nl-water-grid">
+                  <line x1="0" y1="80" x2="360" y2="80" />
+                  <line x1="0" y1="160" x2="360" y2="160" />
+                  <line x1="0" y1="240" x2="360" y2="240" />
+                  <line x1="0" y1="320" x2="360" y2="320" />
+                  <line x1="90" y1="0" x2="90" y2="400" />
+                  <line x1="180" y1="0" x2="180" y2="400" />
+                  <line x1="270" y1="0" x2="270" y2="400" />
+                </g>
+
+                <!-- Clean geometric silhouette of the Netherlands -->
+                <path class="nl-land" d="
+                  M 142 36 L 178 28 L 228 32 L 284 48 L 306 72 L 296 122 L 282 152
+                  L 304 188 L 286 226 L 254 242 L 266 286 L 258 328 L 236 364
+                  L 216 354 L 224 316 L 208 292 L 154 294 L 112 284 L 74 282
+                  L 64 258 L 92 232 L 84 206 L 106 168 L 122 108 L 138 66 Z
+                " />
+
+                <!-- 30-min radius around Asten (shown for the last stop) -->
+                <circle id="astenRadius" class="nl-radius" cx="218" cy="272" r="42" />
+
+                <!-- Route line connecting Delft -> Eindhoven -> Venlo -> Asten -->
+                <path class="nl-route" d="M 116 208 Q 160 250 194 268 T 250 274 L 218 272" />
+
+                <!-- Interactive pins -->
+                <g class="map-pin active" data-loc="delft" transform="translate(116, 208)" tabindex="0" role="button" aria-label="Delft">
+                  <circle class="outer" r="10" />
+                  <circle class="inner" r="4" />
+                  <text x="-12" y="-15" text-anchor="end">Delft</text>
+                </g>
+                <g class="map-pin" data-loc="eindhoven" transform="translate(194, 268)" tabindex="0" role="button" aria-label="Eindhoven">
+                  <circle class="outer" r="10" />
+                  <circle class="inner" r="4" />
+                  <text x="-12" y="24" text-anchor="end">Eindhoven</text>
+                </g>
+                <g class="map-pin" data-loc="venlo" transform="translate(250, 274)" tabindex="0" role="button" aria-label="Venlo">
+                  <circle class="outer" r="10" />
+                  <circle class="inner" r="4" />
+                  <text x="14" y="5" text-anchor="start">Venlo</text>
+                </g>
+                <g class="map-pin" data-loc="asten" transform="translate(218, 272)" tabindex="0" role="button" aria-label="Asten area">
+                  <circle class="outer" r="10" />
+                  <circle class="inner" r="4" />
+                  <text x="8" y="-16" text-anchor="start">Asten (~30 min)</text>
+                </g>
+              </svg>
+            </div>
+            <div class="map-caption" id="mapCaption">
+              <span class="loc-tag">Delft, Netherlands</span>
+              <h3>TU Delft</h3>
+              <p>BSc Mechanical Engineering &amp; Collegerama Operator (2012 – 2016)</p>
+            </div>
+          </div>
+
+          <div class="timeline" id="timeline">
+            <button type="button" class="exp-item active" data-index="0" data-loc="delft" data-org="TU Delft" data-summary="BSc Mechanical Engineering (Sep 2012 – Jul 2016)">
+              <div class="exp-top">
+                <h3>BSc Mechanical Engineering</h3>
+                <span class="exp-date">Sep 2012 – Jul 2016</span>
+              </div>
+              <div class="exp-org">TU Delft · Delft, Netherlands</div>
+              <ul class="exp-bullets">
+                <li>Bachelor thesis: performance of clingfish-inspired suction cups on rough surfaces.</li>
+              </ul>
+              <div class="tags">
+                <span class="tag">Mechanical Engineering</span>
+                <span class="tag">Research</span>
+              </div>
+            </button>
+
+            <button type="button" class="exp-item" data-index="1" data-loc="delft" data-org="TU Delft · Collegerama" data-summary="Collegerama Operator alongside BSc studies (Oct 2013 – Jul 2016)">
+              <div class="exp-top">
+                <h3>Collegerama Operator</h3>
+                <span class="exp-date">Oct 2013 – Jul 2016</span>
+              </div>
+              <div class="exp-org">TU Delft · Delft, Netherlands</div>
+              <ul class="exp-bullets">
+                <li>Recorded Bachelor and Master lectures across faculties.</li>
+                <li>Assisted lecturers and supervised lecture halls.</li>
+              </ul>
+              <div class="tags">
+                <span class="tag">Video Production</span>
+                <span class="tag">Technical Support</span>
+              </div>
+            </button>
+
+            <button type="button" class="exp-item" data-index="2" data-loc="eindhoven" data-org="TU Eindhoven" data-summary="MSc Mechanical Engineering – Dynamics &amp; Control (Sep 2016 – Oct 2020)">
+              <div class="exp-top">
+                <h3>MSc Mechanical Engineering — Dynamics &amp; Control</h3>
+                <span class="exp-date">Sep 2016 – Oct 2020</span>
+              </div>
+              <div class="exp-org">TU Eindhoven · Eindhoven, Netherlands</div>
+              <ul class="exp-bullets">
+                <li>Focus on dynamics, control, manufacturing engineering, optimisation and kinematics.</li>
+                <li>Master thesis: optimisation of a mobile manipulator for consecutive pick-and-place tasks.</li>
+              </ul>
+              <div class="tags">
+                <span class="tag">Dynamics</span>
+                <span class="tag">Control</span>
+                <span class="tag">Optimisation</span>
+                <span class="tag">Robotics</span>
+              </div>
+            </button>
+
+            <button type="button" class="exp-item" data-index="3" data-loc="eindhoven" data-org="VinciTech" data-summary="Prototype / Vision Engineer (Oct 2020 – Apr 2024)">
+              <div class="exp-top">
+                <h3>Prototype / Vision Engineer</h3>
+                <span class="exp-date">Oct 2020 – Apr 2024</span>
+              </div>
+              <div class="exp-org">VinciTech · Eindhoven, Netherlands</div>
+              <ul class="exp-bullets">
+                <li>Built customer-specific computer vision and robotics systems.</li>
+                <li>Defect detection, sizing, object localisation, robot path planning, kinematics and adaptive pick-and-place.</li>
+              </ul>
+              <div class="tags">
+                <span class="tag">Python</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Linux</span>
+                <span class="tag">Robotics</span>
+                <span class="tag">Project Planning</span>
+              </div>
+            </button>
+
+            <button type="button" class="exp-item" data-index="4" data-loc="venlo" data-org="Sormac" data-summary="R&amp;D Vision Engineer — PepperCorer Robotics (Apr 2024 – Present)">
+              <div class="exp-top">
+                <h3>R&amp;D Vision Engineer</h3>
+                <span class="exp-date">Apr 2024 – Present</span>
+              </div>
+              <div class="exp-org">Sormac · Venlo, Netherlands</div>
+              <ul class="exp-bullets">
+                <li>Automatic processing of bell peppers from bulk to end product on the PepperCorer Robotics (PCR) machine.</li>
+                <li>Deep learning models for vegetable recognition, classification and orientation.</li>
+                <li>Automated repetitive daily tasks to cut manual work and gain insight from production data.</li>
+              </ul>
+              <div class="tags">
+                <span class="tag">MVTec Halcon</span>
+                <span class="tag">Deep Learning</span>
+                <span class="tag">Python</span>
+                <span class="tag">C#</span>
+              </div>
+            </button>
+
+            <button type="button" class="exp-item future" data-index="5" data-loc="asten" data-org="Next step" data-summary="R&amp;D Software / Vision / Automation within ~30 minutes of Asten">
+              <div class="exp-top">
+                <h3>R&amp;D Software Engineer?</h3>
+                <span class="exp-date">When the time is right</span>
+              </div>
+              <div class="exp-org">Within ~30 minutes of Asten, Netherlands</div>
+              <ul class="exp-bullets">
+                <li>Always open to a good conversation around automation, AI, software and vision.</li>
+              </ul>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <svg class="region-break" viewBox="0 0 1200 28" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 24 H180 V4 H460 V24 H700 V4 H1020 V24 H1200" fill="none" stroke-width="3" vector-effect="non-scaling-stroke" />
+    </svg>
+
+    <!-- Tools & Skills -->
+    <section>
+      <div class="wrap skills-wrap">
+        <div>
+          <h2>Tools &amp; skills</h2>
+          <p class="quiet" style="margin-top: 12px;">
+            The stack I reach for daily across machine vision, robotics and software. Framed like a puzzle grid—because habits stick.
+          </p>
+        </div>
+
+        <div class="skills-board" aria-label="Skills">
+          <div class="skill-cell"><strong>MVTec Halcon</strong><span>Industrial vision</span></div>
+          <div class="skill-cell"><strong>Computer Vision</strong><span>Detection &amp; pose</span></div>
+          <div class="skill-cell edge-left"><strong>Deep Learning</strong><span>Classification</span></div>
+          <div class="skill-cell"><strong>Robotics</strong><span>Kinematics &amp; paths</span></div>
+          <div class="skill-cell edge-top"><strong>Python</strong><span>ML &amp; automation</span></div>
+          <div class="skill-cell edge-top"><strong>C#</strong><span>Vision pipelines</span></div>
+          <div class="skill-cell edge-left edge-top"><strong>JavaScript</strong><span>Web &amp; apps</span></div>
+          <div class="skill-cell edge-top"><strong>Linux</strong><span>Deployment</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Work -->
+    <section id="work">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Selected work</h2>
+          <p>Industrial vision systems at work, and small puzzle games built on the side.</p>
+        </div>
+
+        <div class="work-grid">
+          <article class="work-card">
+            <div class="work-media">
+              <img src="public/images/PCR.png" alt="Sormac PepperCorer Robotics machine" />
+            </div>
+            <div class="work-body">
+              <span class="work-kicker">Machine vision · Sormac</span>
+              <h3>PepperCorer Robotics (PCR)</h3>
+              <p>
+                High-speed vision pipeline that classifies and orients bell peppers automatically from bulk feed to finished product.
+              </p>
+              <div class="tags">
+                <span class="tag">MVTec Halcon</span>
+                <span class="tag">C#</span>
+                <span class="tag">Deep Learning</span>
+                <span class="tag">Python</span>
+              </div>
+              <div class="work-actions">
+                <button type="button" class="link-btn" onclick="openCaseStudy('pcr')">Read details</button>
+                <a href="https://sormac.com/nl-nl/machines/peppercorer-robotic-pcr" target="_blank" rel="noreferrer">Machine page ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-card" id="games-link">
+            <div class="work-media work-games-media">
+              <img src="public/images/suguru-icon.png" alt="Suguru app icon" />
+              <img src="public/images/train-tracks-icon.png" alt="Train Tracks app icon" />
+            </div>
+            <div class="work-body">
+              <span class="work-kicker">Side projects · Logic puzzles</span>
+              <h3>Jesse Beuman Games</h3>
+              <p>
+                Offline logic puzzle games for phone and PC—starting with Suguru and Train Tracks. Every puzzle has one answer you can reach by logic alone.
+              </p>
+              <div class="tags">
+                <span class="tag">Suguru</span>
+                <span class="tag">Train Tracks</span>
+                <span class="tag">Coming soon</span>
+              </div>
+              <div class="work-actions">
+                <a href="https://jessebeuman.com">Visit the games site →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Outside of work -->
+    <section id="outside">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Outside of work</h2>
+          <p>When I step away from screens, I am usually on a trail, on a bike, or on two wheels with an engine.</p>
+        </div>
+
+        <div class="hobbies-grid">
+          <button type="button" class="hobby-card" onclick="openGallery('hiking')">
+            <div class="hobby-img">
+              <img src="public/images/hiking.jpeg" alt="Hiking outdoors" />
+            </div>
+            <div class="hobby-text">
+              <h3>Hiking &amp; outdoors</h3>
+              <p>Disconnecting from screens and spending weekends out on trails.</p>
+            </div>
+          </button>
+
+          <button type="button" class="hobby-card" onclick="openGallery('cycling')">
+            <div class="hobby-img">
+              <img src="public/images/fiets.jpeg" alt="Cycling" />
+            </div>
+            <div class="hobby-text">
+              <h3>Cycling</h3>
+              <p>Clearing my head and stretching the legs.</p>
+            </div>
+          </button>
+
+          <button type="button" class="hobby-card" onclick="openGallery('motorcycle')">
+            <div class="hobby-img">
+              <img src="public/images/motor1.jpeg" alt="Motorcycle ride" />
+            </div>
+            <div class="hobby-text">
+              <h3>Motorcycle rides</h3>
+              <p>For when a bicycle just isn’t fast enough. (2 photos)</p>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <svg class="region-break" viewBox="0 0 1200 28" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 4 H300 V24 H520 V4 H780 V24 H960 V4 H1200" fill="none" stroke-width="3" vector-effect="non-scaling-stroke" />
+    </svg>
+
+    <!-- Contact strip -->
+    <section>
+      <div class="wrap">
+        <div class="contact-strip">
+          <div>
+            <h2>Want to get in touch?</h2>
+            <p>
+              Whether it’s about computer vision, robotics automation, or one of the puzzle games, the best place to reach me is LinkedIn.
+            </p>
+          </div>
+          <div class="btns">
+            <a class="btn btn-main" href="https://linkedin.com/in/jessebeuman" target="_blank" rel="noreferrer">Connect on LinkedIn</a>
+            <a class="btn btn-plain" href="#top">Back to top</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav class="links" aria-label="Footer">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#work">Work</a>
+        <a href="#outside">Outside work</a>
+        <a href="https://jessebeuman.com">Games</a>
+      </nav>
+      <p class="maker">Made in the Netherlands by Jesse Beuman. © 2026</p>
+    </div>
+  </footer>
+
+  <!-- Shared Modal for Case Study & Photo Gallery -->
+  <dialog class="modal" id="modal">
+    <div class="modal-head">
+      <h3 id="modalTitle">Details</h3>
+      <button type="button" class="modal-close" aria-label="Close" onclick="document.getElementById('modal').close()">✕</button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </dialog>
+
+  <script>
+    // ---- Interactive Experience Timeline + Netherlands Map ----
+    const items = [...document.querySelectorAll('.exp-item')];
+    const pins = [...document.querySelectorAll('.map-pin')];
+    const caption = document.getElementById('mapCaption');
+    const astenRadius = document.getElementById('astenRadius');
+
+    const LOC_LABELS = {
+      delft: 'Delft, Netherlands',
+      eindhoven: 'Eindhoven, Netherlands',
+      venlo: 'Venlo, Netherlands',
+      asten: '~30 min from Asten, Netherlands',
+    };
+
+    function selectStop(index) {
+      const item = items[index];
+      if (!item) return;
+      items.forEach((el, i) => el.classList.toggle('active', i === index));
+      const loc = item.dataset.loc;
+      pins.forEach(p => p.classList.toggle('active', p.dataset.loc === loc));
+      astenRadius.classList.toggle('show', loc === 'asten');
+      caption.innerHTML = `
+        <span class="loc-tag">${LOC_LABELS[loc]}</span>
+        <h3>${item.dataset.org}</h3>
+        <p>${item.dataset.summary}</p>
+      `;
+    }
+
+    items.forEach((item, i) => {
+      item.addEventListener('click', () => selectStop(i));
+    });
+
+    pins.forEach(pin => {
+      const activate = () => {
+        const loc = pin.dataset.loc;
+        // Pick the most recent experience item at this location
+        const matching = items.map((el, idx) => ({ el, idx })).filter(x => x.el.dataset.loc === loc);
+        if (matching.length) {
+          const target = matching[matching.length - 1];
+          selectStop(target.idx);
+          target.el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+      };
+      pin.addEventListener('click', activate);
+      pin.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); activate(); }
+      });
+    });
+
+    // ---- Modal helpers (case study + photo gallery) ----
+    const modal = document.getElementById('modal');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalBody = document.getElementById('modalBody');
+
+    function openCaseStudy(id) {
+      if (id === 'pcr') {
+        modalTitle.textContent = 'PepperCorer Robotics (PCR)';
+        modalBody.innerHTML = `
+          <img src="public/images/PCR.png" alt="PepperCorer Robotics" />
+          <h4>The problem</h4>
+          <p>Processing bell peppers from bulk to finished product by hand is repetitive and labour-intensive. Automating it requires determining each pepper’s orientation accurately at line speed without bruising the produce.</p>
+          <h4>What I built</h4>
+          <p>A machine vision pipeline in C# and MVTec Halcon that takes high-speed camera frames and runs deep learning models to detect, classify, and compute the orientation of every pepper moving down the line.</p>
+          <h4>Result</h4>
+          <p>The PCR machine automates pepper coring and sorting reliably in production, cutting manual handling substantially.</p>
+        `;
+      }
+      modal.showModal();
+    }
+
+    const GALLERIES = {
+      hiking: {
+        title: 'Hiking & outdoors',
+        desc: 'Disconnecting from screens and spending weekends out on trails.',
+        photos: ['public/images/hiking.jpeg'],
+      },
+      cycling: {
+        title: 'Cycling',
+        desc: 'Clearing my head and stretching the legs.',
+        photos: ['public/images/fiets.jpeg'],
+      },
+      motorcycle: {
+        title: 'Motorcycle rides',
+        desc: 'For when a bicycle just isn’t fast enough.',
+        photos: ['public/images/motor1.jpeg', 'public/images/motor2.jpeg'],
+      },
+    };
+
+    let activeGallery = null;
+    let photoIdx = 0;
+
+    function renderGallery() {
+      const g = GALLERIES[activeGallery];
+      const multi = g.photos.length > 1;
+      modalTitle.textContent = g.title;
+      modalBody.innerHTML = `
+        <img src="${g.photos[photoIdx]}" alt="${g.title}" />
+        <p style="margin-top: 14px;">${g.desc}</p>
+        ${multi ? `
+          <div class="gallery-controls">
+            <button type="button" class="btn btn-plain" onclick="stepGallery(-1)">← Previous</button>
+            <span class="quiet">${photoIdx + 1} / ${g.photos.length}</span>
+            <button type="button" class="btn btn-plain" onclick="stepGallery(1)">Next →</button>
+          </div>
+        ` : ''}
+      `;
+    }
+
+    function openGallery(key) {
+      activeGallery = key;
+      photoIdx = 0;
+      renderGallery();
+      modal.showModal();
+    }
+
+    function stepGallery(delta) {
+      const g = GALLERIES[activeGallery];
+      photoIdx = (photoIdx + delta + g.photos.length) % g.photos.length;
+      renderGallery();
+    }
+
+    modal.addEventListener('click', e => {
+      if (e.target === modal) modal.close();
+    });
+  </script>
+</body>
+</html>

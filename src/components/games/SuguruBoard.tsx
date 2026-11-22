@@ -208,7 +208,7 @@ export function SuguruBoard({ moreHref }: { moreHref?: string }) {
       <p className={showWin ? "demo-msg win" : "demo-msg"} aria-live="polite">
         {showWin ? (
           <>
-            Solved! Suguru has 100 more like this, and they get much harder.
+            Solved! Suguru has 1,200 more like this, and they get much harder.
             {moreHref ? (
               <>
                 {" "}

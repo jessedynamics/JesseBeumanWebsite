@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     template: "%s | Jesse Beuman Games",
   },
   description:
-    "Number puzzles with one answer you can always reach by logic. Suguru is coming soon to Google Play and the Microsoft Store.",
+    "Logic puzzles with one answer you can always reach by thinking it through. Suguru and Train Tracks are coming soon.",
   openGraph: { siteName: "Jesse Beuman Games", type: "website", locale: "en" },
   twitter: { card: "summary_large_image" },
 };

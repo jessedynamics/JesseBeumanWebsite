@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { FeatureShowcase } from "@/components/games/FeatureShowcase";
 import { RegionBreak } from "@/components/games/SiteChrome";
 import { SuguruBoard, TryPuzzleButton } from "@/components/games/SuguruBoard";
-import { SUGURU_STORES } from "@/data/games";
+import { SUGURU_FEATURES, SUGURU_STORES } from "@/data/games";
 
 const TITLE = "Suguru Puzzle Game: Offline Number Logic";
 const DESCRIPTION =
-  "Suguru, also known as Tectonic, is an offline number logic puzzle with 100 levels, a daily puzzle and hints that teach. Free, no account.";
+  "Suguru, also known as Tectonic, is an offline number logic puzzle with 1,200 levels, 40 chapters, a daily puzzle, five languages and hints that teach. Free, no account.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -22,12 +23,19 @@ const faq: { q: string; a: string }[] = [
   },
   {
     q: "How do I start a Suguru puzzle?",
-    a: "Look at the one-cell and two-cell shapes first. A one-cell shape is always 1. Then use the touching rule: a number rules itself out of every cell around it, diagonals included.",
+    a: "Look at the one-cell and two-cell shapes first. A one-cell shape is always 1. Then use the touching rule: a number rules itself out of every cell around it, diagonals included. The app also starts with a short interactive tutorial on your first launch.",
   },
-  { q: "Is Suguru free?", a: "Yes, Suguru is free to download." },
+  {
+    q: "How many levels are in Suguru?",
+    a: "There are 1,200 levels across four difficulties—300 each in Easy, Medium, Hard and Expert—plus 40 chapters with a grand final and a fresh daily puzzle every day.",
+  },
+  {
+    q: "Which languages does it support?",
+    a: "English, Dutch (Nederlands), Spanish (Español), German (Deutsch) and French (Français), including all teaching hints. You can switch languages at any time in Settings.",
+  },
   {
     q: "Does it work offline?",
-    a: "Yes. Every level, the daily puzzle and the hints work without a connection, and you don't need an account.",
+    a: "Yes. Every level, every chapter, the daily puzzle and the hints work without a connection, and you don't need an account.",
   },
   { q: "Where can I get it?", a: SUGURU_STORES },
 ];
@@ -39,13 +47,14 @@ const jsonLd = [
     name: "Suguru",
     alternateName: ["Tectonic", "Number Blocks"],
     description:
-      "A number logic puzzle. Fill each shape with 1 up to its size, and keep the same number from touching itself. 100 levels, a daily puzzle and hints that teach. Plays offline.",
+      "A number logic puzzle. Fill each shape with 1 up to its size, and keep the same number from touching itself. 1,200 levels, 40 chapters, a daily puzzle, five languages and hints that teach. Plays offline.",
     url: "https://jessebeuman.com/suguru",
     image: "https://jessebeuman.com/images/suguru-icon.png",
     applicationCategory: "GameApplication",
     genre: "Puzzle",
     gamePlatform: ["Android", "Windows"],
     operatingSystem: "Android, Windows",
+    inLanguage: ["en", "nl", "es", "de", "fr"],
     author: { "@type": "Person", name: "Jesse Beuman" },
     offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" },
   },
@@ -75,11 +84,14 @@ export default function SuguruPage() {
             <img className="hero-icon" src="/images/suguru-icon.png" alt="Suguru app icon" width={88} height={88} />
             <h1>Suguru: fill the shapes, keep the twins apart.</h1>
             <p className="lead">
-              100 hand-picked levels, a fresh puzzle every day, and hints that teach you the trick instead of giving
-              the answer away. Plays offline, with no account.
+              1,200 levels across four difficulties, 40 chapters with a grand final, a daily puzzle and hints that teach
+              you the trick instead of giving the answer away. Plays offline, with no account.
             </p>
             <div className="btns">
               <TryPuzzleButton>Try a puzzle</TryPuzzleButton>
+              <a className="btn btn-plain" href="#features">
+                Watch features
+              </a>
               <Link className="btn btn-plain" href="/suguru/how-to-play">
                 Read the rules
               </Link>
@@ -134,29 +146,47 @@ export default function SuguruPage() {
         </div>
       </section>
 
+      <FeatureShowcase
+        id="features"
+        heading="See it in action"
+        intro="Pick a feature to watch a short clip straight from the app."
+        features={SUGURU_FEATURES}
+      />
+
       <section>
         <div className="wrap inside">
           <h2>What&apos;s in the box</h2>
           <ul>
             <li>
-              <b>100 levels</b>
-              <span>From Easy to Expert, 25 each, sorted so every step is a little harder than the last.</span>
+              <b>1,200 levels</b>
+              <span>300 each in Easy, Medium, Hard and Expert, ordered gentle first, with one-tap Continue.</span>
+            </li>
+            <li>
+              <b>40 chapters</b>
+              <span>Ten chapters per difficulty. Solving levels reveals hidden digits of each chapter&apos;s final—and opens locks in the grand final.</span>
             </li>
             <li>
               <b>Daily puzzle</b>
-              <span>A new one every day, the same for everyone.</span>
-            </li>
-            <li>
-              <b>Chapters</b>
-              <span>Each level you solve reveals one digit of a bigger final puzzle.</span>
+              <span>A fresh puzzle every day with a forgiving streak: missing a single day won&apos;t wipe it.</span>
             </li>
             <li>
               <b>Hints that teach</b>
-              <span>A hint names the technique and points at the cell, so next time you spot it yourself.</span>
+              <span>Shows the cells involved, names the technique and steps through the logic before placing a digit.</span>
             </li>
             <li>
-              <b>Your colours</b>
-              <span>Twelve themes, light and dark, plus three text sizes.</span>
+              <b>Built-in tutorial</b>
+              <span>A short guided walkthrough on first launch, plus a how-to-play screen whenever you want a refresher.</span>
+            </li>
+            <li>
+              <b>Five languages</b>
+              <span>English, Nederlands, Español, Deutsch and Français—with translated hints in every one.</span>
+            </li>
+            <li>
+              <b>Play your way</b>
+              <span>
+                12 calm themes, three text sizes, cell-first or number-first input, optional Fill notes, three error
+                modes, sideways play with rotatable boards and multiple saves at once.
+              </span>
             </li>
             <li>
               <b>Anywhere</b>
