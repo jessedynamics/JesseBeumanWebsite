@@ -836,3 +836,121 @@
 .esmee-faq summary::after { content: "+"; font-size: 20px; line-height: 1; }
 .esmee-faq details[open] summary::after { content: "−"; }
 .esmee-faq details .faq-body { margin-top: 10px; font-size: 14.5px; color: var(--ink); }
+
+/* ---------- Gemini travel Q&A bar ---------- */
+.ask-bar {
+  background: var(--card);
+  border: 3px solid var(--ink);
+  border-radius: 6px;
+  padding: 16px 18px;
+  box-shadow: 6px 6px 0 0 var(--mark), 6px 6px 0 2px var(--ink);
+  margin-right: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.ask-bar-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.ask-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+  border: 2px solid var(--line-strong);
+  border-radius: 6px;
+  padding: 5px 10px;
+  background: var(--paper);
+  cursor: pointer;
+}
+.ask-toggle input {
+  accent-color: var(--action);
+  cursor: pointer;
+}
+.ask-form {
+  display: flex;
+  gap: 10px;
+  align-items: stretch;
+}
+@media (max-width: 600px) {
+  .ask-form { flex-direction: column; }
+}
+.ask-input {
+  flex: 1;
+  min-width: 0;
+  border: 2.5px solid var(--ink);
+  border-radius: 6px;
+  padding: 10px 13px;
+  font: 500 15px/1.3 var(--body);
+  background: var(--paper);
+  color: var(--ink);
+}
+.ask-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.ask-chip {
+  text-align: left;
+  border: 1.5px solid var(--ink);
+  border-radius: 999px;
+  padding: 5px 12px;
+  background: var(--peer);
+  color: var(--ink);
+  font: 600 12.5px/1.3 var(--body);
+  cursor: pointer;
+  transition: background-color .12s, transform .12s;
+}
+.ask-chip:hover:not(:disabled) {
+  background: var(--mark);
+  transform: translateY(-1px);
+}
+.ask-chip:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+.ask-thread {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 440px;
+  overflow-y: auto;
+  padding-top: 8px;
+  border-top: 2px solid var(--line);
+}
+.ask-msg-user, .ask-msg-ai {
+  border: 2px solid var(--ink);
+  border-radius: 6px;
+  padding: 10px 13px;
+  font-size: 14.5px;
+  line-height: 1.5;
+}
+.ask-msg-user {
+  background: var(--peer);
+  align-self: flex-end;
+  max-width: 88%;
+}
+.ask-msg-ai {
+  background: var(--paper);
+  align-self: flex-start;
+  width: 100%;
+}
+.ask-msg-lbl {
+  font: 700 11.5px/1.2 var(--display);
+  color: var(--quiet);
+  margin-bottom: 4px;
+}
+.ask-sources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--line-strong);
+}

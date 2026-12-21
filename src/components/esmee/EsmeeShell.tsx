@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Lock } from "lucide-react";
 import { DetailRail } from "./DetailLevelContext";
+import { TravelAskBar } from "./TravelAskBar";
 
 const AUTH_STORAGE_KEY = "esmee_auth_v1";
 const PASS_SHA256 = "f8a5da214f3f6c281e008924914e7decf9a13637737204589eed04379dc600a8";
@@ -269,7 +270,10 @@ export function EsmeeShell({ children }: { children: React.ReactNode }) {
       </header>
 
       <div className="esmee-shell-grid">
-        <main className="esmee-main">{children}</main>
+        <main className="esmee-main">
+          <TravelAskBar passHash={PASS_SHA256} />
+          {children}
+        </main>
         <DetailRail />
       </div>
 
