@@ -1,0 +1,1465 @@
+{
+  "soq_kno": [
+    {
+      "id": "sk-ga-fast",
+      "pick": true,
+      "badge": "Zelfde dag • Nacht Sorong",
+      "badgeTone": "green",
+      "dateLabel": "Do 4 mrt",
+      "depDate": "2027-03-04",
+      "depTimeSort": "08:15",
+      "airline": "Garuda Indonesia",
+      "single": true,
+      "transferType": "single",
+      "routeShort": "SOQ → CGK (T3) → KNO",
+      "timesShort": "08:15 → 14:05 (4 mrt)",
+      "durLabel": "7u 50m",
+      "durMin": 470,
+      "stops": 1,
+      "bagLabel": "23 kg ruim",
+      "bagKg": 23,
+      "price": 416,
+      "platforms": [
+        "Google Flights € 416",
+        "Trip.com € 425"
+      ],
+      "notes": [
+        "Beste & snelste 1-ticket optie: bagage wordt op Jakarta (CGK T3) automatisch doorgelabeld naar Medan.",
+        "Trip.com markeert 1u 30m als een korte overstap (alles wel binnen Terminal 3).",
+        "08:15 vertrek vereist een overnachting in Sorong op woensdag 3 maart. Bij aankomst om 14:05 kun je dezelfde dag door naar Bukit Lawang (±3–4u rijden)."
+      ],
+      "links": [
+        {
+          "label": "Google Flights (€ 416)",
+          "url": "https://www.google.com/travel/flights?curr=EUR&hl=nl&q=Flights%20from%20SOQ%20to%20KNO%20on%202027-03-04%20one%20way",
+          "primary": true
+        },
+        {
+          "label": "Trip.com (€ 425)",
+          "url": "https://www.trip.com/flights/showfarefirst?dcity=soq&acity=kno&ddate=2027-03-04&triptype=ow&class=y&quantity=1&curr=EUR&locale=en-XX"
+        }
+      ],
+      "outLeg": {
+        "title": "Vlucht 1: Sorong → Medan (KNO)",
+        "summary": "7u 50m • 1 tussenstop (CGK T3) • Aankomst do 4 mrt 2027 14:05",
+        "arrival": "do 4 mrt 2027 om 14:05 (lokale tijd)",
+        "duration": "7u 50m",
+        "steps": [
+          {
+            "kind": "leg",
+            "dep": "08:15",
+            "arr": "10:10",
+            "dur": "3u 55m",
+            "from": "SOQ Sorong (Domine Eduard Osok)",
+            "to": "CGK Jakarta (Soekarno-Hatta T3)",
+            "airline": "Garuda Indonesia",
+            "fn": "GA 683 (B737-800)",
+            "bag": "23 kg ruim",
+            "cab": "7 kg cabin + pers. item"
+          },
+          {
+            "kind": "layover",
+            "dur": "1u 30m",
+            "layKind": "normal",
+            "text": "Jakarta (CGK Terminal 3) — bagage wordt doorgelabeld (niet ophalen; korte overstap)."
+          },
+          {
+            "kind": "leg",
+            "dep": "11:40",
+            "arr": "14:05",
+            "dur": "2u 25m",
+            "from": "CGK Jakarta (Soekarno-Hatta T3)",
+            "to": "KNO Medan (Kualanamu)",
+            "airline": "Garuda Indonesia",
+            "fn": "GA 186 (B737-800)",
+            "bag": "23 kg ruim",
+            "cab": "7 kg cabin + pers. item"
+          }
+        ]
+      },
+      "meta": {
+        "timeBand": "morning"
+      }
+    },
+    {
+      "id": "sk-ga-safe",
+      "pick": false,
+      "badge": "Ruime overstap • Nacht Sorong",
+      "badgeTone": "green",
+      "dateLabel": "Do 4 mrt",
+      "depDate": "2027-03-04",
+      "depTimeSort": "08:15",
+      "airline": "Garuda Indonesia (ruim)",
+      "single": true,
+      "transferType": "single",
+      "routeShort": "SOQ → CGK (T3) → KNO",
+      "timesShort": "08:15 → 19:00 (4 mrt)",
+      "durLabel": "12u 45m",
+      "durMin": 765,
+      "stops": 1,
+      "bagLabel": "23 kg ruim",
+      "bagKg": 23,
+      "price": 403,
+      "platforms": [
+        "Google Flights € 403",
+        "Trip.com € 425"
+      ],
+      "notes": [
+        "Zelfde Garuda-heenvlucht (GA 683) met een zeer ontspannen overstap van 6u 25m binnen Terminal 3 (bagage doorgelabeld).",
+        "Trip.com biedt ook een middagvariant aan: aankomst 16:00 met 3u 25m overstap in CGK voor € 425.",
+        "Bij aankomst om 19:00 in KNO is een overnachting bij Medan/KNO praktischer dan in het donker doorrijden naar Bukit Lawang."
+      ],
+      "links": [
+        {
+          "label": "Google Flights (€ 403)",
+          "url": "https://www.google.com/travel/flights?curr=EUR&hl=nl&q=Flights%20from%20SOQ%20to%20KNO%20on%202027-03-04%20one%20way",
+          "primary": true
+        },
+        {
+          "label": "Trip.com (€ 425)",
+          "url": "https://www.trip.com/flights/showfarefirst?dcity=soq&acity=kno&ddate=2027-03-04&triptype=ow&class=y&quantity=1&curr=EUR&locale=en-XX"
+        }
+      ],
+      "outLeg": {
+        "title": "Vlucht 1: Sorong → Medan (KNO)",
+        "summary": "12u 45m • 1 tussenstop (CGK T3) • Aankomst do 4 mrt 2027 19:00",
+        "arrival": "do 4 mrt 2027 om 19:00 (lokale tijd)",
+        "duration": "12u 45m",
+        "steps": [
+          {
+            "kind": "leg",
+            "dep": "08:15",
+            "arr": "10:10",
+            "dur": "3u 55m",
+            "from": "SOQ Sorong (Domine Eduard Osok)",
+            "to": "CGK Jakarta (Soekarno-Hatta T3)",
+            "airline": "Garuda Indonesia",
+            "fn": "GA 683 (B737-800)",
+            "bag": "23 kg ruim",
+            "cab": "7 kg cabin + pers. item"
+          },
+          {
+            "kind": "layover",
+            "dur": "6u 25m",
+            "layKind": "normal",
+            "text": "Jakarta (CGK Terminal 3) — bagage wordt doorgelabeld (niet ophalen)."
+          },
+          {
+            "kind": "leg",
+            "dep": "16:35",
+            "arr": "19:00",
+            "dur": "2u 25m",
+            "from": "CGK Jakarta (Soekarno-Hatta T3)",
+            "to": "KNO Medan (Kualanamu)",
+            "airline": "Garuda Indonesia",
+            "fn": "GA 190 (B737-800)",
+            "bag": "23 kg ruim",
+            "cab": "7 kg cabin + pers. item"
+          }
+        ]
+      },
+      "meta": {
+        "timeBand": "morning"
+      }
+    },
+    {
+      "id": "sk-id-fast",
+      "pick": false,
+      "badge": "Krappe re-check • Late ochtend",
+      "badgeTone": "amber",
+      "dateLabel": "Do 4 mrt",
+      "depDate": "2027-03-04",
+      "depTimeSort": "11:25",
+      "airline": "Batik Air",
+      "single": false,
+      "transferType": "recheck",
+      "routeShort": "SOQ → CGK (T2D) → KNO",
+      "timesShort": "11:25 → 17:15 (4 mrt)",
+      "durLabel": "7u 50m",
+      "durMin": 470,
+      "stops": 1,
+      "bagLabel": "20 kg ruim",
+      "bagKg": 20,
+      "price": 417,
+      "platforms": [
+        "Google Flights € 417",
+        "Trip.com € 427"
+      ],
+      "notes": [
+        "Verkocht als één Batik Air-itinerary binnen Terminal 2D, maar Trip.com waarschuwt expliciet dat de bagage NIET wordt doorgelabeld (ophalen & opnieuw inchecken op CGK).",
+        "Met 1u 45m overstap is dit vrij krap als je ook bagage moet ophalen en weer afgeven.",
+        "Vertrek 11:25 is alsnog te krap voor de reguliere 09:00-ferry vanuit Waisai (komt ca. 11:00 aan)."
+      ],
+      "links": [
+        {
+          "label": "Google Flights (€ 417)",
+          "url": "https://www.google.com/travel/flights?curr=EUR&hl=nl&q=Flights%20from%20SOQ%20to%20KNO%20on%202027-03-04%20one%20way",
+          "primary": true
+        },
+        {
+          "label": "Trip.com (€ 427)",
+          "url": "https://www.trip.com/flights/showfarefirst?dcity=soq&acity=kno&ddate=2027-03-04&triptype=ow&class=y&quantity=1&curr=EUR&locale=en-XX"
+        }
+      ],
+      "outLeg": {
+        "title": "Vlucht 1: Sorong → Medan (KNO)",
+        "summary": "7u 50m • 1 tussenstop (CGK T2D) • Aankomst do 4 mrt 2027 17:15",
+        "arrival": "do 4 mrt 2027 om 17:15 (lokale tijd)",
+        "duration": "7u 50m",
+        "steps": [
+          {
+            "kind": "leg",
+            "dep": "11:25",
+            "arr": "13:15",
+            "dur": "3u 50m",
+            "from": "SOQ Sorong",
+            "to": "CGK Jakarta (Terminal 2D)",
+            "airline": "Batik Air",
+            "fn": "ID 7780 (A320)",
+            "bag": "20 kg ruim",
+            "cab": "7 kg cabin (40×30×20 cm)"
+          },
+          {
+            "kind": "layover",
+            "dur": "1u 45m",
+            "layKind": "warn",
+            "text": "Jakarta (CGK T2D → T2D) — volgens Batik Air-beleid bagage ophalen & opnieuw inchecken (krap!)."
+          },
+          {
+            "kind": "leg",
+            "dep": "15:00",
+            "arr": "17:15",
+            "dur": "2u 15m",
+            "from": "CGK Jakarta (Terminal 2D)",
+            "to": "KNO Medan (Terminal 1)",
+            "airline": "Batik Air",
+            "fn": "ID 6886 (A320)",
+            "bag": "20 kg ruim",
+            "cab": "7 kg cabin (40×30×20 cm)"
+          }
+        ]
+      },
+      "meta": {
+        "timeBand": "midmorning"
+      }
+    },
+    {
+      "id": "sk-id-iu",
+      "pick": false,
+      "badge": "Zelfde dag • Late aankomst",
+      "badgeTone": "amber",
+      "dateLabel": "Do 4 mrt",
+      "depDate": "2027-03-04",
+      "depTimeSort": "11:25",
+      "airline": "Batik Air + Super Air Jet",
+      "single": false,
+      "transferType": "self",
+      "routeShort": "SOQ → CGK (T2D→T2) → KNO",
+      "timesShort": "11:25 → 19:55 (4 mrt)",
+      "durLabel": "10u 30m",
+      "durMin": 630,
+      "stops": 1,
+      "bagLabel": "20 kg ruim*",
+      "bagKg": 20,
+      "price": 407,
+      "platforms": [
+        "Trip.com € 407"
+      ],
+      "notes": [
+        "Op het Trip.com-tarief van € 407 zit op beide vluchten 20 kg ruimbagage (let op: los geboekt heeft Super Air Jet standaard maar 10 kg!).",
+        "Comfortabele overstap van 4u 30m voor bagage ophalen, terminalwissel (T2D → T2) en opnieuw inchecken."
+      ],
+      "links": [
+        {
+          "label": "Trip.com (€ 407)",
+          "url": "https://www.trip.com/flights/showfarefirst?dcity=soq&acity=kno&ddate=2027-03-04&triptype=ow&class=y&quantity=1&curr=EUR&locale=en-XX",
+          "primary": true
+        },
+        {
+          "label": "Google Flights",
+          "url": "https://www.google.com/travel/flights?curr=EUR&hl=nl&q=Flights%20from%20SOQ%20to%20KNO%20on%202027-03-04%20one%20way"
+        }
+      ],
+      "outLeg": {
+        "title": "Vlucht 1: Sorong → Medan (KNO)",
+        "summary": "10u 30m • 1 tussenstop (CGK) • Aankomst do 4 mrt 2027 19:55",
+        "arrival": "do 4 mrt 2027 om 19:55 (lokale tijd)",
+        "duration": "10u 30m",
+        "steps": [
+          {
+            "kind": "leg",
+            "dep": "11:25",
+            "arr": "13:15",
+            "dur": "3u 50m",
+            "from": "SOQ Sorong",
+            "to": "CGK Jakarta (Terminal 2D)",
+            "airline": "Batik Air",
+            "fn": "ID 7780 (A320)",
+            "bag": "20 kg ruim",
+            "cab": "7 kg cabin (40×30×20 cm)"
+          },
+          {
+            "kind": "layover",
+            "dur": "4u 30m",
+            "layKind": "self",
+            "text": "Jakarta (CGK T2D → T2) — koffer ophalen & opnieuw inchecken."
+          },
+          {
+            "kind": "leg",
+            "dep": "17:45",
+            "arr": "19:55",
+            "dur": "2u 10m",
+            "from": "CGK Jakarta (Terminal 2)",
+            "to": "KNO Medan (Kualanamu)",
+            "airline": "Super Air Jet",
+            "fn": "IU 948 (A320)",
+            "bag": "20 kg ruim*",
+            "cab": "7 kg cabin (40×30×20 cm)"
+          }
+        ]
+      },
+      "meta": {
+        "timeBand": "midmorning"
+      }
+    },
+    {
+      "id": "sk-id-jt",
+      "pick": false,
+      "badge": "Zelfde dag • Late aankomst",
+      "badgeTone": "amber",
+      "dateLabel": "Do 4 mrt",
+      "depDate": "2027-03-04",
+      "depTimeSort": "11:25",
+      "airline": "Batik Air + Lion Air",
+      "single": false,
+      "transferType": "self",
+      "routeShort": "SOQ → CGK (T2D→T1B) → KNO",
+      "timesShort": "11:25 → 20:20 (4 mrt)",
+      "durLabel": "10u 55m",
+      "durMin": 655,
+      "stops": 1,
+      "bagLabel": "20 kg ruim*",
+      "bagKg": 20,
+      "price": 394,
+      "platforms": [
+        "Google Flights € 394",
+        "Trip.com € 407"
+      ],
+      "notes": [
+        "Op het Trip.com-tarief van € 407 zit op beide vluchten 20 kg ruimbagage (los geboekt heeft Lion Air standaard maar 10 kg!).",
+        "4u 50m overstap met terminalwissel (T2D → T1B via gratis Skytrain) en bagage ophalen & opnieuw inchecken."
+      ],
+      "links": [
+        {
+          "label": "Google Flights (€ 394)",
+          "url": "https://www.google.com/travel/flights?curr=EUR&hl=nl&q=Flights%20from%20SOQ%20to%20KNO%20on%202027-03-04%20one%20way",
+          "primary": true
+        },
+        {
+          "label": "Trip.com (€ 407)",
+          "url": "https://www.trip.com/flights/showfarefirst?dcity=soq&acity=kno&ddate=2027-03-04&triptype=ow&class=y&quantity=1&curr=EUR&locale=en-XX"
+        }
+      ],
+      "outLeg": {
+        "title": "Vlucht 1: Sorong → Medan (KNO)",
+        "summary": "10u 55m • 1 tussenstop (CGK) • Aankomst do 4 mrt 2027 20:20",
+        "arrival": "do 4 mrt 2027 om 20:20 (lokale tijd)",
+        "duration": "10u 55m",
+        "steps": [
+          {
+            "kind": "leg",
+            "dep": "11:25",
+            "arr": "13:15",
+            "dur": "3u 50m",
+            "from": "SOQ Sorong",
+            "to": "CGK Jakarta (Terminal 2D)",
+            "airline": "Batik Air",
+            "fn": "ID 7780 (A320)",
+            "bag": "20 kg ruim",
+            "cab": "7 kg cabin (40×30×20 cm)"
+          },
+          {
+            "kind": "layover",
+            "dur": "4u 50m",
+            "layKind": "self",
+            "text": "Jakarta (CGK T2D → T1B) — koffer ophalen, terminalwissel & opnieuw inchecken."
+          },
+          {
+            "kind": "leg",
+            "dep": "18:05",
+            "arr": "20:20",
+            "dur": "2u 15m",
+            "from": "CGK Jakarta (Terminal 1B)",
+            "to": "KNO Medan (Kualanamu)",
+            "airline": "Lion Air",
+            "fn": "JT 308 (B737-900)",
+            "bag": "20 kg ruim*",
+            "cab": "7 kg cabin (40×30×20 cm)"
+          }
+        ]
+      },
+      "meta": {
+        "timeBand": "midmorning"
+      }
+    },
+    {
+      "id": "sk-id-ip",
+      "pick": false,
+      "badge": "Vaak vertraagd (IP 306)",
+      "badgeTone": "amber",
+      "dateLabel": "Do 4 mrt",
+      "depDate": "2027-03-04",
+      "depTimeSort": "11:25",
+      "airline": "Batik Air + Pelita Air",
+      "single": false,
+      "transferType": "self",
+      "routeShort": "SOQ → CGK (T2D→T3) → KNO",
+      "timesShort": "11:25 → 18:40 (4 mrt)",
+      "durLabel": "9u 15m",
+      "durMin": 555,
+      "stops": 1,
+      "bagLabel": "ca. 20 kg*",
+      "bagKg": 20,
+      "price": 394,
+      "platforms": [
+        "Google Flights € 394"
+      ],
+      "notes": [
+        "Goedkoopste zelfde-dag late-ochtendoptie op Google Flights (niet zichtbaar op Trip.com).",
+        "Standaard bieden Batik Air en Pelita Air beide ca. 20 kg ruimbagage, maar controleer exact inbegrepen kg bij de boekingssite.",
+        "Google Flights waarschuwt dat IP 306 vaak 30+ minuten vertraging heeft."
+      ],
+      "links": [
+        {
+          "label": "Google Flights (€ 394)",
+          "url": "https://www.google.com/travel/flights?curr=EUR&hl=nl&q=Flights%20from%20SOQ%20to%20KNO%20on%202027-03-04%20one%20way",
+          "primary": true
+        }
+      ],
+      "outLeg": {
+        "title": "Vlucht 1: Sorong → Medan (KNO)",
+        "summary": "9u 15m • 1 tussenstop (CGK) • Aankomst do 4 mrt 2027 18:40",
+        "arrival": "do 4 mrt 2027 om 18:40 (lokale tijd)",
+        "duration": "9u 15m",
+        "steps": [
+          {
+            "kind": "leg",
+            "dep": "11:25",
+            "arr": "13:15",
+            "dur": "3u 50m",
+            "from": "SOQ Sorong",
+            "to": "CGK Jakarta (Terminal 2D)",
+            "airline": "Batik Air",
+            "fn": "ID 7780 (A320)",
+            "bag": "ca. 20 kg ruim*",
+            "cab": "7 kg cabin"
+          },
+          {
+            "kind": "layover",
+            "dur": "3u 00m",
+            "layKind": "self",
+            "text": "Jakarta (CGK T2D → T3) — losse tickets, koffer ophalen & opnieuw inchecken."
+          },
+          {
+            "kind": "leg",
+            "dep": "16:15",
+            "arr": "18:40",
+            "dur": "2u 25m",
+            "from": "CGK Jakarta (Terminal 3)",
+            "to": "KNO Medan (Kualanamu)",
+            "airline": "Pelita Air",
+            "fn": "IP 306 (A320)",
+            "bag": "ca. 20 kg ruim*",
+            "cab": "7 kg cabin"
+          }
+        ]
+      },
+      "meta": {
+        "timeBand": "midmorning"
+      }
+    },
+    {
+      "id": "sk-ga-qg",
+      "pick": false,
+      "badge": "Citilink 15 kg limiet",
+      "badgeTone": "amber",
+      "dateLabel": "Do 4 mrt",
+      "depDate": "2027-03-04",
+      "depTimeSort": "08:15",
+      "airline": "Garuda + Citilink",
+      "single": false,
+      "transferType": "self",
+      "routeShort": "SOQ → CGK (T3→T1C) → KNO",
+      "timesShort": "08:15 → 15:20 (4 mrt)",
+      "durLabel": "9u 05m",
+      "durMin": 545,
+      "stops": 1,
+      "bagLabel": "Max. 15 kg",
+      "bagKg": 15,
+      "price": 396,
+      "platforms": [
+        "Google Flights € 396*",
+        "Trip.com € 410"
+      ],
+      "notes": [
+        "Op het Trip.com-tarief (€ 410) heb je 23 kg op Garuda maar 15 kg op Citilink — effectief dus max. 15 kg zonder bijbetalen.",
+        "Het goedkopere Google Flights-tarief (€ 396*) sluit ruimbagage en bagagevak-handbagage op Citilink uit.",
+        "Self-transfer met terminalwissel T3 → T1C in Jakarta (2u 50m)."
+      ],
+      "links": [
+        {
+          "label": "Google Flights (€ 396*)",
+          "url": "https://www.google.com/travel/flights?curr=EUR&hl=nl&q=Flights%20from%20SOQ%20to%20KNO%20on%202027-03-04%20one%20way",
+          "primary": true
+        },
+        {
+          "label": "Trip.com (€ 410)",
+          "url": "https://www.trip.com/flights/showfarefirst?dcity=soq&acity=kno&ddate=2027-03-04&triptype=ow&class=y&quantity=1&curr=EUR&locale=en-XX"
+        }
+      ],
+      "outLeg": {
+        "title": "Vlucht 1: Sorong → Medan (KNO)",
+        "summary": "9u 05m • 1 tussenstop (CGK) • Aankomst do 4 mrt 2027 15:20",
+        "arrival": "do 4 mrt 2027 om 15:20 (lokale tijd)",
+        "duration": "9u 05m",
+        "steps": [
+          {
+            "kind": "leg",
+            "dep": "08:15",
+            "arr": "10:10",
+            "dur": "3u 55m",
+            "from": "SOQ Sorong",
+            "to": "CGK Jakarta (Terminal 3)",
+            "airline": "Garuda Indonesia",
+            "fn": "GA 683 (B737-800)",
+            "bag": "23 kg ruim",
+            "cab": "7 kg cabin + pers. item"
+          },
+          {
+            "kind": "layover",
+            "dur": "2u 50m",
+            "layKind": "self",
+            "text": "Jakarta (CGK T3 → T1C) — losse tickets, koffer ophalen & opnieuw inchecken."
+          },
+          {
+            "kind": "leg",
+            "dep": "13:00",
+            "arr": "15:20",
+            "dur": "2u 20m",
+            "from": "CGK Jakarta (Terminal 1C)",
+            "to": "KNO Medan (Terminal 1)",
+            "airline": "Citilink",
+            "fn": "QG 918 (A320)",
+            "bag": "15 kg ruim",
+            "cab": "7 kg cabin"
+          }
+        ]
+      },
+      "meta": {
+        "timeBand": "morning"
+      }
+    },
+    {
+      "id": "sk-jt-pm",
+      "pick": false,
+      "badge": "Aankomst 5 mrt • 10 kg",
+      "badgeTone": "red",
+      "dateLabel": "Do 4 mrt",
+      "depDate": "2027-03-04",
+      "depTimeSort": "15:30",
+      "airline": "Lion Air / Super Air Jet",
+      "single": false,
+      "transferType": "recheck",
+      "routeShort": "SOQ → UPG → CGK (nacht) → KNO",
+      "timesShort": "15:30 → 07:15 (vr 5 mrt)",
+      "durLabel": "17u 45m",
+      "durMin": 1065,
+      "stops": 2,
+      "bagLabel": "10 kg ruim!",
+      "bagKg": 10,
+      "price": 344,
+      "platforms": [
+        "Google Flights € 344",
+        "Trip.com € 363–€ 365"
+      ],
+      "notes": [
+        "Goedkoopste praktische middagoptie, maar met nachtoverstap op CGK en aankomst pas op vrijdag 5 maart om 07:15 (met Super Air Jet IU 940 om 07:40, € 365 Trip.com).",
+        "Lion Air-limiet: slechts 10 kg ruimbagage inbegrepen (extra bijboeken vanaf ca. € 10,74 per kg).",
+        "Voordeel: met 15:30 vertrek uit Sorong hoef je niet per se de avond ervoor al in Sorong te slapen als je 's ochtends op 4 mrt de 09:00-ferry vanuit Waisai neemt."
+      ],
+      "links": [
+        {
+          "label": "Google Flights (€ 344)",
+          "url": "https://www.google.com/travel/flights?curr=EUR&hl=nl&q=Flights%20from%20SOQ%20to%20KNO%20on%202027-03-04%20one%20way",
+          "primary": true
+        },
+        {
+          "label": "Trip.com (€ 363)",
+          "url": "https://www.trip.com/flights/showfarefirst?dcity=soq&acity=kno&ddate=2027-03-04&triptype=ow&class=y&quantity=1&curr=EUR&locale=en-XX"
+        }
+      ],
+      "outLeg": {
+        "title": "Vlucht 1: Sorong → Medan (KNO)",
+        "summary": "17u 45m • 2 stops (UPG, nacht CGK) • Aankomst vr 5 mrt 2027 07:15",
+        "arrival": "vr 5 mrt 2027 om 07:15 (met IU 940: 07:40)",
+        "duration": "17u 45m (met IU 940: 18u 10m)",
+        "steps": [
+          {
+            "kind": "leg",
+            "dep": "15:30",
+            "arr": "16:40",
+            "dur": "2u 10m",
+            "from": "SOQ Sorong",
+            "to": "UPG Makassar",
+            "airline": "Lion Air",
+            "fn": "JT 1703 (B737-800)",
+            "bag": "10 kg ruim (Lion!)",
+            "cab": "7 kg cabin"
+          },
+          {
+            "kind": "layover",
+            "dur": "2u 45m",
+            "layKind": "normal",
+            "text": "Makassar (UPG) — transitstop op hetzelfde vluchtnummer JT 1703."
+          },
+          {
+            "kind": "leg",
+            "dep": "19:25",
+            "arr": "20:40",
+            "dur": "2u 15m",
+            "from": "UPG Makassar",
+            "to": "CGK Jakarta (Terminal 1B)",
+            "airline": "Lion Air",
+            "fn": "JT 1703 (B737-800)",
+            "bag": "10 kg ruim (Lion!)",
+            "cab": "7 kg cabin"
+          },
+          {
+            "kind": "layover",
+            "dur": "8u 20m",
+            "layKind": "self",
+            "text": "Jakarta (CGK T1B, nacht) — koffer ophalen & opnieuw inchecken (8u 45m met IU 940)."
+          },
+          {
+            "kind": "leg",
+            "dep": "05:00+1",
+            "arr": "07:15+1",
+            "dur": "2u 15m",
+            "from": "CGK Jakarta (Terminal 1B)",
+            "to": "KNO Medan (Kualanamu)",
+            "airline": "Lion Air",
+            "fn": "JT 200 (B737-900)",
+            "bag": "10 kg ruim (Lion!)",
+            "cab": "7 kg cabin"
+          }
+        ]
+      },
+      "meta": {
+        "timeBand": "afternoon"
+      }
+    }
+  ],
+  "kno_ams": [
+    {
+      "id": "ka-tk-12",
+      "pick": false,
+      "badge": "Ook za 13 mrt € 441",
+      "badgeTone": "blue",
+      "dateLabel": "Vr 12 mrt",
+      "depDate": "2027-03-12",
+      "airline": "Batik Air + Turkish",
+      "single": false,
+      "transferType": "self",
+      "routeShort": "KNO → KUL → IST → AMS",
+      "timesShort": "17:45 → 10:40 (+1)",
+      "durLabel": "22u 55m",
+      "durMin": 1375,
+      "stops": 2,
+      "bagLabel": "20 / 23 kg",
+      "bagKg": 20,
+      "price": 441,
+      "platforms": [
+        "Trip.com € 441"
+      ],
+      "notes": [
+        "Allergoedkoopste degelijke terugvlucht met ruime ruimbagage inbegrepen (ook op za 13 mrt € 441, wo 10 mrt € 474).",
+        "Self-transfer op Kuala Lumpur (KUL, 3u 35m) — daarna normale Turkish Airlines-overstap in Istanbul (2u 45m)."
+      ],
+      "links": [
+        {
+          "label": "Trip.com vr 12 mrt (€ 441)",
+          "url": "https://www.trip.com/flights/showfarefirst?dcity=kno&acity=ams&ddate=2027-03-12&triptype=ow&class=y&quantity=1&curr=EUR&locale=en-XX",
+          "primary": true
+        },
+        {
+          "label": "Trip.com za 13 mrt (€ 441)",
+          "url": "https://www.trip.com/flights/showfarefirst?dcity=kno&acity=ams&ddate=2027-03-13&triptype=ow&class=y&quantity=1&curr=EUR&locale=en-XX"
+        }
+      ],
+      "outLeg": {
+        "title": "Vlucht 2: Medan (KNO) → Amsterdam",
+        "summary": "22u 55m • 2 tussenstops (KUL, IST) • Aankomst za 13 mrt 2027 10:40",
+        "arrival": "za 13 mrt 2027 om 10:40 (lokale tijd)",
+        "duration": "22u 55m",
+        "steps": [
+          {
+            "kind": "leg",
+            "dep": "17:45",
+            "arr": "20:10",
+            "dur": "1u 25m",
+            "from": "KNO Medan (Terminal 1)",
+            "to": "KUL Kuala Lumpur",
+            "airline": "Batik Air",
+            "fn": "ID 7262",
+            "bag": "20 kg ruim",
+            "cab": "7 kg cabin"
+          },
+          {
+            "kind": "layover",
+            "dur": "3u 35m",
+            "layKind": "self",
+            "text": "Kuala Lumpur (KUL) — losse boekingen, koffer ophalen & opnieuw inchecken bij Turkish."
+          },
+          {
+            "kind": "leg",
+            "dep": "23:45",
+            "arr": "06:10+1",
+            "dur": "11u 25m",
+            "from": "KUL Kuala Lumpur",
+            "to": "IST Istanbul Airport",
+            "airline": "Turkish Airlines",
+            "fn": "TK 061",
+            "bag": "23 kg ruim",
+            "cab": "8 kg + 4 kg pers. item"
+          },
+          {
+            "kind": "layover",
+            "dur": "2u 45m",
+            "layKind": "normal",
+            "text": "Istanbul (IST) — normale Turkish Airlines-overstap (bagage doorgelabeld)."
+          },
+          {
+            "kind": "leg",
+            "dep": "08:55+1",
+            "arr": "10:40+1",
+            "dur": "3u 45m",
+            "from": "IST Istanbul Airport",
+            "to": "AMS Amsterdam Schiphol",
+            "airline": "Turkish Airlines",
+            "fn": "TK 1951",
+            "bag": "23 kg ruim",
+            "cab": "8 kg + 4 kg pers. item"
+          }
+        ]
+      },
+      "meta": {}
+    },
+    {
+      "id": "ka-tk-11",
+      "pick": true,
+      "badge": "Goedkoopst met bagage",
+      "badgeTone": "green",
+      "dateLabel": "Do 11 mrt",
+      "depDate": "2027-03-11",
+      "airline": "Batik Air + Turkish",
+      "single": false,
+      "transferType": "self",
+      "routeShort": "KNO → KUL → IST → AMS",
+      "timesShort": "17:45 → 10:40 (+1)",
+      "durLabel": "22u 55m",
+      "durMin": 1375,
+      "stops": 2,
+      "bagLabel": "20 / 23 kg",
+      "bagKg": 20,
+      "price": 456,
+      "platforms": [
+        "Trip.com € 456"
+      ],
+      "notes": [
+        "Beste budgetoptie met ruimbagage op do 11 mrt (precies 1 week na vertrek uit Sorong op 4 mrt).",
+        "Ruimbagage inbegrepen op alle legs: 20 kg bij Batik Air en 23 kg bij Turkish Airlines.",
+        "KUL is een self-transfer van 3u 35m; IST is een normale airline-overstap van 2u 45m."
+      ],
+      "links": [
+        {
+          "label": "Trip.com do 11 mrt (€ 456)",
+          "url": "https://www.trip.com/flights/showfarefirst?dcity=kno&acity=ams&ddate=2027-03-11&triptype=ow&class=y&quantity=1&curr=EUR&locale=en-XX",
+          "primary": true
+        },
+        {
+          "label": "Google Flights do 11 mrt",
+          "url": "https://www.google.com/travel/flights?curr=EUR&hl=nl&q=Flights%20from%20KNO%20to%20AMS%20on%202027-03-11%20one%20way"
+        }
+      ],
+      "outLeg": {
+        "title": "Vlucht 2: Medan (KNO) → Amsterdam",
+        "summary": "22u 55m • 2 tussenstops (KUL, IST) • Aankomst vr 12 mrt 2027 10:40",
+        "arrival": "vr 12 mrt 2027 om 10:40 (lokale tijd)",
+        "duration": "22u 55m",
+        "steps": [
+          {
+            "kind": "leg",
+            "dep": "17:45",
+            "arr": "20:10",
+            "dur": "1u 25m",
+            "from": "KNO Medan (Terminal 1)",
+            "to": "KUL Kuala Lumpur",
+            "airline": "Batik Air",
+            "fn": "ID 7262",
+            "bag": "20 kg ruim",
+            "cab": "7 kg cabin"
+          },
+          {
+            "kind": "layover",
+            "dur": "3u 35m",
+            "layKind": "self",
+            "text": "Kuala Lumpur (KUL) — losse boekingen, koffer ophalen & opnieuw inchecken bij Turkish."
+          },
+          {
+            "kind": "leg",
+            "dep": "23:45",
+            "arr": "06:10+1",
+            "dur": "11u 25m",
+            "from": "KUL Kuala Lumpur",
+            "to": "IST Istanbul Airport",
+            "airline": "Turkish Airlines",
+            "fn": "TK 061",
+            "bag": "23 kg ruim",
+            "cab": "8 kg + 4 kg pers. item"
+          },
+          {
+            "kind": "layover",
+            "dur": "2u 45m",
+            "layKind": "normal",
+            "text": "Istanbul (IST) — normale Turkish Airlines-overstap (bagage doorgelabeld)."
+          },
+          {
+            "kind": "leg",
+            "dep": "08:55+1",
+            "arr": "10:40+1",
+            "dur": "3u 45m",
+            "from": "IST Istanbul Airport",
+            "to": "AMS Amsterdam Schiphol",
+            "airline": "Turkish Airlines",
+            "fn": "TK 1951",
+            "bag": "23 kg ruim",
+            "cab": "8 kg + 4 kg pers. item"
+          }
+        ]
+      },
+      "meta": {}
+    },
+    {
+      "id": "ka-ey-11-split",
+      "pick": false,
+      "badge": "€ 476 handbagage*",
+      "badgeTone": "blue",
+      "dateLabel": "Do 11 mrt",
+      "depDate": "2027-03-11",
+      "airline": "Malaysia + Etihad (split)",
+      "single": false,
+      "transferType": "self",
+      "routeShort": "KNO → KUL → AUH → AMS",
+      "timesShort": "16:50 → 07:00 (+1)",
+      "durLabel": "20u 10m",
+      "durMin": 1210,
+      "stops": 2,
+      "bagLabel": "20 / 25 kg",
+      "bagKg": 20,
+      "price": 497,
+      "platforms": [
+        "Trip.com € 497 (bag)",
+        "Trip.com € 476 (0 kg EY)"
+      ],
+      "notes": [
+        "Snelste optie onder de € 500 (20u 10m). Kies het € 497-tarief voor ruimbagage op alle legs (20 kg MH + 25 kg EY); het € 476-tarief heeft 0 kg ruimbagage bij Etihad.",
+        "KUL is bij dit split-tarief een self-transfer (2u 40m binnen Terminal 1); liever 1 ticket? Zie de € 752/€ 808-optie verderop."
+      ],
+      "links": [
+        {
+          "label": "Trip.com do 11 mrt (€ 497)",
+          "url": "https://www.trip.com/flights/showfarefirst?dcity=kno&acity=ams&ddate=2027-03-11&triptype=ow&class=y&quantity=1&curr=EUR&locale=en-XX",
+          "primary": true
+        },
+        {
+          "label": "Google Flights do 11 mrt",
+          "url": "https://www.google.com/travel/flights?curr=EUR&hl=nl&q=Flights%20from%20KNO%20to%20AMS%20on%202027-03-11%20one%20way"
+        }
+      ],
+      "outLeg": {
+        "title": "Vlucht 2: Medan (KNO) → Amsterdam",
+        "summary": "20u 10m • 2 tussenstops (KUL, AUH) • Aankomst vr 12 mrt 2027 07:00",
+        "arrival": "vr 12 mrt 2027 om 07:00 (lokale tijd)",
+        "duration": "20u 10m",
+        "steps": [
+          {
+            "kind": "leg",
+            "dep": "16:50",
+            "arr": "19:00",
+            "dur": "1u 10m",
+            "from": "KNO Medan (Kualanamu)",
+            "to": "KUL Kuala Lumpur (T1)",
+            "airline": "Malaysia Airlines",
+            "fn": "MH 865 (B737 MAX 8)",
+            "bag": "20 kg ruim",
+            "cab": "7 kg cabin"
+          },
+          {
+            "kind": "layover",
+            "dur": "2u 40m",
+            "layKind": "self",
+            "text": "Kuala Lumpur (KUL T1) — losse boekingen, koffer ophalen & opnieuw inchecken bij Etihad."
+          },
+          {
+            "kind": "leg",
+            "dep": "21:40",
+            "arr": "00:50+1",
+            "dur": "7u 10m",
+            "from": "KUL Kuala Lumpur (T1)",
+            "to": "AUH Abu Dhabi (Terminal A)",
+            "airline": "Etihad Airways",
+            "fn": "EY 487 (B787-10)",
+            "bag": "25 kg ruim (€ 497)",
+            "cab": "7 kg cabin (geen pers. item)"
+          },
+          {
+            "kind": "layover",
+            "dur": "1u 30m",
+            "layKind": "normal",
+            "text": "Abu Dhabi (AUH Terminal A) — normale Etihad-overstap (bagage doorgelabeld)."
+          },
+          {
+            "kind": "leg",
+            "dep": "02:20+1",
+            "arr": "07:00+1",
+            "dur": "7u 40m",
+            "from": "AUH Abu Dhabi (Terminal A)",
+            "to": "AMS Amsterdam Schiphol",
+            "airline": "Etihad Airways",
+            "fn": "EY 043 (A321neo)",
+            "bag": "25 kg ruim (€ 497)",
+            "cab": "7 kg cabin (geen pers. item)"
+          }
+        ]
+      },
+      "meta": {}
+    },
+    {
+      "id": "ka-ga-12",
+      "pick": true,
+      "badge": "Beste 1-stop • +1 dag",
+      "badgeTone": "green",
+      "dateLabel": "Vr 12 mrt",
+      "depDate": "2027-03-12",
+      "airline": "Garuda Indonesia",
+      "single": true,
+      "transferType": "recheck",
+      "routeShort": "KNO → CGK (T3) → AMS",
+      "timesShort": "19:50 → 12:00 (+1)",
+      "durLabel": "22u 10m",
+      "durMin": 1330,
+      "stops": 1,
+      "bagLabel": "2 × 23 kg",
+      "bagKg": 46,
+      "price": 547,
+      "platforms": [
+        "Trip.com € 547",
+        "Google Flights € 565"
+      ],
+      "notes": [
+        "Beste totale prijs-kwaliteit als je 1 dag later (vr 12 mrt) kunt terugvliegen: directe vlucht CGK–AMS met 2 × 23 kg ruimbagage (vliegt niet op do 11 mrt).",
+        "Verkocht als 1 Garuda-ticket, maar let op: Trip.com meldt dat bij deze binnenlands→internationaal overstap in Jakarta (CGK T3, 4u 55m) de bagage mogelijk opgehaald en opnieuw ingecheckt moet worden."
+      ],
+      "links": [
+        {
+          "label": "Trip.com vr 12 mrt (€ 547)",
+          "url": "https://www.trip.com/flights/showfarefirst?dcity=kno&acity=ams&ddate=2027-03-12&triptype=ow&class=y&quantity=1&curr=EUR&locale=en-XX",
+          "primary": true
+        },
+        {
+          "label": "Google Flights (€ 565)",
+          "url": "https://www.google.com/travel/flights?curr=EUR&hl=nl&q=Flights%20from%20KNO%20to%20AMS%20on%202027-03-12%20one%20way"
+        }
+      ],
+      "outLeg": {
+        "title": "Vlucht 2: Medan (KNO) → Amsterdam",
+        "summary": "22u 10m • 1 tussenstop (CGK T3) • Aankomst za 13 mrt 2027 12:00",
+        "arrival": "za 13 mrt 2027 om 12:00 (lokale tijd)",
+        "duration": "22u 10m",
+        "steps": [
+          {
+            "kind": "leg",
+            "dep": "19:50",
+            "arr": "22:15",
+            "dur": "2u 25m",
+            "from": "KNO Medan (Kualanamu)",
+            "to": "CGK Jakarta (Terminal 3)",
+            "airline": "Garuda Indonesia",
+            "fn": "GA 193 (B737 MAX 8)",
+            "bag": "2 × 23 kg ruim",
+            "cab": "7 kg cabin + pers. item"
+          },
+          {
+            "kind": "layover",
+            "dur": "4u 55m",
+            "layKind": "warn",
+            "text": "Jakarta (CGK T3 → T3) — 1 Garuda-ticket, maar Trip.com meldt: bagage ophalen & opnieuw inchecken."
+          },
+          {
+            "kind": "leg",
+            "dep": "03:10+1",
+            "arr": "12:00+1",
+            "dur": "14u 50m",
+            "from": "CGK Jakarta (Terminal 3)",
+            "to": "AMS Amsterdam Schiphol",
+            "airline": "Garuda Indonesia",
+            "fn": "GA 088 (B777-300)",
+            "bag": "2 × 23 kg ruim",
+            "cab": "7 kg cabin + pers. item"
+          }
+        ]
+      },
+      "meta": {}
+    },
+    {
+      "id": "ka-gakl-11",
+      "pick": false,
+      "badge": "Doorgelabeld 1 ticket",
+      "badgeTone": "green",
+      "dateLabel": "Do 11 mrt",
+      "depDate": "2027-03-11",
+      "airline": "Garuda + KLM",
+      "single": true,
+      "transferType": "single",
+      "routeShort": "KNO → CGK → (KUL) → AMS",
+      "timesShort": "12:50 → 06:20 (+1)",
+      "durLabel": "23u 30m",
+      "durMin": 1410,
+      "stops": 1,
+      "bagLabel": "2 × 23 kg",
+      "bagKg": 46,
+      "price": 643,
+      "platforms": [
+        "Google Flights € 643–€ 662",
+        "Trip.com € 673"
+      ],
+      "notes": [
+        "Beste zorgeloze 1-ticket vlucht op do 11 mrt: Trip.com bevestigt expliciet dat je bagage in Jakarta (CGK T3) wordt doorgelabeld naar Amsterdam.",
+        "De stop in Kuala Lumpur (1u 20m) is een technische stop op hetzelfde KLM-toestel (KL 810) — geen bagage ophalen."
+      ],
+      "links": [
+        {
+          "label": "Google Flights (€ 643)",
+          "url": "https://www.google.com/travel/flights?curr=EUR&hl=nl&q=Flights%20from%20KNO%20to%20AMS%20on%202027-03-11%20one%20way",
+          "primary": true
+        },
+        {
+          "label": "Trip.com (€ 673)",
+          "url": "https://www.trip.com/flights/showfarefirst?dcity=kno&acity=ams&ddate=2027-03-11&triptype=ow&class=y&quantity=1&curr=EUR&locale=en-XX"
+        }
+      ],
+      "outLeg": {
+        "title": "Vlucht 2: Medan (KNO) → Amsterdam",
+        "summary": "23u 30m • CGK overstap + techn. stop KUL • Aankomst vr 12 mrt 2027 06:20",
+        "arrival": "vr 12 mrt 2027 om 06:20 (lokale tijd)",
+        "duration": "23u 30m",
+        "steps": [
+          {
+            "kind": "leg",
+            "dep": "12:50",
+            "arr": "15:15",
+            "dur": "2u 25m",
+            "from": "KNO Medan (Kualanamu)",
+            "to": "CGK Jakarta (Terminal 3)",
+            "airline": "Garuda Indonesia",
+            "fn": "GA 187 (B737-800)",
+            "bag": "2 × 23 kg ruim",
+            "cab": "7 kg cabin + pers. item"
+          },
+          {
+            "kind": "layover",
+            "dur": "4u 10m",
+            "layKind": "normal",
+            "text": "Jakarta (CGK Terminal 3) — bagage wordt doorgelabeld (niet ophalen)."
+          },
+          {
+            "kind": "leg",
+            "dep": "19:25",
+            "arr": "22:30",
+            "dur": "2u 05m",
+            "from": "CGK Jakarta (Terminal 3)",
+            "to": "KUL Kuala Lumpur",
+            "airline": "Garuda / op. door KLM",
+            "fn": "GA 9088 / KL 810 (B787-9)",
+            "bag": "2 × 23 kg ruim",
+            "cab": "7 kg cabin + pers. item"
+          },
+          {
+            "kind": "layover",
+            "dur": "1u 20m",
+            "layKind": "normal",
+            "text": "Kuala Lumpur (KUL) — technische stop op hetzelfde toestel KL 810 (bagage blijft aan boord)."
+          },
+          {
+            "kind": "leg",
+            "dep": "23:50",
+            "arr": "06:20+1",
+            "dur": "13u 30m",
+            "from": "KUL Kuala Lumpur",
+            "to": "AMS Amsterdam Schiphol",
+            "airline": "Garuda / op. door KLM",
+            "fn": "GA 9088 / KL 810 (B787-9)",
+            "bag": "2 × 23 kg ruim",
+            "cab": "7 kg cabin + pers. item"
+          }
+        ]
+      },
+      "meta": {}
+    },
+    {
+      "id": "ka-sqlx-11",
+      "pick": false,
+      "badge": "Snelste 2-stop • 1 ticket",
+      "badgeTone": "blue",
+      "dateLabel": "Do 11 mrt",
+      "depDate": "2027-03-11",
+      "airline": "Singapore Airlines + SWISS",
+      "single": true,
+      "transferType": "single",
+      "routeShort": "KNO → SIN → ZRH → AMS",
+      "timesShort": "20:25 → 09:00 (+1)",
+      "durLabel": "18u 35m",
+      "durMin": 1115,
+      "stops": 2,
+      "bagLabel": "Check tarief*",
+      "bagKg": 23,
+      "price": 705,
+      "platforms": [
+        "Google Flights € 705"
+      ],
+      "notes": [
+        "Snelste 2-stop op 1 ticket (18u 35m). Stabiel geprijsd op € 705 op 11, 12 en 13 maart.",
+        "Controleer bij het boeken of ruimbagage (meestal 23 kg) is inbegrepen in het gekozen Economy-tarief."
+      ],
+      "links": [
+        {
+          "label": "Google Flights (€ 705)",
+          "url": "https://www.google.com/travel/flights?curr=EUR&hl=nl&q=Flights%20from%20KNO%20to%20AMS%20on%202027-03-11%20one%20way",
+          "primary": true
+        }
+      ],
+      "outLeg": {
+        "title": "Vlucht 2: Medan (KNO) → Amsterdam",
+        "summary": "18u 35m • 2 tussenstops (SIN, ZRH) • Aankomst vr 12 mrt 2027 09:00",
+        "arrival": "vr 12 mrt 2027 om 09:00 (lokale tijd)",
+        "duration": "18u 35m",
+        "steps": [
+          {
+            "kind": "leg",
+            "dep": "20:25",
+            "arr": "23:05",
+            "dur": "1u 40m",
+            "from": "KNO Medan",
+            "to": "SIN Singapore",
+            "airline": "Singapore Airlines",
+            "fn": "SQ 995 (B737 MAX 8)",
+            "bag": "Check tarief*",
+            "cab": "7 kg cabin"
+          },
+          {
+            "kind": "layover",
+            "dur": "1u 00m",
+            "layKind": "normal",
+            "text": "Singapore (SIN) — normale overstap (1 ticket, doorgelabeld; vlot)."
+          },
+          {
+            "kind": "leg",
+            "dep": "00:05+1",
+            "arr": "06:10+1",
+            "dur": "13u 05m",
+            "from": "SIN Singapore",
+            "to": "ZRH Zürich",
+            "airline": "SWISS",
+            "fn": "LX 177",
+            "bag": "Check tarief*",
+            "cab": "8 kg cabin"
+          },
+          {
+            "kind": "layover",
+            "dur": "1u 05m",
+            "layKind": "normal",
+            "text": "Zürich (ZRH) — normale overstap (doorgelabeld)."
+          },
+          {
+            "kind": "leg",
+            "dep": "07:15+1",
+            "arr": "09:00+1",
+            "dur": "1u 45m",
+            "from": "ZRH Zürich",
+            "to": "AMS Amsterdam Schiphol",
+            "airline": "SWISS",
+            "fn": "LX 724",
+            "bag": "Check tarief*",
+            "cab": "8 kg cabin"
+          }
+        ]
+      },
+      "meta": {}
+    },
+    {
+      "id": "ka-ey-11-single",
+      "pick": false,
+      "badge": "1 ticket (geen self-transfer)",
+      "badgeTone": "blue",
+      "dateLabel": "Do 11 mrt",
+      "depDate": "2027-03-11",
+      "airline": "Malaysia + Etihad (1 ticket)",
+      "single": true,
+      "transferType": "single",
+      "routeShort": "KNO → KUL → AUH → AMS",
+      "timesShort": "16:50 → 07:00 (+1)",
+      "durLabel": "20u 10m",
+      "durMin": 1210,
+      "stops": 2,
+      "bagLabel": "25 kg (€ 808)",
+      "bagKg": 25,
+      "price": 752,
+      "platforms": [
+        "Google Flights € 752*",
+        "Trip.com € 786 / € 808 (25 kg)"
+      ],
+      "notes": [
+        "Zelfde route en tijden als het split-tarief (€ 497), maar hier op één beschermd ticket met beide overstappen normaal doorgelabeld.",
+        "Trip.com rekent € 786 (handbagage) of € 808 met 25 kg ruimbagage."
+      ],
+      "links": [
+        {
+          "label": "Google Flights (€ 752)",
+          "url": "https://www.google.com/travel/flights?curr=EUR&hl=nl&q=Flights%20from%20KNO%20to%20AMS%20on%202027-03-11%20one%20way",
+          "primary": true
+        },
+        {
+          "label": "Trip.com (€ 808)",
+          "url": "https://www.trip.com/flights/showfarefirst?dcity=kno&acity=ams&ddate=2027-03-11&triptype=ow&class=y&quantity=1&curr=EUR&locale=en-XX"
+        }
+      ],
+      "outLeg": {
+        "title": "Vlucht 2: Medan (KNO) → Amsterdam",
+        "summary": "20u 10m • 2 tussenstops (KUL, AUH) • Aankomst vr 12 mrt 2027 07:00",
+        "arrival": "vr 12 mrt 2027 om 07:00 (lokale tijd)",
+        "duration": "20u 10m",
+        "steps": [
+          {
+            "kind": "leg",
+            "dep": "16:50",
+            "arr": "19:00",
+            "dur": "1u 10m",
+            "from": "KNO Medan",
+            "to": "KUL Kuala Lumpur (T1)",
+            "airline": "Malaysia Airlines",
+            "fn": "MH 865 (B737 MAX 8)",
+            "bag": "25 kg ruim (€ 808)",
+            "cab": "7 kg cabin"
+          },
+          {
+            "kind": "layover",
+            "dur": "2u 40m",
+            "layKind": "normal",
+            "text": "Kuala Lumpur (KUL T1) — normale overstap (1 ticket, doorgelabeld)."
+          },
+          {
+            "kind": "leg",
+            "dep": "21:40",
+            "arr": "00:50+1",
+            "dur": "7u 10m",
+            "from": "KUL Kuala Lumpur (T1)",
+            "to": "AUH Abu Dhabi (Terminal A)",
+            "airline": "Etihad Airways",
+            "fn": "EY 487 (B787-10)",
+            "bag": "25 kg ruim (€ 808)",
+            "cab": "7 kg cabin"
+          },
+          {
+            "kind": "layover",
+            "dur": "1u 30m",
+            "layKind": "normal",
+            "text": "Abu Dhabi (AUH Terminal A) — normale Etihad-overstap."
+          },
+          {
+            "kind": "leg",
+            "dep": "02:20+1",
+            "arr": "07:00+1",
+            "dur": "7u 40m",
+            "from": "AUH Abu Dhabi (Terminal A)",
+            "to": "AMS Amsterdam Schiphol",
+            "airline": "Etihad Airways",
+            "fn": "EY 043 (A321neo)",
+            "bag": "25 kg ruim (€ 808)",
+            "cab": "7 kg cabin"
+          }
+        ]
+      },
+      "meta": {}
+    },
+    {
+      "id": "ka-mhkl-11",
+      "pick": false,
+      "badge": "Wo 10 mrt € 758 • KUL re-check",
+      "badgeTone": "amber",
+      "dateLabel": "Do 11 mrt",
+      "depDate": "2027-03-11",
+      "airline": "Malaysia + KLM",
+      "single": true,
+      "transferType": "recheck",
+      "routeShort": "KNO → KUL → AMS",
+      "timesShort": "16:50 → 06:20 (+1)",
+      "durLabel": "19u 30m",
+      "durMin": 1170,
+      "stops": 1,
+      "bagLabel": "0 / 23 kg (€ 891)",
+      "bagKg": 23,
+      "price": 802,
+      "platforms": [
+        "Google Flights € 802 (0 kg)",
+        "Trip.com € 831 / € 891 (23 kg)"
+      ],
+      "notes": [
+        "Snelle 1-stop vlucht (19u 30m). Op wo 10 mrt € 758 op Google Flights.",
+        "Trip.com meldt op dit KLM/MH-tarief: bagage ophalen en opnieuw inchecken op KUL (4u 50m de tijd).",
+        "Voor ruimbagage (1 × 23 kg) betaal je € 891 op Trip.com."
+      ],
+      "links": [
+        {
+          "label": "Google Flights do 11 mrt (€ 802)",
+          "url": "https://www.google.com/travel/flights?curr=EUR&hl=nl&q=Flights%20from%20KNO%20to%20AMS%20on%202027-03-11%20one%20way",
+          "primary": true
+        },
+        {
+          "label": "Google Flights wo 10 mrt (€ 758)",
+          "url": "https://www.google.com/travel/flights?curr=EUR&hl=nl&q=Flights%20from%20KNO%20to%20AMS%20on%202027-03-10%20one%20way"
+        },
+        {
+          "label": "Trip.com (€ 891 incl. 23 kg)",
+          "url": "https://www.trip.com/flights/showfarefirst?dcity=kno&acity=ams&ddate=2027-03-11&triptype=ow&class=y&quantity=1&curr=EUR&locale=en-XX"
+        }
+      ],
+      "outLeg": {
+        "title": "Vlucht 2: Medan (KNO) → Amsterdam",
+        "summary": "19u 30m • 1 tussenstop (KUL) • Aankomst vr 12 mrt 2027 06:20",
+        "arrival": "vr 12 mrt 2027 om 06:20 (lokale tijd)",
+        "duration": "19u 30m",
+        "steps": [
+          {
+            "kind": "leg",
+            "dep": "16:50",
+            "arr": "19:00",
+            "dur": "1u 10m",
+            "from": "KNO Medan",
+            "to": "KUL Kuala Lumpur",
+            "airline": "Malaysia Airlines / KL 4123",
+            "fn": "MH 865 / KL 4123 (B737 MAX 8)",
+            "bag": "23 kg (€ 891) / 0 kg",
+            "cab": "7 kg cabin"
+          },
+          {
+            "kind": "layover",
+            "dur": "4u 50m",
+            "layKind": "warn",
+            "text": "Kuala Lumpur (KUL) — 1 itinerary, maar Trip.com meldt: bagage ophalen & opnieuw inchecken."
+          },
+          {
+            "kind": "leg",
+            "dep": "23:50",
+            "arr": "06:20+1",
+            "dur": "13u 30m",
+            "from": "KUL Kuala Lumpur",
+            "to": "AMS Amsterdam Schiphol",
+            "airline": "KLM",
+            "fn": "KL 810 (B787)",
+            "bag": "23 kg (€ 891) / 0 kg",
+            "cab": "7 kg cabin"
+          }
+        ]
+      },
+      "meta": {}
+    },
+    {
+      "id": "ka-sq-11",
+      "pick": false,
+      "badge": "Snelste! • Student € 565",
+      "badgeTone": "blue",
+      "dateLabel": "Do 11 mrt",
+      "depDate": "2027-03-11",
+      "airline": "Singapore Airlines",
+      "single": true,
+      "transferType": "single",
+      "routeShort": "KNO → SIN → AMS",
+      "timesShort": "20:25 → 06:55 (+1)",
+      "durLabel": "16u 30m",
+      "durMin": 990,
+      "stops": 1,
+      "bagLabel": "30 kg ruim",
+      "bagKg": 30,
+      "price": 1094,
+      "platforms": [
+        "Google Flights € 1.094",
+        "Trip.com € 1.185 (std) / € 565 (student)"
+      ],
+      "notes": [
+        "Snelste route totaal (16u 30m, 1 stop in Singapore, 30 kg ruimbagage inbegrepen).",
+        "Tip voor 18–29 jaar: Trip.com toont een Student Ticket van € 565 met 40 kg ruimbagage (controleer voorwaarden & studentenbewijs).",
+        "Let op: de overstap in Singapore is slechts 50 minuten (minimum connectietijd, wel 1 SQ-ticket en doorgelabeld)."
+      ],
+      "links": [
+        {
+          "label": "Google Flights (€ 1.094)",
+          "url": "https://www.google.com/travel/flights?curr=EUR&hl=nl&q=Flights%20from%20KNO%20to%20AMS%20on%202027-03-11%20one%20way",
+          "primary": true
+        },
+        {
+          "label": "Trip.com (€ 1.185 / student € 565)",
+          "url": "https://www.trip.com/flights/showfarefirst?dcity=kno&acity=ams&ddate=2027-03-11&triptype=ow&class=y&quantity=1&curr=EUR&locale=en-XX"
+        }
+      ],
+      "outLeg": {
+        "title": "Vlucht 2: Medan (KNO) → Amsterdam",
+        "summary": "16u 30m • 1 tussenstop (SIN) • Aankomst vr 12 mrt 2027 06:55",
+        "arrival": "vr 12 mrt 2027 om 06:55 (lokale tijd)",
+        "duration": "16u 30m",
+        "steps": [
+          {
+            "kind": "leg",
+            "dep": "20:25",
+            "arr": "23:05",
+            "dur": "1u 40m",
+            "from": "KNO Medan",
+            "to": "SIN Singapore (Changi)",
+            "airline": "Singapore Airlines",
+            "fn": "SQ 995 (B737 MAX 8)",
+            "bag": "30 kg ruim (student 40 kg)",
+            "cab": "7 kg + pers. item"
+          },
+          {
+            "kind": "layover",
+            "dur": "0u 50m",
+            "layKind": "normal",
+            "text": "Singapore (SIN) — normale SQ-overstap (doorgelabeld; krappe 50 min)."
+          },
+          {
+            "kind": "leg",
+            "dep": "23:55",
+            "arr": "06:55+1",
+            "dur": "14u 00m",
+            "from": "SIN Singapore (Changi)",
+            "to": "AMS Amsterdam Schiphol",
+            "airline": "Singapore Airlines",
+            "fn": "SQ 324 (B777)",
+            "bag": "30 kg ruim (student 40 kg)",
+            "cab": "7 kg + pers. item"
+          }
+        ]
+      },
+      "meta": {}
+    }
+  ]
+}

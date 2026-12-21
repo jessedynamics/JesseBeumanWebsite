@@ -1,0 +1,1633 @@
+{
+  "points": {
+    "soq": {
+      "id": "soq",
+      "name": "Sorong (SOQ)",
+      "coords": {
+        "lat": -0.892,
+        "lng": 131.288
+      }
+    },
+    "kno": {
+      "id": "kno",
+      "name": "Medan (KNO)",
+      "coords": {
+        "lat": 3.642,
+        "lng": 98.885
+      }
+    },
+    "bl": {
+      "id": "bl",
+      "name": "Bukit Lawang",
+      "coords": {
+        "lat": 3.553,
+        "lng": 98.133
+      }
+    },
+    "ber": {
+      "id": "ber",
+      "name": "Berastagi",
+      "coords": {
+        "lat": 3.189,
+        "lng": 98.508
+      }
+    },
+    "toba": {
+      "id": "toba",
+      "name": "Lake Toba (Samosir)",
+      "coords": {
+        "lat": 2.667,
+        "lng": 98.859
+      }
+    },
+    "ket": {
+      "id": "ket",
+      "name": "Ketambe",
+      "coords": {
+        "lat": 3.681,
+        "lng": 97.651
+      }
+    },
+    "weh": {
+      "id": "weh",
+      "name": "Pulau Weh",
+      "coords": {
+        "lat": 5.888,
+        "lng": 95.317
+      }
+    },
+    "pen": {
+      "id": "pen",
+      "name": "Penang",
+      "coords": {
+        "lat": 5.414,
+        "lng": 100.329
+      }
+    },
+    "cam": {
+      "id": "cam",
+      "name": "Cameron Highlands",
+      "coords": {
+        "lat": 4.47,
+        "lng": 101.379
+      }
+    },
+    "tn": {
+      "id": "tn",
+      "name": "Taman Negara",
+      "coords": {
+        "lat": 4.384,
+        "lng": 102.404
+      }
+    },
+    "perh": {
+      "id": "perh",
+      "name": "Perhentian Islands",
+      "coords": {
+        "lat": 5.908,
+        "lng": 102.735
+      }
+    },
+    "kul": {
+      "id": "kul",
+      "name": "Kuala Lumpur (KUL)",
+      "coords": {
+        "lat": 3.139,
+        "lng": 101.687
+      }
+    },
+    "sdk": {
+      "id": "sdk",
+      "name": "Sandakan (SDK)",
+      "coords": {
+        "lat": 5.84,
+        "lng": 118.08
+      }
+    },
+    "sep": {
+      "id": "sep",
+      "name": "Sepilok",
+      "coords": {
+        "lat": 5.864,
+        "lng": 117.949
+      }
+    },
+    "kin": {
+      "id": "kin",
+      "name": "Kinabatangan (Sukau)",
+      "coords": {
+        "lat": 5.529,
+        "lng": 118.288
+      }
+    },
+    "kun": {
+      "id": "kun",
+      "name": "Kundasang / Mt Kinabalu",
+      "coords": {
+        "lat": 5.995,
+        "lng": 116.565
+      }
+    },
+    "bki": {
+      "id": "bki",
+      "name": "Kota Kinabalu (BKI)",
+      "coords": {
+        "lat": 5.98,
+        "lng": 116.075
+      }
+    },
+    "kud": {
+      "id": "kud",
+      "name": "Kudat / Tip of Borneo",
+      "coords": {
+        "lat": 7.028,
+        "lng": 116.743
+      }
+    },
+    "sem": {
+      "id": "sem",
+      "name": "Semporna / Mabul",
+      "coords": {
+        "lat": 4.481,
+        "lng": 118.611
+      }
+    },
+    "kch": {
+      "id": "kch",
+      "name": "Kuching (Sarawak)",
+      "coords": {
+        "lat": 1.553,
+        "lng": 110.359
+      }
+    },
+    "belum": {
+      "id": "belum",
+      "name": "Royal Belum",
+      "coords": {
+        "lat": 5.552,
+        "lng": 101.345
+      }
+    },
+    "ipoh": {
+      "id": "ipoh",
+      "name": "Ipoh",
+      "coords": {
+        "lat": 4.597,
+        "lng": 101.09
+      }
+    },
+    "melaka": {
+      "id": "melaka",
+      "name": "Melaka",
+      "coords": {
+        "lat": 2.189,
+        "lng": 102.25
+      }
+    },
+    "langk": {
+      "id": "langk",
+      "name": "Langkawi",
+      "coords": {
+        "lat": 6.35,
+        "lng": 99.8
+      }
+    }
+  },
+  "scenarios": {
+    "s1a": {
+      "id": "s1a",
+      "title": "1A. Sumatra + Overland Sumatra (+2 wkn)",
+      "short": "Sumatra → Bukit Lawang → Berastagi → Lake Toba → Ketambe / Pulau Weh",
+      "lead": "Laagste dagbudget en € 0 extra vluchten voor je vriendin: ze reist na 11 maart gewoon overland door op Noord-Sumatra.",
+      "color": "#0E7490",
+      "soqFlight": "€ 344–€ 416 (SOQ → KNO, 4 mrt)",
+      "amsFlight": "€ 441–€ 547 (KNO → AMS, 11/12 mrt)",
+      "extraHop": "€ 0 (alles overland / boot)",
+      "dailyBudget": "€ 25–€ 35 / dag",
+      "visa": "e-VOA >30 dgn: verlengen (+ca. € 25)",
+      "visaTone": "warn",
+      "flightDoc": "vluchten-sumatra-overzicht-20-dec-2026.html",
+      "flightDocLabel": "Vluchten Sumatra (20 dec)",
+      "stops": [
+        {
+          "id": "s1a-soq",
+          "place": "soq",
+          "role": "start",
+          "num": "1",
+          "when": "Do 4 mrt",
+          "badge": "Vertrek",
+          "badgeTone": "b-navy",
+          "title": "Sorong (SOQ) — Einde Raja Ampat",
+          "acts": [
+            "09:00-ferry vanuit Waisai",
+            "Evt. nacht Sorong bij 08:15-vlucht"
+          ],
+          "budget": "Vlucht los: € 344–€ 416 naar KNO",
+          "next": [
+            {
+              "label": "Medan (KNO)",
+              "targetStop": "s1a-kno"
+            },
+            {
+              "label": "Of Borneo (SDK/BKI)",
+              "targetScenario": "s2a"
+            }
+          ]
+        },
+        {
+          "id": "s1a-kno",
+          "place": "kno",
+          "role": "samen",
+          "num": "2",
+          "conn": {
+            "type": "flight",
+            "text": "✈️ SOQ → KNO • 7u 50m (Garuda € 416, 23 kg) of nacht CGK (Lion € 344, 10 kg)"
+          },
+          "when": "Do 4 / Vr 5 mrt",
+          "badge": "Samen",
+          "badgeTone": "b-teal",
+          "title": "Medan (KNO) — Start Sumatra",
+          "acts": [
+            "Overstap naar jungle",
+            "Bij aankomst 19:55+: nacht bij KNO"
+          ],
+          "budget": "Taxi/transfer Bukit Lawang ≈ € 30–€ 45/auto",
+          "next": [
+            {
+              "label": "Bukit Lawang",
+              "targetStop": "s1a-bl"
+            }
+          ]
+        },
+        {
+          "id": "s1a-bl",
+          "place": "bl",
+          "role": "samen",
+          "num": "3",
+          "conn": {
+            "type": "land",
+            "text": "🚐 ±3–4u overland rijden"
+          },
+          "when": "5–10 mrt • Samen",
+          "badge": "Samen (jungle)",
+          "badgeTone": "b-teal",
+          "title": "Bukit Lawang (Gunung Leuser)",
+          "acts": [
+            "2-daagse jungletrekking",
+            "Wilde orang-oetans",
+            "Tubing op de rivier",
+            "Nachtwandeling & vleermuisgrot"
+          ],
+          "budget": "€ 25–€ 40 / dag (+ trek)",
+          "next": [
+            {
+              "label": "Terug naar KNO (jij → AMS)",
+              "targetStop": "s1a-jij"
+            },
+            {
+              "label": "Berastagi (vriendin)",
+              "targetStop": "s1a-ber"
+            },
+            {
+              "label": "Of hop Penang (1B)",
+              "targetScenario": "s1b"
+            }
+          ]
+        },
+        {
+          "id": "s1a-jij",
+          "place": "kno",
+          "role": "jij",
+          "num": "✈",
+          "splitLabel": "✂️ Splitsing op 11/12 maart — jij naar huis, vriendin blijft",
+          "conn": {
+            "type": "land",
+            "text": "🚐 ±3–4u terug naar KNO"
+          },
+          "when": "Do 11 / Vr 12 mrt",
+          "badge": "Jij → AMS",
+          "badgeTone": "b-navy",
+          "title": "Jij: KNO → Amsterdam",
+          "acts": [
+            "Do 11 mrt: Batik+TK € 456 (20/23 kg)",
+            "Vr 12 mrt: Garuda 1-stop € 547 (2×23 kg)",
+            "Do 11 mrt: Garuda+KLM € 643 (doorgelabeld)"
+          ],
+          "budget": "Terugvlucht los: € 441–€ 643",
+          "next": []
+        },
+        {
+          "id": "s1a-ber",
+          "place": "ber",
+          "role": "vriendin",
+          "num": "4",
+          "conn": {
+            "type": "land",
+            "text": "🚐 ±4–5u minibus overland"
+          },
+          "when": "11–13 mrt • Vriendin",
+          "badge": "Vriendin (+2 wkn)",
+          "badgeTone": "b-orange",
+          "title": "Berastagi (Hoogland)",
+          "acts": [
+            "Zonsopgang Sibayak-vulkaan",
+            "Warmwaterbronnen",
+            "Lokale fruitmarkt",
+            "Koeler bergklimaat"
+          ],
+          "budget": "€ 22–€ 30 / dag",
+          "next": [
+            {
+              "label": "Lake Toba",
+              "targetStop": "s1a-toba"
+            }
+          ]
+        },
+        {
+          "id": "s1a-toba",
+          "place": "toba",
+          "role": "vriendin",
+          "num": "5",
+          "conn": {
+            "type": "land",
+            "text": "🚐 ±4u bus + korte ferry naar Samosir"
+          },
+          "when": "13–18 mrt • Vriendin",
+          "badge": "Vriendin (+2 wkn)",
+          "badgeTone": "b-orange",
+          "title": "Lake Toba (Samosir Island)",
+          "acts": [
+            "Scootertocht rond eiland",
+            "Zwemmen in kratermeer",
+            "Batak-dorpjes & watervallen",
+            "Goedkope lakefront guesthouses"
+          ],
+          "budget": "€ 22–€ 32 / dag",
+          "next": [
+            {
+              "label": "Optioneel: Ketambe",
+              "targetStop": "s1a-ket"
+            },
+            {
+              "label": "Optioneel: Pulau Weh",
+              "targetStop": "s1a-weh"
+            }
+          ]
+        },
+        {
+          "id": "s1a-ket",
+          "place": "ket",
+          "role": "opt",
+          "num": "A",
+          "conn": {
+            "type": "land",
+            "text": "🚐 Lange busrit (±7–9u via Kutacane)"
+          },
+          "when": "Optioneel • 18–22 mrt",
+          "badge": "Optie A (jungle)",
+          "badgeTone": "b-amber",
+          "title": "Ketambe (Gunung Leuser)",
+          "acts": [
+            "Rustiger dan Bukit Lawang",
+            "Wilde orang-oetans",
+            "Diepere jungle-sfeer",
+            "Basic homestays"
+          ],
+          "budget": "€ 25–€ 35 / dag",
+          "next": [
+            {
+              "label": "Terug via KNO → AMS",
+              "targetStop": "s1a-kno"
+            }
+          ]
+        },
+        {
+          "id": "s1a-weh",
+          "place": "weh",
+          "role": "opt",
+          "num": "B",
+          "conn": {
+            "type": "land",
+            "text": "🚌 Nachtbus Medan→Banda Aceh + ferry"
+          },
+          "when": "Optioneel • 18–24 mrt",
+          "badge": "Optie B (duiken)",
+          "badgeTone": "b-amber",
+          "title": "Pulau Weh (Aceh)",
+          "acts": [
+            "Goedkoop duiken & snorkelen",
+            "Rustige baaien (Iboih)",
+            "Schildpadden & rifhaaien",
+            "Terug via BTJ/KNO → AMS"
+          ],
+          "budget": "€ 25–€ 38 / dag (+ duiken)",
+          "next": [
+            {
+              "label": "Of kies hop Maleisië (1B)",
+              "targetScenario": "s1b"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "soq",
+          "to": "kno",
+          "style": "flight",
+          "color": "#0B3553"
+        },
+        {
+          "from": "kno",
+          "to": "bl",
+          "style": "land",
+          "color": "#0E7490"
+        },
+        {
+          "from": "bl",
+          "to": "ber",
+          "style": "land",
+          "color": "#EA580C"
+        },
+        {
+          "from": "ber",
+          "to": "toba",
+          "style": "land",
+          "color": "#EA580C"
+        },
+        {
+          "from": "toba",
+          "to": "ket",
+          "style": "opt",
+          "color": "#D97706"
+        },
+        {
+          "from": "toba",
+          "to": "weh",
+          "style": "opt",
+          "color": "#D97706"
+        }
+      ]
+    },
+    "s1b": {
+      "id": "s1b",
+      "title": "1B. Sumatra + € 20–€ 40 Hop naar Maleisië (+2 wkn)",
+      "short": "Bukit Lawang → Hop Penang → Cameron Highlands → Taman Negara / Perhentian → KUL",
+      "lead": "Slimste low-budget truc vanuit Sumatra: de korte hop van € 20–€ 40 naar Penang/KUL verdient zichzelf vaak terug op het ticket naar huis én omzeilt e-VOA verlenging.",
+      "color": "#0284C7",
+      "soqFlight": "€ 344–€ 416 (SOQ → KNO, 4 mrt)",
+      "amsFlight": "€ 441–€ 547 (KNO → AMS, 11/12 mrt)",
+      "extraHop": "€ 20–€ 40 (AirAsia KNO → PEN/KUL)",
+      "dailyBudget": "€ 30–€ 42 / dag",
+      "visa": "Maleisië 90 dgn gratis visumvrij!",
+      "visaTone": "good",
+      "flightDoc": "vluchten-sumatra-overzicht-20-dec-2026.html",
+      "flightDocLabel": "Vluchten Sumatra (20 dec)",
+      "stops": [
+        {
+          "id": "s1b-soq",
+          "place": "soq",
+          "role": "start",
+          "num": "1",
+          "when": "Do 4 mrt",
+          "badge": "Vertrek",
+          "badgeTone": "b-navy",
+          "title": "Sorong (SOQ) — Einde Raja Ampat",
+          "acts": [
+            "09:00-ferry vanuit Waisai",
+            "Direct door op middag- of ochtendvlucht"
+          ],
+          "budget": "Vlucht los: € 344–€ 416 naar KNO",
+          "next": [
+            {
+              "label": "Medan (KNO)",
+              "targetStop": "s1b-bl"
+            }
+          ]
+        },
+        {
+          "id": "s1b-bl",
+          "place": "bl",
+          "role": "samen",
+          "num": "2",
+          "conn": {
+            "type": "flight",
+            "text": "✈️ SOQ → KNO (€ 344–€ 416) + 🚐 ±3–4u naar jungle"
+          },
+          "when": "5–10 mrt • Samen",
+          "badge": "Samen (jungle)",
+          "badgeTone": "b-teal",
+          "title": "Bukit Lawang (Gunung Leuser)",
+          "acts": [
+            "Orang-oetans in het wild",
+            "Jungletrekking (2 dgn)",
+            "Tubing op Bohorok-rivier"
+          ],
+          "budget": "€ 25–€ 40 / dag",
+          "next": [
+            {
+              "label": "Jij: KNO → AMS",
+              "targetStop": "s1b-jij"
+            },
+            {
+              "label": "Vriendin: Hop Penang",
+              "targetStop": "s1b-pen"
+            }
+          ]
+        },
+        {
+          "id": "s1b-jij",
+          "place": "kno",
+          "role": "jij",
+          "num": "✈",
+          "splitLabel": "✂️ Splitsing op 11/12 maart — jij naar huis, vriendin hopt naar Maleisië",
+          "conn": {
+            "type": "land",
+            "text": "🚐 ±3–4u naar vliegveld KNO"
+          },
+          "when": "Do 11 / Vr 12 mrt",
+          "badge": "Jij → AMS",
+          "badgeTone": "b-navy",
+          "title": "Jij: KNO → Amsterdam",
+          "acts": [
+            "Batik+TK € 456 (do 11 mrt)",
+            "Garuda 1-stop € 547 (vr 12 mrt, 2×23 kg)",
+            "Garuda+KLM € 643 (do 11 mrt)"
+          ],
+          "budget": "Terugvlucht los: € 441–€ 643",
+          "next": []
+        },
+        {
+          "id": "s1b-pen",
+          "place": "pen",
+          "role": "vriendin",
+          "num": "3",
+          "conn": {
+            "type": "hop",
+            "text": "✈️ AirAsia KNO → PEN (ca. 1u, ± € 20–€ 40!)"
+          },
+          "when": "11–14 mrt • Vriendin",
+          "badge": "Vriendin (+2 wkn)",
+          "badgeTone": "b-orange",
+          "title": "Penang (George Town)",
+          "acts": [
+            "Beste street food van Azië",
+            "Street art & erfgoed",
+            "Penang Hill & Kek Lok Si",
+            "Goedkope hostels"
+          ],
+          "budget": "€ 28–€ 38 / dag",
+          "next": [
+            {
+              "label": "Cameron Highlands",
+              "targetStop": "s1b-cam"
+            },
+            {
+              "label": "Perhentian Islands",
+              "targetStop": "s1b-perh"
+            }
+          ]
+        },
+        {
+          "id": "s1b-cam",
+          "place": "cam",
+          "role": "vriendin",
+          "num": "4",
+          "conn": {
+            "type": "land",
+            "text": "🚌 ±4–5u bus vanaf Penang"
+          },
+          "when": "14–16 mrt • Vriendin",
+          "badge": "Vriendin (+2 wkn)",
+          "badgeTone": "b-orange",
+          "title": "Cameron Highlands",
+          "acts": [
+            "Theeplantages",
+            "Mossy Forest wandelen",
+            "Koel bergklimaat",
+            "Aardbeienfarms"
+          ],
+          "budget": "€ 28–€ 38 / dag",
+          "next": [
+            {
+              "label": "Taman Negara",
+              "targetStop": "s1b-tn"
+            },
+            {
+              "label": "Perhentian Islands",
+              "targetStop": "s1b-perh"
+            }
+          ]
+        },
+        {
+          "id": "s1b-perh",
+          "place": "perh",
+          "role": "opt",
+          "num": "5",
+          "conn": {
+            "type": "land",
+            "text": "🚌 ±5–6u bus + 30m boot (oostkust opent in mrt!)"
+          },
+          "when": "16–22 mrt • Vriendin",
+          "badge": "Top maart-strand",
+          "badgeTone": "b-amber",
+          "title": "Perhentian Islands",
+          "acts": [
+            "Snorkelen met schildpadden",
+            "Goedkoop duiken",
+            "Witte stranden",
+            "Net na moessonseizoen"
+          ],
+          "budget": "€ 32–€ 45 / dag",
+          "next": [
+            {
+              "label": "Kuala Lumpur → AMS",
+              "targetStop": "s1b-kul"
+            }
+          ]
+        },
+        {
+          "id": "s1b-tn",
+          "place": "tn",
+          "role": "opt",
+          "num": "A",
+          "conn": {
+            "type": "land",
+            "text": "🚌 ±4–5u overland"
+          },
+          "when": "Optioneel • 2–3 dgn",
+          "badge": "Extra jungle",
+          "badgeTone": "b-amber",
+          "title": "Taman Negara",
+          "acts": [
+            "Oeroud regenwoud",
+            "Canopy walk",
+            "Nachtsafari",
+            "Rivierboot"
+          ],
+          "budget": "€ 28–€ 40 / dag",
+          "next": [
+            {
+              "label": "Kuala Lumpur → AMS",
+              "targetStop": "s1b-kul"
+            }
+          ]
+        },
+        {
+          "id": "s1b-kul",
+          "place": "kul",
+          "role": "vriendin",
+          "num": "6",
+          "conn": {
+            "type": "land",
+            "text": "🚌 ±3–4u bus (vanuit TN/Cam) of binnenl. vlucht"
+          },
+          "when": "23–25 mrt • Naar huis",
+          "badge": "Terug vanaf KUL",
+          "badgeTone": "b-orange",
+          "title": "Kuala Lumpur (KUL → AMS)",
+          "acts": [
+            "Batu Caves & skyline",
+            "Street food Jalan Alor",
+            "Vaak € 50–€ 120 goedkoper terug naar AMS dan KNO!"
+          ],
+          "budget": "Hop KNO→PEN verdient zich terug",
+          "next": [
+            {
+              "label": "Vergelijk met Borneo (2B)",
+              "targetScenario": "s2b"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "soq",
+          "to": "kno",
+          "style": "flight",
+          "color": "#0B3553"
+        },
+        {
+          "from": "kno",
+          "to": "bl",
+          "style": "land",
+          "color": "#0E7490"
+        },
+        {
+          "from": "kno",
+          "to": "pen",
+          "style": "flight",
+          "color": "#EA580C"
+        },
+        {
+          "from": "pen",
+          "to": "cam",
+          "style": "land",
+          "color": "#EA580C"
+        },
+        {
+          "from": "cam",
+          "to": "perh",
+          "style": "land",
+          "color": "#EA580C"
+        },
+        {
+          "from": "cam",
+          "to": "tn",
+          "style": "opt",
+          "color": "#D97706"
+        },
+        {
+          "from": "tn",
+          "to": "kul",
+          "style": "opt",
+          "color": "#D97706"
+        },
+        {
+          "from": "perh",
+          "to": "kul",
+          "style": "land",
+          "color": "#EA580C"
+        }
+      ]
+    },
+    "s2a": {
+      "id": "s2a",
+      "title": "2A. Borneo (Sabah) + Overland Sabah (+2 wkn)",
+      "short": "SDK → Sepilok & Kinabatangan → (Jij BKI→AMS) → Kundasang → Kota Kinabalu → Kudat / Semporna",
+      "lead": "Supermakkelijk en 90 dagen gratis visumvrij in Maleisië! Alles in Sabah ligt langs één logische busroute zonder extra vliegkosten.",
+      "color": "#EA580C",
+      "soqFlight": "€ 377–€ 428 (SOQ → SDK/BKI, 4 mrt)",
+      "amsFlight": "€ 403–€ 469 (BKI → AMS, 11 mrt)",
+      "extraHop": "€ 0 (alles overland met bus)",
+      "dailyBudget": "€ 30–€ 45 / dag",
+      "visa": "Maleisië 90 dgn gratis visumvrij!",
+      "visaTone": "good",
+      "flightDoc": "vluchten-borneo-overzicht-20-dec-2026.html",
+      "flightDocLabel": "Vluchten Borneo (20 dec)",
+      "stops": [
+        {
+          "id": "s2a-soq",
+          "place": "soq",
+          "role": "start",
+          "num": "1",
+          "when": "Do 4 mrt",
+          "badge": "Vertrek",
+          "badgeTone": "b-navy",
+          "title": "Sorong (SOQ) — Einde Raja Ampat",
+          "acts": [
+            "09:00-ferry vanuit Waisai",
+            "Naar SDK is 13:30-vlucht ideaal (€ 400 incl. 20 kg)"
+          ],
+          "budget": "Vlucht los: € 377–€ 428 naar BKI/SDK",
+          "next": [
+            {
+              "label": "Sandakan (SDK)",
+              "targetStop": "s2a-sep"
+            },
+            {
+              "label": "Of Sumatra (KNO)",
+              "targetScenario": "s1a"
+            }
+          ]
+        },
+        {
+          "id": "s2a-sep",
+          "place": "sep",
+          "role": "samen",
+          "num": "2",
+          "conn": {
+            "type": "flight",
+            "text": "✈️ SOQ → SDK (vr 5 mrt 11:25, Garuda+MH € 400, 20 kg)"
+          },
+          "when": "5–6 mrt • Samen",
+          "badge": "Samen",
+          "badgeTone": "b-teal",
+          "title": "Sepilok (bij Sandakan)",
+          "acts": [
+            "Orang-oetan opvangcentrum",
+            "Bornean Sun Bear centre",
+            "Rainforest Discovery Centre (canopy)"
+          ],
+          "budget": "€ 35–€ 50 / dag",
+          "next": [
+            {
+              "label": "Kinabatangan-rivier",
+              "targetStop": "s2a-kin"
+            }
+          ]
+        },
+        {
+          "id": "s2a-kin",
+          "place": "kin",
+          "role": "samen",
+          "num": "3",
+          "conn": {
+            "type": "land",
+            "text": "🚐 ±2–2,5u rijden vanaf Sepilok"
+          },
+          "when": "6–9 mrt • Samen",
+          "badge": "Samen (wildlife)",
+          "badgeTone": "b-teal",
+          "title": "Kinabatangan-rivier (Sukau)",
+          "acts": [
+            "Ochtend- & avondsafari per boot",
+            "Dwergolifanten & neusapen",
+            "Neushoornvogels & krokodillen",
+            "Goedkoopst: hostels/dorm-lodges"
+          ],
+          "budget": "Pakket 3d/2n (basis): ca. € 110–€ 200 pp",
+          "next": [
+            {
+              "label": "BKI (jij → AMS)",
+              "targetStop": "s2a-jij"
+            },
+            {
+              "label": "Kundasang (vriendin)",
+              "targetStop": "s2a-kun"
+            },
+            {
+              "label": "Optioneel: Semporna",
+              "targetStop": "s2a-sem"
+            }
+          ]
+        },
+        {
+          "id": "s2a-jij",
+          "place": "bki",
+          "role": "jij",
+          "num": "✈",
+          "splitLabel": "✂️ Splitsing rond 10/11 maart — jij vliegt vanaf BKI naar huis (sneller & goedkoper dan SDK)",
+          "conn": {
+            "type": "land",
+            "text": "🚌 ±5–6u bus SDK/Kinabatangan → BKI"
+          },
+          "when": "Do 11 mrt",
+          "badge": "Jij → AMS",
+          "badgeTone": "b-navy",
+          "title": "Jij: BKI → Amsterdam",
+          "acts": [
+            "MH+Qatar € 403–€ 411 (22u, 20 kg)",
+            "China Southern 1-stop € 469 (23 kg)",
+            "MH+Etihad € 447 (21u 55m, 20 kg)"
+          ],
+          "budget": "Terugvlucht los: € 403–€ 469",
+          "next": []
+        },
+        {
+          "id": "s2a-kun",
+          "place": "kun",
+          "role": "vriendin",
+          "num": "4",
+          "conn": {
+            "type": "land",
+            "text": "🚌 Onderweg op de route SDK → BKI"
+          },
+          "when": "11–14 mrt • Vriendin",
+          "badge": "Vriendin (+2 wkn)",
+          "badgeTone": "b-orange",
+          "title": "Kundasang / Kinabalu Park",
+          "acts": [
+            "Bergwandelen bij Mt Kinabalu",
+            "Poring Hot Springs",
+            "Desa dairy farm & uitzichten",
+            "Koel klimaat"
+          ],
+          "budget": "€ 28–€ 42 / dag",
+          "next": [
+            {
+              "label": "Kota Kinabalu",
+              "targetStop": "s2a-bki"
+            }
+          ]
+        },
+        {
+          "id": "s2a-bki",
+          "place": "bki",
+          "role": "vriendin",
+          "num": "5",
+          "conn": {
+            "type": "land",
+            "text": "🚌 ±2u bus naar Kota Kinabalu"
+          },
+          "when": "14–18 mrt • Vriendin",
+          "badge": "Vriendin (+2 wkn)",
+          "badgeTone": "b-orange",
+          "title": "Kota Kinabalu (BKI)",
+          "acts": [
+            "Tunku Abdul Rahman-eilanden",
+            "Avondmarkt / street food",
+            "Zonsondergang Tanjung Aru",
+            "Mari Mari Cultural Village"
+          ],
+          "budget": "€ 30–€ 42 / dag",
+          "next": [
+            {
+              "label": "Kudat / Tip of Borneo",
+              "targetStop": "s2a-kud"
+            },
+            {
+              "label": "Of hop Kuching / KUL (2B)",
+              "targetScenario": "s2b"
+            }
+          ]
+        },
+        {
+          "id": "s2a-kud",
+          "place": "kud",
+          "role": "vriendin",
+          "num": "6",
+          "conn": {
+            "type": "land",
+            "text": "🚐 ±3–3,5u bus/van naar noorden"
+          },
+          "when": "18–23 mrt • Vriendin",
+          "badge": "Rustig strand",
+          "badgeTone": "b-orange",
+          "title": "Kudat / Tip of Borneo",
+          "acts": [
+            "Rustige witte stranden",
+            "Zonsondergang op noordpunt",
+            "Snorkelen & surfen",
+            "Terug via BKI → AMS"
+          ],
+          "budget": "€ 28–€ 40 / dag",
+          "next": [
+            {
+              "label": "Terug via BKI → AMS",
+              "targetStop": "s2a-jij"
+            }
+          ]
+        },
+        {
+          "id": "s2a-sem",
+          "place": "sem",
+          "role": "opt",
+          "num": "A",
+          "conn": {
+            "type": "land",
+            "text": "🚌 ±5–6u bus vanuit Kinabatangan/SDK"
+          },
+          "when": "Optioneel • 3–5 dgn",
+          "badge": "Duiken / eilanden",
+          "badgeTone": "b-amber",
+          "title": "Semporna / Mabul",
+          "acts": [
+            "Budget duiken (Mabul/Kapalai)",
+            "Eilandhoppen Tun Sakaran",
+            "Evt. Sipadan (duurder permit)"
+          ],
+          "budget": "€ 30–€ 45 / dag (+ duiken)",
+          "next": [
+            {
+              "label": "Bus/vlucht terug naar BKI",
+              "targetStop": "s2a-bki"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "soq",
+          "to": "sdk",
+          "style": "flight",
+          "color": "#0B3553"
+        },
+        {
+          "from": "sdk",
+          "to": "sep",
+          "style": "land",
+          "color": "#0E7490"
+        },
+        {
+          "from": "sep",
+          "to": "kin",
+          "style": "land",
+          "color": "#0E7490"
+        },
+        {
+          "from": "kin",
+          "to": "kun",
+          "style": "land",
+          "color": "#EA580C"
+        },
+        {
+          "from": "kun",
+          "to": "bki",
+          "style": "land",
+          "color": "#EA580C"
+        },
+        {
+          "from": "bki",
+          "to": "kud",
+          "style": "land",
+          "color": "#EA580C"
+        },
+        {
+          "from": "kin",
+          "to": "sem",
+          "style": "opt",
+          "color": "#D97706"
+        }
+      ]
+    },
+    "s2b": {
+      "id": "s2b",
+      "title": "2B. Borneo + Hop Kuching / Schiereiland (+2 wkn)",
+      "short": "Sepilok & Kinabatangan → (Jij BKI→AMS) → Hop Kuching (Sarawak) of KUL → Penang / Perhentian",
+      "lead": "Combineer de jungleweek in Sabah met een goedkope AirAsia-hop naar Kuching (authentiek Sarawak) of Kuala Lumpur om vanaf de grote hub goedkoper naar huis te vliegen.",
+      "color": "#9333EA",
+      "soqFlight": "€ 377–€ 428 (SOQ → SDK/BKI, 4 mrt)",
+      "amsFlight": "€ 403–€ 469 (BKI → AMS, 11 mrt)",
+      "extraHop": "€ 20–€ 55 (BKI → KCH of KUL)",
+      "dailyBudget": "€ 28–€ 42 / dag",
+      "visa": "Maleisië 90 dgn gratis visumvrij!",
+      "visaTone": "good",
+      "flightDoc": "vluchten-borneo-overzicht-20-dec-2026.html",
+      "flightDocLabel": "Vluchten Borneo (20 dec)",
+      "stops": [
+        {
+          "id": "s2b-soq",
+          "place": "soq",
+          "role": "start",
+          "num": "1",
+          "when": "Do 4 mrt",
+          "badge": "Vertrek",
+          "badgeTone": "b-navy",
+          "title": "Sorong (SOQ) — Einde Raja Ampat",
+          "acts": [
+            "09:00-ferry vanuit Waisai",
+            "13:30-vlucht naar SDK (€ 400 incl. 20 kg)"
+          ],
+          "budget": "Vlucht los: € 377–€ 428",
+          "next": [
+            {
+              "label": "Sepilok / Kinabatangan",
+              "targetStop": "s2b-kin"
+            }
+          ]
+        },
+        {
+          "id": "s2b-kin",
+          "place": "kin",
+          "role": "samen",
+          "num": "2",
+          "conn": {
+            "type": "flight",
+            "text": "✈️ SOQ → SDK (€ 400) + 🚐 Sepilok & Kinabatangan"
+          },
+          "when": "5–9 mrt • Samen",
+          "badge": "Samen (jungle)",
+          "badgeTone": "b-teal",
+          "title": "Sepilok & Kinabatangan-rivier",
+          "acts": [
+            "Orang-oetans & zonneberen",
+            "Riviersafari's (olifanten, neusapen)",
+            "Samen naar BKI op 10/11 mrt"
+          ],
+          "budget": "€ 35–€ 55 / dag (excl. safari)",
+          "next": [
+            {
+              "label": "Jij: BKI → AMS",
+              "targetStop": "s2b-jij"
+            },
+            {
+              "label": "Vriendin: Kuching (KCH)",
+              "targetStop": "s2b-kch"
+            },
+            {
+              "label": "Of direct: KUL",
+              "targetStop": "s2b-kul"
+            }
+          ]
+        },
+        {
+          "id": "s2b-jij",
+          "place": "bki",
+          "role": "jij",
+          "num": "✈",
+          "splitLabel": "✂️ Splitsing rond 11 maart — jij vliegt vanaf BKI naar huis",
+          "conn": {
+            "type": "land",
+            "text": "🚌 ±5–6u bus naar BKI"
+          },
+          "when": "Do 11 mrt",
+          "badge": "Jij → AMS",
+          "badgeTone": "b-navy",
+          "title": "Jij: BKI → Amsterdam",
+          "acts": [
+            "MH+Qatar € 403–€ 411 (20 kg)",
+            "China Southern 1-stop € 469 (23 kg)"
+          ],
+          "budget": "Terugvlucht los: € 403–€ 469",
+          "next": []
+        },
+        {
+          "id": "s2b-kch",
+          "place": "kch",
+          "role": "opt",
+          "num": "3",
+          "conn": {
+            "type": "hop",
+            "text": "✈️ AirAsia BKI → KCH (± 1u 30m, ca. € 20–€ 45)"
+          },
+          "when": "Optioneel • 11–17 mrt",
+          "badge": "Optie Sarawak",
+          "badgeTone": "b-amber",
+          "title": "Kuching (Sarawak)",
+          "acts": [
+            "Bako National Park (neusapen)",
+            "Semenggoh orang-oetans",
+            "Relaxte rivierstad & street food",
+            "Iets goedkoper dan Sabah"
+          ],
+          "budget": "€ 28–€ 38 / dag",
+          "next": [
+            {
+              "label": "Hop naar KUL",
+              "targetStop": "s2b-kul"
+            }
+          ]
+        },
+        {
+          "id": "s2b-kul",
+          "place": "kul",
+          "role": "vriendin",
+          "num": "4",
+          "conn": {
+            "type": "hop",
+            "text": "✈️ AirAsia BKI → KUL (± 2u 40m, ca. € 25–€ 55) of KCH → KUL"
+          },
+          "when": "17–19 mrt • Hub",
+          "badge": "Vriendin (+2 wkn)",
+          "badgeTone": "b-orange",
+          "title": "Kuala Lumpur (hub)",
+          "acts": [
+            "Goedkope springplank",
+            "Batu Caves & eetcultuur",
+            "Goedkoopste terugvluchten naar AMS"
+          ],
+          "budget": "€ 30–€ 42 / dag",
+          "next": [
+            {
+              "label": "Penang",
+              "targetStop": "s2b-pen"
+            },
+            {
+              "label": "Perhentian Islands",
+              "targetStop": "s2b-perh"
+            }
+          ]
+        },
+        {
+          "id": "s2b-pen",
+          "place": "pen",
+          "role": "vriendin",
+          "num": "5",
+          "conn": {
+            "type": "land",
+            "text": "🚌/🚆 ±4–5u bus of trein vanaf KUL"
+          },
+          "when": "19–22 mrt • Vriendin",
+          "badge": "Cultuur & food",
+          "badgeTone": "b-orange",
+          "title": "Penang (George Town)",
+          "acts": [
+            "Street food hoofdstad",
+            "Erfgoed & street art",
+            "Goedkope hostels"
+          ],
+          "budget": "€ 28–€ 38 / dag",
+          "next": [
+            {
+              "label": "Terug via KUL → AMS",
+              "targetStop": "s2b-kul"
+            }
+          ]
+        },
+        {
+          "id": "s2b-perh",
+          "place": "perh",
+          "role": "opt",
+          "num": "B",
+          "conn": {
+            "type": "land",
+            "text": "🚌 Nachtbus of korte vlucht vanaf KUL + boot"
+          },
+          "when": "Optioneel • 19–24 mrt",
+          "badge": "Strand & duiken",
+          "badgeTone": "b-amber",
+          "title": "Perhentian Islands",
+          "acts": [
+            "Snorkelen & goedkoop duiken",
+            "Eiland-sfeer (oostkust open!)",
+            "Terug via KUL → AMS"
+          ],
+          "budget": "€ 32–€ 45 / dag",
+          "next": [
+            {
+              "label": "Terug via KUL → AMS",
+              "targetStop": "s2b-kul"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "soq",
+          "to": "sdk",
+          "style": "flight",
+          "color": "#0B3553"
+        },
+        {
+          "from": "sdk",
+          "to": "sep",
+          "style": "land",
+          "color": "#0E7490"
+        },
+        {
+          "from": "sep",
+          "to": "kin",
+          "style": "land",
+          "color": "#0E7490"
+        },
+        {
+          "from": "kin",
+          "to": "bki",
+          "style": "land",
+          "color": "#0E7490"
+        },
+        {
+          "from": "bki",
+          "to": "kch",
+          "style": "opt",
+          "color": "#D97706"
+        },
+        {
+          "from": "kch",
+          "to": "kul",
+          "style": "opt",
+          "color": "#D97706"
+        },
+        {
+          "from": "bki",
+          "to": "kul",
+          "style": "flight",
+          "color": "#9333EA"
+        },
+        {
+          "from": "kul",
+          "to": "pen",
+          "style": "land",
+          "color": "#9333EA"
+        },
+        {
+          "from": "kul",
+          "to": "perh",
+          "style": "opt",
+          "color": "#D97706"
+        }
+      ]
+    },
+    "s3": {
+      "id": "s3",
+      "title": "3. Kuala Lumpur + Taman Negara + Maleisië (+2 wkn)",
+      "short": "SOQ → KUL → Taman Negara → Cameron Highlands / Ipoh → (Jij KUL→AMS) → Penang → Perhentian / Langkawi → KUL",
+      "lead": "Goedkoopste én snelste vluchtoptie van allemaal! € 0 extra vluchten voor je vriendin en 90 dagen gratis visumvrij in Maleisië. Let op: geen wilde orang-oetans, wél 130 mln jaar oud oerwoud.",
+      "color": "#16A34A",
+      "soqFlight": "€ 285–€ 328 (SOQ → KUL, 4 mrt)",
+      "amsFlight": "€ 324–€ 333 (KUL → AMS, 11 mrt)",
+      "extraHop": "€ 0 (alles bus / trein / boot)",
+      "dailyBudget": "€ 28–€ 42 / dag",
+      "visa": "Maleisië 90 dgn gratis visumvrij!",
+      "visaTone": "good",
+      "flightDoc": "vluchten-kuala-lumpur-overzicht-21-dec-2026.html",
+      "flightDocLabel": "Vluchten KL (21 dec)",
+      "stops": [
+        {
+          "id": "s3-soq",
+          "place": "soq",
+          "role": "start",
+          "num": "1",
+          "when": "Do 4 mrt",
+          "badge": "Vertrek",
+          "badgeTone": "b-navy",
+          "title": "Sorong (SOQ) — Einde Raja Ampat",
+          "acts": [
+            "09:00-ferry vanuit Waisai",
+            "13:30-vlucht haalt de ferry (GA+MH € 328, 20 kg)"
+          ],
+          "budget": "Vlucht los: € 285–€ 328 naar KUL",
+          "next": [
+            {
+              "label": "Kuala Lumpur (KUL)",
+              "targetStop": "s3-kul1"
+            }
+          ]
+        },
+        {
+          "id": "s3-kul1",
+          "place": "kul",
+          "role": "samen",
+          "num": "2",
+          "conn": {
+            "type": "flight",
+            "text": "✈️ SOQ → KUL • 9u 45m (GA+MH € 328, 20 kg) of GA+AK € 285–€ 300"
+          },
+          "when": "Do 4 / Vr 5 mrt",
+          "badge": "Samen",
+          "badgeTone": "b-teal",
+          "title": "Kuala Lumpur (aankomst)",
+          "acts": [
+            "Landing zelfde dag (22:15)",
+            "Optioneel 1 nacht KL / street food"
+          ],
+          "budget": "€ 30–€ 40 / dag",
+          "next": [
+            {
+              "label": "Taman Negara",
+              "targetStop": "s3-tn"
+            }
+          ]
+        },
+        {
+          "id": "s3-tn",
+          "place": "tn",
+          "role": "samen",
+          "num": "3",
+          "conn": {
+            "type": "land",
+            "text": "🚐 ±3–4u bus/van + rivierboot (Kuala Tahan)"
+          },
+          "when": "5–8 mrt • Samen (3 nachten)",
+          "badge": "Samen (jungle)",
+          "badgeTone": "b-teal",
+          "title": "Taman Negara (oud regenwoud)",
+          "acts": [
+            "130 mln jaar oud oerwoud",
+            "Canopy walk & Bukit Teresek",
+            "Longboat & nachtwandeling",
+            "Let op: géén orang-oetans (wel echt hiken!)"
+          ],
+          "budget": "€ 28–€ 40 / dag",
+          "next": [
+            {
+              "label": "Cameron Highlands",
+              "targetStop": "s3-cam"
+            },
+            {
+              "label": "Of Ipoh / Penang",
+              "targetStop": "s3-pen"
+            },
+            {
+              "label": "Optioneel: Royal Belum",
+              "targetStop": "s3-belum"
+            }
+          ]
+        },
+        {
+          "id": "s3-cam",
+          "place": "cam",
+          "role": "samen",
+          "num": "4",
+          "conn": {
+            "type": "land",
+            "text": "🚐 ±4u minibus de bergen in"
+          },
+          "when": "8–10 mrt • Samen (2 nachten)",
+          "badge": "Samen (bergen)",
+          "badgeTone": "b-teal",
+          "title": "Cameron Highlands & Mossy Forest",
+          "acts": [
+            "Sprookjesachtig nevelwoud (Mossy Forest)",
+            "Theeplantages & uitzichten",
+            "Koel klimaat, goedkoop eten"
+          ],
+          "budget": "€ 28–€ 38 / dag",
+          "next": [
+            {
+              "label": "Jij: terug naar KUL → AMS",
+              "targetStop": "s3-jij"
+            },
+            {
+              "label": "Vriendin: Penang",
+              "targetStop": "s3-pen"
+            }
+          ]
+        },
+        {
+          "id": "s3-jij",
+          "place": "kul",
+          "role": "jij",
+          "num": "✈",
+          "splitLabel": "✂️ Splitsing op 11 maart — jij vliegt rechtstreeks vanaf hub KUL naar huis",
+          "conn": {
+            "type": "land",
+            "text": "🚌 ±3,5–4u bus naar KUL"
+          },
+          "when": "Do 11 mrt",
+          "badge": "Jij → AMS",
+          "badgeTone": "b-navy",
+          "title": "Jij: KUL → Amsterdam (1 ticket!)",
+          "acts": [
+            "Qatar € 324 (25 kg, 17u 05m)",
+            "Etihad € 328 (25 kg, 16u 00m)",
+            "Oman Air € 327 (20 kg, 16u 05m)",
+            "Turkish € 333 (23 kg, 17u 55m)"
+          ],
+          "budget": "Terugvlucht los: € 324–€ 333",
+          "next": []
+        },
+        {
+          "id": "s3-pen",
+          "place": "pen",
+          "role": "vriendin",
+          "num": "5",
+          "conn": {
+            "type": "land",
+            "text": "🚌 ±4–5u bus vanaf Cameron Highlands"
+          },
+          "when": "11–14 mrt • Vriendin",
+          "badge": "Vriendin (+2 wkn)",
+          "badgeTone": "b-orange",
+          "title": "Penang (George Town)",
+          "acts": [
+            "Beste street food van Azië",
+            "Street art & erfgoed",
+            "Goedkope hostels",
+            "Trein/bus naar Zuid-Thailand mogelijk"
+          ],
+          "budget": "€ 28–€ 38 / dag",
+          "next": [
+            {
+              "label": "Perhentian Islands",
+              "targetStop": "s3-perh"
+            },
+            {
+              "label": "Langkawi / Zuid-Thailand",
+              "targetStop": "s3-langk"
+            }
+          ]
+        },
+        {
+          "id": "s3-perh",
+          "place": "perh",
+          "role": "vriendin",
+          "num": "6",
+          "conn": {
+            "type": "land",
+            "text": "🚌 ±5–6u bus + 30m boot (oostkust opent in mrt!)"
+          },
+          "when": "14–20 mrt • Vriendin",
+          "badge": "Top maart-strand",
+          "badgeTone": "b-orange",
+          "title": "Perhentian Islands",
+          "acts": [
+            "Snorkelen met schildpadden",
+            "Goedkoop duiken",
+            "Net open na moessonseizoen"
+          ],
+          "budget": "€ 32–€ 45 / dag",
+          "next": [
+            {
+              "label": "Ipoh / Melaka → KUL",
+              "targetStop": "s3-ipoh"
+            }
+          ]
+        },
+        {
+          "id": "s3-belum",
+          "place": "belum",
+          "role": "opt",
+          "num": "A",
+          "conn": {
+            "type": "land",
+            "text": "🚐 Overland naar noorden (Grens Thailand)"
+          },
+          "when": "Optioneel • Extra jungle",
+          "badge": "Optie Royal Belum",
+          "badgeTone": "b-amber",
+          "title": "Royal Belum State Park",
+          "acts": [
+            "Ruiger & stiller dan Taman Negara",
+            "Veel neushoornvogels",
+            "Wel prijziger & lastiger OV"
+          ],
+          "budget": "€ 40–€ 60 / dag",
+          "next": [
+            {
+              "label": "Penang",
+              "targetStop": "s3-pen"
+            }
+          ]
+        },
+        {
+          "id": "s3-langk",
+          "place": "langk",
+          "role": "opt",
+          "num": "B",
+          "conn": {
+            "type": "land",
+            "text": "⛴️ Ferry/vlucht vanaf Penang (evt. door naar Koh Lipe)"
+          },
+          "when": "Optioneel • Eiland / Thailand",
+          "badge": "Optie Langkawi",
+          "badgeTone": "b-amber",
+          "title": "Langkawi (of overland Zuid-Thailand)",
+          "acts": [
+            "Rustige stranden & uitzichten",
+            "Makkelijk doorsteken naar Koh Lipe / Krabi / Khao Sok"
+          ],
+          "budget": "€ 30–€ 42 / dag",
+          "next": [
+            {
+              "label": "Ipoh / Melaka → KUL",
+              "targetStop": "s3-ipoh"
+            }
+          ]
+        },
+        {
+          "id": "s3-ipoh",
+          "place": "ipoh",
+          "role": "vriendin",
+          "num": "7",
+          "conn": {
+            "type": "land",
+            "text": "🚌/🚆 ETS-trein terug richting KUL"
+          },
+          "when": "20–24 mrt • Terugweg",
+          "badge": "Terug via KUL",
+          "badgeTone": "b-orange",
+          "title": "Ipoh / Melaka → KUL → AMS",
+          "acts": [
+            "Grottempels & street food",
+            "Melaka (historisch centrum)",
+            "Terugvliegen vanaf KUL"
+          ],
+          "budget": "€ 28–€ 38 / dag",
+          "next": [
+            {
+              "label": "Terug naar overzicht",
+              "targetScenario": "overview"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "soq",
+          "to": "kul",
+          "style": "flight",
+          "color": "#16A34A"
+        },
+        {
+          "from": "kul",
+          "to": "tn",
+          "style": "land",
+          "color": "#0E7490"
+        },
+        {
+          "from": "tn",
+          "to": "cam",
+          "style": "land",
+          "color": "#0E7490"
+        },
+        {
+          "from": "cam",
+          "to": "pen",
+          "style": "land",
+          "color": "#EA580C"
+        },
+        {
+          "from": "pen",
+          "to": "perh",
+          "style": "land",
+          "color": "#EA580C"
+        },
+        {
+          "from": "perh",
+          "to": "ipoh",
+          "style": "land",
+          "color": "#EA580C"
+        },
+        {
+          "from": "ipoh",
+          "to": "kul",
+          "style": "land",
+          "color": "#EA580C"
+        },
+        {
+          "from": "tn",
+          "to": "belum",
+          "style": "opt",
+          "color": "#D97706"
+        },
+        {
+          "from": "pen",
+          "to": "langk",
+          "style": "opt",
+          "color": "#D97706"
+        }
+      ]
+    }
+  }
+}

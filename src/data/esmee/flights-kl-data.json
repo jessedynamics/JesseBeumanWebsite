@@ -1,0 +1,988 @@
+{
+  "soq_kul": [
+    {
+      "id": "skul-gaak-pm",
+      "pick": false,
+      "badge": "Goedkoopst! • 09:00 ferry",
+      "badgeTone": "green",
+      "dateLabel": "Do 4 mrt",
+      "depDate": "2027-03-04",
+      "depTimeSort": "13:30",
+      "airline": "Garuda + AirAsia (AK 375)",
+      "single": false,
+      "transferType": "self",
+      "routeShort": "SOQ → DPS → KUL (T2)",
+      "timesShort": "13:30 → 01:25 (+1)",
+      "durLabel": "12u 55m",
+      "durMin": 775,
+      "stops": 1,
+      "bagLabel": "20 / 23 kg",
+      "bagKg": 20,
+      "price": 285,
+      "platforms": [
+        "Trip.com € 285 (20 kg)",
+        "Trip.com € 267 (0 kg AK)"
+      ],
+      "notes": [
+        "Allergoedkoopste praktische optie met ruimbagage op beide vluchten (€ 285; zonder AirAsia-ruimbagage € 267).",
+        "Haalt de 09:00-ferry vanuit Waisai op 4 maart. Aankomst in KUL T2 (klia2) om 01:25 's nachts."
+      ],
+      "links": [
+        {
+          "label": "Trip.com SOQ→KUL (€ 285)",
+          "url": "https://www.trip.com/flights/showfarefirst?dcity=soq&acity=kul&ddate=2027-03-04&triptype=ow&class=y&quantity=1&curr=EUR&locale=en-XX",
+          "primary": true
+        },
+        {
+          "label": "Google Flights SOQ→KUL",
+          "url": "https://www.google.com/travel/flights?curr=EUR&hl=nl&q=Flights%20from%20SOQ%20to%20KUL%20on%202027-03-04%20one%20way"
+        }
+      ],
+      "outLeg": {
+        "title": "Vlucht 1: Sorong → Kuala Lumpur (KUL)",
+        "summary": "12u 55m • 1 tussenstop (DPS) • Aankomst vr 5 mrt 2027 01:25",
+        "arrival": "vr 5 mrt 2027 om 01:25 (lokale tijd, KUL T2)",
+        "duration": "12u 55m",
+        "steps": [
+          {
+            "kind": "leg",
+            "dep": "13:30",
+            "arr": "15:35",
+            "dur": "3u 05m",
+            "from": "SOQ Sorong",
+            "to": "DPS Bali (Terminal D)",
+            "airline": "Garuda Indonesia",
+            "fn": "GA 687 (B737-800)",
+            "bag": "23 kg ruim",
+            "cab": "7 kg cabin"
+          },
+          {
+            "kind": "layover",
+            "dur": "6u 45m",
+            "layKind": "self",
+            "text": "Bali (DPS D → I) — losse tickets, koffer ophalen & opnieuw inchecken bij AirAsia."
+          },
+          {
+            "kind": "leg",
+            "dep": "22:20",
+            "arr": "01:25+1",
+            "dur": "3u 05m",
+            "from": "DPS Bali (Terminal I)",
+            "to": "KUL Kuala Lumpur (T2)",
+            "airline": "AirAsia",
+            "fn": "AK 375 (A320)",
+            "bag": "20 kg (€ 285) / 0 kg",
+            "cab": "7 kg cabin"
+          }
+        ]
+      },
+      "meta": {
+        "ferryOk": true,
+        "sameDay": true
+      }
+    },
+    {
+      "id": "skul-gaak-sd",
+      "pick": false,
+      "badge": "Zelfde dag! • 09:00 ferry",
+      "badgeTone": "green",
+      "dateLabel": "Do 4 mrt",
+      "depDate": "2027-03-04",
+      "depTimeSort": "13:30",
+      "airline": "Garuda + AirAsia (AK 379)",
+      "single": false,
+      "transferType": "self",
+      "routeShort": "SOQ → DPS → KUL (T2)",
+      "timesShort": "13:30 → 22:50 (4 mrt)",
+      "durLabel": "10u 20m",
+      "durMin": 620,
+      "stops": 1,
+      "bagLabel": "20 / 23 kg",
+      "bagKg": 20,
+      "price": 300,
+      "platforms": [
+        "Trip.com € 300 (20 kg)",
+        "Trip.com € 282 (0 kg AK)"
+      ],
+      "notes": [
+        "Voor slechts € 15 meer dan AK 375 land je 2u 35m eerder (dezelfde avond om 22:50 in Kuala Lumpur).",
+        "Haalt de 09:00-ferry vanuit Waisai; ruime self-transfer in Bali (4u 10m)."
+      ],
+      "links": [
+        {
+          "label": "Trip.com SOQ→KUL (€ 300)",
+          "url": "https://www.trip.com/flights/showfarefirst?dcity=soq&acity=kul&ddate=2027-03-04&triptype=ow&class=y&quantity=1&curr=EUR&locale=en-XX",
+          "primary": true
+        }
+      ],
+      "outLeg": {
+        "title": "Vlucht 1: Sorong → Kuala Lumpur (KUL)",
+        "summary": "10u 20m • 1 tussenstop (DPS) • Aankomst do 4 mrt 2027 22:50",
+        "arrival": "do 4 mrt 2027 om 22:50 (lokale tijd, KUL T2)",
+        "duration": "10u 20m",
+        "steps": [
+          {
+            "kind": "leg",
+            "dep": "13:30",
+            "arr": "15:35",
+            "dur": "3u 05m",
+            "from": "SOQ Sorong",
+            "to": "DPS Bali (Terminal D)",
+            "airline": "Garuda Indonesia",
+            "fn": "GA 687 (B737-800)",
+            "bag": "23 kg ruim",
+            "cab": "7 kg cabin"
+          },
+          {
+            "kind": "layover",
+            "dur": "4u 10m",
+            "layKind": "self",
+            "text": "Bali (DPS D → I) — losse tickets, koffer ophalen & opnieuw inchecken bij AirAsia."
+          },
+          {
+            "kind": "leg",
+            "dep": "19:45",
+            "arr": "22:50",
+            "dur": "3u 05m",
+            "from": "DPS Bali (Terminal I)",
+            "to": "KUL Kuala Lumpur (T2)",
+            "airline": "AirAsia",
+            "fn": "AK 379 (A320)",
+            "bag": "20 kg (€ 300) / 0 kg",
+            "cab": "7 kg cabin"
+          }
+        ]
+      },
+      "meta": {
+        "ferryOk": true,
+        "sameDay": true
+      }
+    },
+    {
+      "id": "skul-gamh",
+      "pick": true,
+      "badge": "Topkeuze! • 1 ticket • 09:00 ferry",
+      "badgeTone": "green",
+      "dateLabel": "Do 4 mrt",
+      "depDate": "2027-03-04",
+      "depTimeSort": "13:30",
+      "airline": "Garuda + Malaysia Airlines",
+      "single": true,
+      "transferType": "recheck",
+      "routeShort": "SOQ → DPS → KUL (T1)",
+      "timesShort": "13:30 → 22:15 (4 mrt)",
+      "durLabel": "9u 45m",
+      "durMin": 585,
+      "stops": 1,
+      "bagLabel": "20 kg ruim",
+      "bagKg": 20,
+      "price": 328,
+      "platforms": [
+        "Trip.com € 328 (20 kg)",
+        "Google / Kiwi € 334–€ 347"
+      ],
+      "notes": [
+        "Beste totale keuze: 1 beschermd ticket op Trip.com (20 kg ruimbagage, 30 kg = € 342), slechts 9u 45m totaal, landing op KUL T1 om 22:15.",
+        "Let op Bali (DPS): door de terminalwissel D → I (3u 40m) meldt Trip.com dat je de bagage daar moet ophalen en opnieuw inchecken."
+      ],
+      "links": [
+        {
+          "label": "Trip.com SOQ→KUL (€ 328)",
+          "url": "https://www.trip.com/flights/showfarefirst?dcity=soq&acity=kul&ddate=2027-03-04&triptype=ow&class=y&quantity=1&curr=EUR&locale=en-XX",
+          "primary": true
+        },
+        {
+          "label": "Google Flights (€ 334+)",
+          "url": "https://www.google.com/travel/flights?curr=EUR&hl=nl&q=Flights%20from%20SOQ%20to%20KUL%20on%202027-03-04%20one%20way"
+        }
+      ],
+      "outLeg": {
+        "title": "Vlucht 1: Sorong → Kuala Lumpur (KUL)",
+        "summary": "9u 45m • 1 tussenstop (DPS) • Aankomst do 4 mrt 2027 22:15",
+        "arrival": "do 4 mrt 2027 om 22:15 (lokale tijd, KUL T1)",
+        "duration": "9u 45m",
+        "steps": [
+          {
+            "kind": "leg",
+            "dep": "13:30",
+            "arr": "15:35",
+            "dur": "3u 05m",
+            "from": "SOQ Sorong",
+            "to": "DPS Bali (Terminal D)",
+            "airline": "Garuda Indonesia",
+            "fn": "GA 687 (B737-800)",
+            "bag": "20 kg ruim",
+            "cab": "7 kg cabin"
+          },
+          {
+            "kind": "layover",
+            "dur": "3u 40m",
+            "layKind": "warn",
+            "text": "Bali (DPS D → I) — 1 ticket, maar Trip.com meldt: bagage ophalen & opnieuw inchecken."
+          },
+          {
+            "kind": "leg",
+            "dep": "19:15",
+            "arr": "22:15",
+            "dur": "3u 00m",
+            "from": "DPS Bali (Terminal I)",
+            "to": "KUL Kuala Lumpur (T1)",
+            "airline": "Malaysia Airlines",
+            "fn": "MH 852 (B737 MAX 8)",
+            "bag": "20 kg ruim",
+            "cab": "7 kg cabin"
+          }
+        ]
+      },
+      "meta": {
+        "ferryOk": true,
+        "sameDay": true
+      }
+    },
+    {
+      "id": "skul-idqg",
+      "pick": false,
+      "badge": "Snelste! • Te krap voor ferry",
+      "badgeTone": "blue",
+      "dateLabel": "Do 4 mrt",
+      "depDate": "2027-03-04",
+      "depTimeSort": "11:25",
+      "airline": "Batik Air + Citilink",
+      "single": false,
+      "transferType": "self",
+      "routeShort": "SOQ → CGK → KUL (T2)",
+      "timesShort": "11:25 → 19:10 (4 mrt)",
+      "durLabel": "8u 45m",
+      "durMin": 525,
+      "stops": 1,
+      "bagLabel": "20 kg (€ 381)",
+      "bagKg": 20,
+      "price": 381,
+      "platforms": [
+        "Trip.com € 381 (20 kg)",
+        "Trip.com € 361 (0 kg)"
+      ],
+      "notes": [
+        "Snelste vlucht naar KUL (8u 45m, aankomst 19:10). Vertrek 11:25 is wel te krap voor de reguliere 09:00-ferry vanuit Waisai.",
+        "Self-transfer in Jakarta (CGK T2D → T2F, 2u 40m)."
+      ],
+      "links": [
+        {
+          "label": "Trip.com SOQ→KUL (€ 381)",
+          "url": "https://www.trip.com/flights/showfarefirst?dcity=soq&acity=kul&ddate=2027-03-04&triptype=ow&class=y&quantity=1&curr=EUR&locale=en-XX",
+          "primary": true
+        }
+      ],
+      "outLeg": {
+        "title": "Vlucht 1: Sorong → Kuala Lumpur (KUL)",
+        "summary": "8u 45m • 1 tussenstop (CGK) • Aankomst do 4 mrt 2027 19:10",
+        "arrival": "do 4 mrt 2027 om 19:10 (lokale tijd, KUL T2)",
+        "duration": "8u 45m",
+        "steps": [
+          {
+            "kind": "leg",
+            "dep": "11:25",
+            "arr": "13:15",
+            "dur": "3u 50m",
+            "from": "SOQ Sorong",
+            "to": "CGK Jakarta (T2D)",
+            "airline": "Batik Air",
+            "fn": "ID 7780 (A320)",
+            "bag": "20 kg (€ 381) / 0 kg",
+            "cab": "7 kg cabin"
+          },
+          {
+            "kind": "layover",
+            "dur": "2u 40m",
+            "layKind": "self",
+            "text": "Jakarta (CGK T2D → T2F) — losse tickets, koffer ophalen & opnieuw inchecken."
+          },
+          {
+            "kind": "leg",
+            "dep": "15:55",
+            "arr": "19:10",
+            "dur": "2u 15m",
+            "from": "CGK Jakarta (T2F)",
+            "to": "KUL Kuala Lumpur (T2)",
+            "airline": "Citilink",
+            "fn": "QG 502 (A320)",
+            "bag": "20 kg (€ 381) / 0 kg",
+            "cab": "7 kg cabin"
+          }
+        ]
+      },
+      "meta": {
+        "ferryOk": false,
+        "sameDay": true
+      }
+    },
+    {
+      "id": "skul-ga-all",
+      "pick": false,
+      "badge": "Doorgelabeld • Nacht Sorong",
+      "badgeTone": "blue",
+      "dateLabel": "Do 4 mrt",
+      "depDate": "2027-03-04",
+      "depTimeSort": "08:15",
+      "airline": "Garuda Indonesia",
+      "single": true,
+      "transferType": "single",
+      "routeShort": "SOQ → CGK (T3) → KUL (T1)",
+      "timesShort": "08:15 → 16:20 (4 mrt)",
+      "durLabel": "9u 05m",
+      "durMin": 545,
+      "stops": 1,
+      "bagLabel": "2 × 23 kg",
+      "bagKg": 46,
+      "price": 458,
+      "platforms": [
+        "Trip.com € 458 (2×23 kg)",
+        "Trip.com € 413 (split 23 kg)"
+      ],
+      "notes": [
+        "Enige volledig doorgelabelde 1-ticket optie waarbij je bagage op CGK (T3) niet hoeft op te halen. Vroegste aankomst (16:20).",
+        "08:15 vertrek vereist een overnachting in Sorong op 3 maart."
+      ],
+      "links": [
+        {
+          "label": "Trip.com SOQ→KUL (€ 458)",
+          "url": "https://www.trip.com/flights/showfarefirst?dcity=soq&acity=kul&ddate=2027-03-04&triptype=ow&class=y&quantity=1&curr=EUR&locale=en-XX",
+          "primary": true
+        }
+      ],
+      "outLeg": {
+        "title": "Vlucht 1: Sorong → Kuala Lumpur (KUL)",
+        "summary": "9u 05m • 1 tussenstop (CGK T3) • Aankomst do 4 mrt 2027 16:20",
+        "arrival": "do 4 mrt 2027 om 16:20 (lokale tijd, KUL T1)",
+        "duration": "9u 05m",
+        "steps": [
+          {
+            "kind": "leg",
+            "dep": "08:15",
+            "arr": "10:10",
+            "dur": "3u 55m",
+            "from": "SOQ Sorong",
+            "to": "CGK Jakarta (T3)",
+            "airline": "Garuda Indonesia",
+            "fn": "GA 683 (B737-800)",
+            "bag": "2 × 23 kg ruim",
+            "cab": "7 kg cabin"
+          },
+          {
+            "kind": "layover",
+            "dur": "2u 55m",
+            "layKind": "normal",
+            "text": "Jakarta (CGK T3) — normale Garuda-overstap (1 ticket, bagage doorgelabeld)."
+          },
+          {
+            "kind": "leg",
+            "dep": "13:05",
+            "arr": "16:20",
+            "dur": "2u 15m",
+            "from": "CGK Jakarta (T3)",
+            "to": "KUL Kuala Lumpur (T1)",
+            "airline": "Garuda Indonesia",
+            "fn": "GA 818 (B737-800)",
+            "bag": "2 × 23 kg ruim",
+            "cab": "7 kg cabin"
+          }
+        ]
+      },
+      "meta": {
+        "ferryOk": false,
+        "sameDay": true
+      }
+    },
+    {
+      "id": "skul-jtak",
+      "pick": false,
+      "badge": "Afrader (23u50 DPS)",
+      "badgeTone": "red",
+      "dateLabel": "Do 4 mrt",
+      "depDate": "2027-03-04",
+      "depTimeSort": "15:30",
+      "airline": "Lion Air + AirAsia",
+      "single": false,
+      "transferType": "self",
+      "routeShort": "SOQ → UPG → DPS → KUL",
+      "timesShort": "15:30 → 22:50 (+1)",
+      "durLabel": "32u 20m",
+      "durMin": 1940,
+      "stops": 2,
+      "bagLabel": "10 / 20 kg",
+      "bagKg": 10,
+      "price": 323,
+      "platforms": [
+        "Trip.com € 323 (10 kg Lion)",
+        "Trip.com € 296 (0 kg)"
+      ],
+      "notes": [
+        "Ter vergelijking: Lion Air (10 kg limiet) + 23u 50m nachtoverstap in Bali is duurder en veel trager dan Garuda+AirAsia (€ 285–€ 300) of Garuda+MH (€ 328)."
+      ],
+      "links": [
+        {
+          "label": "Trip.com SOQ→KUL (€ 323)",
+          "url": "https://www.trip.com/flights/showfarefirst?dcity=soq&acity=kul&ddate=2027-03-04&triptype=ow&class=y&quantity=1&curr=EUR&locale=en-XX",
+          "primary": true
+        }
+      ],
+      "outLeg": {
+        "title": "Vlucht 1: Sorong → Kuala Lumpur (KUL)",
+        "summary": "32u 20m • 2 stops (UPG, nacht DPS) • Aankomst vr 5 mrt 2027 22:50",
+        "arrival": "vr 5 mrt 2027 om 22:50 (lokale tijd, KUL T2)",
+        "duration": "32u 20m",
+        "steps": [
+          {
+            "kind": "leg",
+            "dep": "15:30",
+            "arr": "19:55",
+            "dur": "5u 25m",
+            "from": "SOQ Sorong (via 2u stop UPG)",
+            "to": "DPS Bali (Terminal D)",
+            "airline": "Lion Air",
+            "fn": "JT 945 (B737-900)",
+            "bag": "10 kg ruim (Lion!)",
+            "cab": "7 kg cabin"
+          },
+          {
+            "kind": "layover",
+            "dur": "23u 50m",
+            "layKind": "self",
+            "text": "Bali (DPS D → I, nacht) — losse tickets, koffer ophalen & opnieuw inchecken."
+          },
+          {
+            "kind": "leg",
+            "dep": "19:45+1",
+            "arr": "22:50+1",
+            "dur": "3u 05m",
+            "from": "DPS Bali (Terminal I)",
+            "to": "KUL Kuala Lumpur (T2)",
+            "airline": "AirAsia",
+            "fn": "AK 379 (A320)",
+            "bag": "20 kg (€ 323) / 0 kg",
+            "cab": "7 kg cabin"
+          }
+        ]
+      },
+      "meta": {
+        "ferryOk": true,
+        "sameDay": false
+      }
+    }
+  ],
+  "kul_ams": [
+    {
+      "id": "ka-qr",
+      "pick": true,
+      "badge": "Top 5-sterren • Student € 316",
+      "badgeTone": "green",
+      "dateLabel": "Do 11 mrt",
+      "depDate": "2027-03-11",
+      "airline": "Qatar Airways",
+      "single": true,
+      "transferType": "single",
+      "routeShort": "KUL → DOH → AMS",
+      "timesShort": "10:15 → 20:20 (11 mrt)",
+      "durLabel": "17u 05m",
+      "durMin": 1025,
+      "stops": 1,
+      "bagLabel": "1 × 25 kg",
+      "bagKg": 25,
+      "price": 324,
+      "platforms": [
+        "Trip.com € 324 (25 kg)",
+        "Google Flights € 304–€ 319"
+      ],
+      "notes": [
+        "Beste totale prijs-kwaliteit: 5-sterren airline, 1 ticket doorgelabeld, 25 kg ruimbagage inbegrepen en fijne overstaptijd in Doha (2u 50m).",
+        "Studententarief (17–30 jaar) op Trip.com: € 316."
+      ],
+      "links": [
+        {
+          "label": "Trip.com do 11 mrt (€ 324)",
+          "url": "https://www.trip.com/flights/showfarefirst?dcity=kul&acity=ams&ddate=2027-03-11&triptype=ow&class=y&quantity=1&curr=EUR&locale=en-XX",
+          "primary": true
+        },
+        {
+          "label": "Google Flights (€ 304+)",
+          "url": "https://www.google.com/travel/flights?curr=EUR&hl=nl&q=Flights%20from%20KUL%20to%20AMS%20on%202027-03-11%20one%20way"
+        }
+      ],
+      "outLeg": {
+        "title": "Vlucht 2: Kuala Lumpur (KUL) → Amsterdam",
+        "summary": "17u 05m • 1 tussenstop (DOH) • Aankomst do 11 mrt 2027 20:20",
+        "arrival": "do 11 mrt 2027 om 20:20 (lokale tijd, zelfde dag!)",
+        "duration": "17u 05m",
+        "steps": [
+          {
+            "kind": "leg",
+            "dep": "10:15",
+            "arr": "12:45",
+            "dur": "7u 30m",
+            "from": "KUL Kuala Lumpur (T1)",
+            "to": "DOH Doha (Hamad)",
+            "airline": "Qatar Airways",
+            "fn": "QR 845 (B777-300ER)",
+            "bag": "1 × 25 kg ruim",
+            "cab": "1 stuks + pers. item"
+          },
+          {
+            "kind": "layover",
+            "dur": "2u 50m",
+            "layKind": "normal",
+            "text": "Doha (DOH) — normale Qatar-overstap (1 ticket, bagage doorgelabeld)."
+          },
+          {
+            "kind": "leg",
+            "dep": "15:35",
+            "arr": "20:20",
+            "dur": "6u 45m",
+            "from": "DOH Doha (Hamad)",
+            "to": "AMS Amsterdam Schiphol",
+            "airline": "Qatar Airways",
+            "fn": "QR 283 (A350)",
+            "bag": "1 × 25 kg ruim",
+            "cab": "1 stuks + pers. item"
+          }
+        ]
+      },
+      "meta": {}
+    },
+    {
+      "id": "ka-wy",
+      "pick": false,
+      "badge": "€ 303 (0 kg) • 16u 05m",
+      "badgeTone": "green",
+      "dateLabel": "Do 11 mrt",
+      "depDate": "2027-03-11",
+      "airline": "Oman Air",
+      "single": true,
+      "transferType": "single",
+      "routeShort": "KUL → MCT → AMS",
+      "timesShort": "09:30 → 18:35 (11 mrt)",
+      "durLabel": "16u 05m",
+      "durMin": 965,
+      "stops": 1,
+      "bagLabel": "20 kg (€ 327)",
+      "bagKg": 20,
+      "price": 327,
+      "platforms": [
+        "Trip.com € 327 (20 kg)",
+        "Google Flights € 284–€ 294*"
+      ],
+      "notes": [
+        "Supervlotte 1-stop in Muscat (1u 40m). Trip.com € 303 = handbagage; € 327 = Comfort incl. 20 kg ruimbagage.",
+        "Ook op vr 12 mrt € 327 en za 13 mrt € 323–€ 327."
+      ],
+      "links": [
+        {
+          "label": "Trip.com do 11 mrt (€ 327)",
+          "url": "https://www.trip.com/flights/showfarefirst?dcity=kul&acity=ams&ddate=2027-03-11&triptype=ow&class=y&quantity=1&curr=EUR&locale=en-XX",
+          "primary": true
+        },
+        {
+          "label": "Google Flights",
+          "url": "https://www.google.com/travel/flights?curr=EUR&hl=nl&q=Flights%20from%20KUL%20to%20AMS%20on%202027-03-11%20one%20way"
+        }
+      ],
+      "outLeg": {
+        "title": "Vlucht 2: Kuala Lumpur (KUL) → Amsterdam",
+        "summary": "16u 05m • 1 tussenstop (MCT) • Aankomst do 11 mrt 2027 18:35",
+        "arrival": "do 11 mrt 2027 om 18:35 (lokale tijd, zelfde dag!)",
+        "duration": "16u 05m",
+        "steps": [
+          {
+            "kind": "leg",
+            "dep": "09:30",
+            "arr": "12:20",
+            "dur": "6u 50m",
+            "from": "KUL Kuala Lumpur (T1)",
+            "to": "MCT Muscat",
+            "airline": "Oman Air",
+            "fn": "WY 822 (B787-9)",
+            "bag": "1 × 20 kg ruim (€ 327)",
+            "cab": "7 kg + pers. item"
+          },
+          {
+            "kind": "layover",
+            "dur": "1u 40m",
+            "layKind": "normal",
+            "text": "Muscat (MCT) — normale Oman Air-overstap (1 ticket, bagage doorgelabeld)."
+          },
+          {
+            "kind": "leg",
+            "dep": "14:00",
+            "arr": "18:35",
+            "dur": "7u 35m",
+            "from": "MCT Muscat",
+            "to": "AMS Amsterdam Schiphol",
+            "airline": "Oman Air",
+            "fn": "WY 171 (B787-9)",
+            "bag": "1 × 20 kg ruim (€ 327)",
+            "cab": "7 kg + pers. item"
+          }
+        ]
+      },
+      "meta": {}
+    },
+    {
+      "id": "ka-ey",
+      "pick": true,
+      "badge": "Snelste 1-stop! (16u 00m)",
+      "badgeTone": "green",
+      "dateLabel": "Do 11 mrt",
+      "depDate": "2027-03-11",
+      "airline": "Etihad Airways",
+      "single": true,
+      "transferType": "single",
+      "routeShort": "KUL → AUH → AMS",
+      "timesShort": "09:30 → 18:30 (11 mrt)",
+      "durLabel": "16u 00m",
+      "durMin": 960,
+      "stops": 1,
+      "bagLabel": "25 kg (€ 328)",
+      "bagKg": 25,
+      "price": 328,
+      "platforms": [
+        "Trip.com € 328 (25 kg)",
+        "Google Flights € 286–€ 315*"
+      ],
+      "notes": [
+        "Snelste 1-stop naar Amsterdam (16u 00m). Kies Economy Value (€ 328) voor 25 kg ruimbagage (€ 307 Basic = alleen handbagage).",
+        "Overstap in Abu Dhabi (1u 20m) is vlot/krap maar op 1 ticket doorgelabeld."
+      ],
+      "links": [
+        {
+          "label": "Trip.com do 11 mrt (€ 328)",
+          "url": "https://www.trip.com/flights/showfarefirst?dcity=kul&acity=ams&ddate=2027-03-11&triptype=ow&class=y&quantity=1&curr=EUR&locale=en-XX",
+          "primary": true
+        },
+        {
+          "label": "Google Flights",
+          "url": "https://www.google.com/travel/flights?curr=EUR&hl=nl&q=Flights%20from%20KUL%20to%20AMS%20on%202027-03-11%20one%20way"
+        }
+      ],
+      "outLeg": {
+        "title": "Vlucht 2: Kuala Lumpur (KUL) → Amsterdam",
+        "summary": "16u 00m • 1 tussenstop (AUH) • Aankomst do 11 mrt 2027 18:30",
+        "arrival": "do 11 mrt 2027 om 18:30 (lokale tijd, zelfde dag!)",
+        "duration": "16u 00m",
+        "steps": [
+          {
+            "kind": "leg",
+            "dep": "09:30",
+            "arr": "12:50",
+            "dur": "7u 20m",
+            "from": "KUL Kuala Lumpur (T1)",
+            "to": "AUH Abu Dhabi (Terminal A)",
+            "airline": "Etihad Airways",
+            "fn": "EY 489 (B787-9)",
+            "bag": "1 × 25 kg ruim (€ 328)",
+            "cab": "7 kg cabin"
+          },
+          {
+            "kind": "layover",
+            "dur": "1u 20m",
+            "layKind": "normal",
+            "text": "Abu Dhabi (AUH Terminal A) — normale Etihad-overstap (doorgelabeld; kort)."
+          },
+          {
+            "kind": "leg",
+            "dep": "14:10",
+            "arr": "18:30",
+            "dur": "7u 20m",
+            "from": "AUH Abu Dhabi (Terminal A)",
+            "to": "AMS Amsterdam Schiphol",
+            "airline": "Etihad Airways",
+            "fn": "EY 041 (B787-9)",
+            "bag": "1 × 25 kg ruim (€ 328)",
+            "cab": "7 kg cabin"
+          }
+        ]
+      },
+      "meta": {}
+    },
+    {
+      "id": "ka-tk-pm",
+      "pick": false,
+      "badge": "Wo 10 mrt € 316 • Nachtvlucht",
+      "badgeTone": "blue",
+      "dateLabel": "Do 11 mrt",
+      "depDate": "2027-03-11",
+      "airline": "Turkish Airlines (nacht)",
+      "single": true,
+      "transferType": "single",
+      "routeShort": "KUL → IST → AMS",
+      "timesShort": "23:45 → 10:40 (+1)",
+      "durLabel": "17u 55m",
+      "durMin": 1075,
+      "stops": 1,
+      "bagLabel": "23 kg ruim",
+      "bagKg": 23,
+      "price": 333,
+      "platforms": [
+        "Trip.com € 333 (23 kg)",
+        "Google Flights € 332"
+      ],
+      "notes": [
+        "Ideaal als je overdag op 11 maart nog in KL of op reis terug naar het vliegveld wilt zijn. Student (12–34 jr): € 385 met 40 kg.",
+        "Op wo 10 mrt € 316; op vr 12 mrt (langere IST-stop) vanaf € 310."
+      ],
+      "links": [
+        {
+          "label": "Trip.com do 11 mrt (€ 333)",
+          "url": "https://www.trip.com/flights/showfarefirst?dcity=kul&acity=ams&ddate=2027-03-11&triptype=ow&class=y&quantity=1&curr=EUR&locale=en-XX",
+          "primary": true
+        },
+        {
+          "label": "Trip.com wo 10 mrt (€ 316)",
+          "url": "https://www.trip.com/flights/showfarefirst?dcity=kul&acity=ams&ddate=2027-03-10&triptype=ow&class=y&quantity=1&curr=EUR&locale=en-XX"
+        }
+      ],
+      "outLeg": {
+        "title": "Vlucht 2: Kuala Lumpur (KUL) → Amsterdam",
+        "summary": "17u 55m • 1 tussenstop (IST) • Aankomst vr 12 mrt 2027 10:40",
+        "arrival": "vr 12 mrt 2027 om 10:40 (lokale tijd)",
+        "duration": "17u 55m",
+        "steps": [
+          {
+            "kind": "leg",
+            "dep": "23:45",
+            "arr": "06:10+1",
+            "dur": "11u 25m",
+            "from": "KUL Kuala Lumpur (T1)",
+            "to": "IST Istanbul Airport",
+            "airline": "Turkish Airlines",
+            "fn": "TK 061 (A350)",
+            "bag": "23 kg ruim",
+            "cab": "8 kg + pers. item"
+          },
+          {
+            "kind": "layover",
+            "dur": "2u 45m",
+            "layKind": "normal",
+            "text": "Istanbul (IST) — normale Turkish-overstap (1 ticket, bagage doorgelabeld)."
+          },
+          {
+            "kind": "leg",
+            "dep": "08:55+1",
+            "arr": "10:40+1",
+            "dur": "3u 45m",
+            "from": "IST Istanbul Airport",
+            "to": "AMS Amsterdam Schiphol",
+            "airline": "Turkish Airlines",
+            "fn": "TK 1951 (A350)",
+            "bag": "23 kg ruim",
+            "cab": "8 kg + pers. item"
+          }
+        ]
+      },
+      "meta": {}
+    },
+    {
+      "id": "ka-tk-am",
+      "pick": false,
+      "badge": "GF € 286 • Zelfde dag",
+      "badgeTone": "blue",
+      "dateLabel": "Do 11 mrt",
+      "depDate": "2027-03-11",
+      "airline": "Turkish Airlines (dag)",
+      "single": true,
+      "transferType": "single",
+      "routeShort": "KUL → IST → AMS",
+      "timesShort": "08:15 → 20:55 (11 mrt)",
+      "durLabel": "19u 40m",
+      "durMin": 1180,
+      "stops": 1,
+      "bagLabel": "23 kg ruim",
+      "bagKg": 23,
+      "price": 333,
+      "platforms": [
+        "Trip.com € 333 (kaart € 306)",
+        "Google Flights € 286–€ 332"
+      ],
+      "notes": [
+        "Dagvariant van Turkish Airlines: vertrek 08:15 en dezelfde avond om 20:55 op Schiphol."
+      ],
+      "links": [
+        {
+          "label": "Trip.com do 11 mrt (€ 333)",
+          "url": "https://www.trip.com/flights/showfarefirst?dcity=kul&acity=ams&ddate=2027-03-11&triptype=ow&class=y&quantity=1&curr=EUR&locale=en-XX",
+          "primary": true
+        },
+        {
+          "label": "Google Flights (€ 286+)",
+          "url": "https://www.google.com/travel/flights?curr=EUR&hl=nl&q=Flights%20from%20KUL%20to%20AMS%20on%202027-03-11%20one%20way"
+        }
+      ],
+      "outLeg": {
+        "title": "Vlucht 2: Kuala Lumpur (KUL) → Amsterdam",
+        "summary": "19u 40m • 1 tussenstop (IST) • Aankomst do 11 mrt 2027 20:55",
+        "arrival": "do 11 mrt 2027 om 20:55 (lokale tijd, zelfde dag!)",
+        "duration": "19u 40m",
+        "steps": [
+          {
+            "kind": "leg",
+            "dep": "08:15",
+            "arr": "14:40",
+            "dur": "11u 25m",
+            "from": "KUL Kuala Lumpur (T1)",
+            "to": "IST Istanbul Airport",
+            "airline": "Turkish Airlines",
+            "fn": "TK 063 (A350)",
+            "bag": "23 kg ruim",
+            "cab": "8 kg + pers. item"
+          },
+          {
+            "kind": "layover",
+            "dur": "4u 40m",
+            "layKind": "normal",
+            "text": "Istanbul (IST) — normale Turkish-overstap (1 ticket, bagage doorgelabeld)."
+          },
+          {
+            "kind": "leg",
+            "dep": "19:20",
+            "arr": "20:55",
+            "dur": "3u 35m",
+            "from": "IST Istanbul Airport",
+            "to": "AMS Amsterdam Schiphol",
+            "airline": "Turkish Airlines",
+            "fn": "TK 1955 (A321)",
+            "bag": "23 kg ruim",
+            "cab": "8 kg + pers. item"
+          }
+        ]
+      },
+      "meta": {}
+    },
+    {
+      "id": "ka-ek",
+      "pick": false,
+      "badge": "A380 beide vluchten",
+      "badgeTone": "blue",
+      "dateLabel": "Do 11 mrt",
+      "depDate": "2027-03-11",
+      "airline": "Emirates (A380)",
+      "single": true,
+      "transferType": "single",
+      "routeShort": "KUL → DXB → AMS",
+      "timesShort": "01:25 → 12:45 (11 mrt)",
+      "durLabel": "18u 20m",
+      "durMin": 1100,
+      "stops": 1,
+      "bagLabel": "25 kg ruim",
+      "bagKg": 25,
+      "price": 390,
+      "platforms": [
+        "Trip.com € 390 (Saver, 25 kg)"
+      ],
+      "notes": [
+        "Beide vluchten met Airbus A380 via Dubai Terminal 3 (3u 30m overstap). Flex (30 kg) = € 504."
+      ],
+      "links": [
+        {
+          "label": "Trip.com do 11 mrt (€ 390)",
+          "url": "https://www.trip.com/flights/showfarefirst?dcity=kul&acity=ams&ddate=2027-03-11&triptype=ow&class=y&quantity=1&curr=EUR&locale=en-XX",
+          "primary": true
+        }
+      ],
+      "outLeg": {
+        "title": "Vlucht 2: Kuala Lumpur (KUL) → Amsterdam",
+        "summary": "18u 20m • 1 tussenstop (DXB T3) • Aankomst do 11 mrt 2027 12:45",
+        "arrival": "do 11 mrt 2027 om 12:45 (lokale tijd, zelfde dag!)",
+        "duration": "18u 20m",
+        "steps": [
+          {
+            "kind": "leg",
+            "dep": "01:25",
+            "arr": "04:40",
+            "dur": "7u 15m",
+            "from": "KUL Kuala Lumpur (T1)",
+            "to": "DXB Dubai (T3)",
+            "airline": "Emirates",
+            "fn": "EK 343 (A380)",
+            "bag": "25 kg ruim",
+            "cab": "7 kg cabin"
+          },
+          {
+            "kind": "layover",
+            "dur": "3u 30m",
+            "layKind": "normal",
+            "text": "Dubai (DXB T3) — normale Emirates-overstap (1 ticket, doorgelabeld)."
+          },
+          {
+            "kind": "leg",
+            "dep": "08:10",
+            "arr": "12:45",
+            "dur": "7u 35m",
+            "from": "DXB Dubai (T3)",
+            "to": "AMS Amsterdam Schiphol",
+            "airline": "Emirates",
+            "fn": "EK 147 (A380)",
+            "bag": "25 kg ruim",
+            "cab": "7 kg cabin"
+          }
+        ]
+      },
+      "meta": {}
+    },
+    {
+      "id": "ka-kl",
+      "pick": false,
+      "badge": "Nonstop • Erg duur",
+      "badgeTone": "gray",
+      "dateLabel": "Do 11 mrt",
+      "depDate": "2027-03-11",
+      "airline": "KLM (direct nonstop)",
+      "single": true,
+      "transferType": "single",
+      "routeShort": "KUL → AMS (nonstop)",
+      "timesShort": "23:50 → 06:20 (+1)",
+      "durLabel": "13u 30m",
+      "durMin": 810,
+      "stops": 0,
+      "bagLabel": "0 / 23 kg (€ 1.028)",
+      "bagKg": 23,
+      "price": 902,
+      "platforms": [
+        "Google Flights € 902 (Light)",
+        "Trip.com € 957 / € 1.028 (23 kg)"
+      ],
+      "notes": [
+        "Enige directe vlucht zonder overstap (13u 30m), maar bijna 3× zo duur als Qatar/Etihad/Oman Air (€ 324–€ 328)."
+      ],
+      "links": [
+        {
+          "label": "Google Flights (€ 902)",
+          "url": "https://www.google.com/travel/flights?curr=EUR&hl=nl&q=Flights%20from%20KUL%20to%20AMS%20on%202027-03-11%20one%20way",
+          "primary": true
+        },
+        {
+          "label": "Trip.com (€ 957+)",
+          "url": "https://www.trip.com/flights/showfarefirst?dcity=kul&acity=ams&ddate=2027-03-11&triptype=ow&class=y&quantity=1&curr=EUR&locale=en-XX"
+        }
+      ],
+      "outLeg": {
+        "title": "Vlucht 2: Kuala Lumpur (KUL) → Amsterdam",
+        "summary": "13u 30m • Nonstop • Aankomst vr 12 mrt 2027 06:20",
+        "arrival": "vr 12 mrt 2027 om 06:20 (lokale tijd)",
+        "duration": "13u 30m",
+        "steps": [
+          {
+            "kind": "leg",
+            "dep": "23:50",
+            "arr": "06:20+1",
+            "dur": "13u 30m",
+            "from": "KUL Kuala Lumpur (T1)",
+            "to": "AMS Amsterdam Schiphol",
+            "airline": "KLM",
+            "fn": "KL 810 (B787-9)",
+            "bag": "23 kg (€ 1.028) / 0 kg",
+            "cab": "1 stuks + pers. item"
+          }
+        ]
+      },
+      "meta": {}
+    }
+  ]
+}
