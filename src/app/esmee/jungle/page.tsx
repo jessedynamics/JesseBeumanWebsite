@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useMemo, useState } from "react";
+import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { EsmeeMap } from "@/components/esmee/EsmeeMap";
 import { EsmeeRegionBreak } from "@/components/esmee/EsmeeShell";
 import { FlightExplorer } from "@/components/esmee/FlightExplorer";
@@ -16,11 +16,17 @@ import type { MapPin, MapRoute } from "@/data/esmee/types";
 
 export default function JunglePage() {
   const [scenarioId, setScenarioId] = useState<string>("s3");
-  const [selectedStopId, setSelectedStopId] = useState<string | null>(null);
+  const [activeStopId, setActiveStopId] = useState<string | null>(null);
+  const [autoFollow, setAutoFollow] = useState<boolean>(true);
+  const [focusSeq, setFocusSeq] = useState<number>(0);
   const [flightTab, setFlightTab] = useState<"kl" | "sumatra" | "borneo" | "thailand">("kl");
+
+  const stopsWrapRef = useRef<HTMLDivElement | null>(null);
+  const stopCardRefs = useRef<Record<string, HTMLButtonElement | null>>({});
 
   const scenario = JUNGLE_SCENARIOS.find((s) => s.id === scenarioId) ?? JUNGLE_SCENARIOS[0];
   const activeFlightConfig = JUNGLE_FLIGHT_DESTS.find((d) => d.key === flightTab) ?? JUNGLE_FLIGHT_DESTS[0];
+  const activeStop = scenario.stops.find((s) => s.id === activeStopId) ?? null;
 
   const { pins, routes } = useMemo(() => {
     const pMap = new Map<string, MapPin>();
@@ -38,6 +44,17 @@ export default function JunglePage() {
         description: st.activities.join(" · "),
       });
     });
+    // Keep the info bar synced with the exact active stop when a location (like KUL) is visited twice
+    if (activeStop && pMap.has(activeStop.pointKey)) {
+      const existing = pMap.get(activeStop.pointKey)!;
+      pMap.set(activeStop.pointKey, {
+        ...existing,
+        label: activeStop.title,
+        badge: activeStop.whoLabel,
+        subtitle: `${activeStop.days} · ${activeStop.budget}`,
+        description: activeStop.activities.join(" · "),
+      });
+    }
     const rList: MapRoute[] = scenario.routes.map((rt) => ({
       from: rt.from,
       to: rt.to,
@@ -46,14 +63,95 @@ export default function JunglePage() {
       width: rt.style === "land" ? 3 : 2.5,
     }));
     return { pins: Array.from(pMap.values()), routes: rList };
-  }, [scenario]);
+  }, [scenario, activeStop]);
+
+  // Scrollytelling: follow the visible stop card and smoothly fly/zoom the sticky map along
+  useEffect(() => {
+    if (!autoFollow) return;
+    let rafId = 0;
+
+    const updateActiveFromScroll = () => {
+      const wrap = stopsWrapRef.current;
+      if (!wrap) return;
+      const wrapRect = wrap.getBoundingClientRect();
+      const vh = window.innerHeight;
+
+      // Above the stops list: show full route overview
+      if (wrapRect.top > vh * 0.55) {
+        setActiveStopId((prev) => (prev === null ? prev : null));
+        return;
+      }
+
+      // Past the stops list: keep the last visible stop or leave steady
+      if (wrapRect.bottom < 100) return;
+
+      const targetY = vh * 0.36;
+      let chosenId: string | null = null;
+      let bestDist = Infinity;
+
+      for (const st of scenario.stops) {
+        const el = stopCardRefs.current[st.id];
+        if (!el) continue;
+        const rect = el.getBoundingClientRect();
+        if (rect.top <= targetY && rect.bottom >= targetY) {
+          chosenId = st.id;
+          break;
+        }
+        const center = (rect.top + rect.bottom) / 2;
+        const dist = Math.abs(center - targetY);
+        if (dist < bestDist) {
+          bestDist = dist;
+          chosenId = st.id;
+        }
+      }
+
+      if (chosenId) {
+        setActiveStopId((prev) => (prev === chosenId ? prev : chosenId));
+      }
+    };
+
+    const onScroll = () => {
+      if (rafId) return;
+      rafId = window.requestAnimationFrame(() => {
+        rafId = 0;
+        updateActiveFromScroll();
+      });
+    };
+
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll, { passive: true });
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+      if (rafId) window.cancelAnimationFrame(rafId);
+    };
+  }, [autoFollow, scenario]);
 
   const handleSelectScenario = (id: string) => {
     setScenarioId(id);
-    setSelectedStopId(null);
+    setActiveStopId(null);
+    setAutoFollow(true);
+    setFocusSeq((n) => n + 1);
     const found = JUNGLE_SCENARIOS.find((s) => s.id === id);
     if (found) setFlightTab(found.flightTab);
   };
+
+  const handleMapPinSelect = useCallback(
+    (pinId: string) => {
+      const matching = scenario.stops.find((s) => s.pointKey === pinId);
+      if (!matching) return;
+      setActiveStopId(matching.id);
+      setFocusSeq((n) => n + 1);
+      const el = stopCardRefs.current[matching.id];
+      if (el) el.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    },
+    [scenario.stops]
+  );
+
+  const handleResetOverview = useCallback(() => {
+    setActiveStopId(null);
+    setFocusSeq((n) => n + 1);
+  }, []);
 
   return (
     <>
@@ -124,52 +222,76 @@ export default function JunglePage() {
           </div>
         </div>
 
-        <div className="esmee-grid-2" style={{ alignItems: "start" }}>
-          <EsmeeMap
-            pins={pins}
-            routes={routes}
-            selectedId={selectedStopId}
-            onSelect={setSelectedStopId}
-            height={440}
-            title={`Scenario ${scenario.code}`}
-          />
+        <div className="jungle-scrolly-grid">
+          <div className="jungle-map-sticky">
+            <EsmeeMap
+              pins={pins}
+              routes={routes}
+              selectedId={activeStop?.pointKey ?? null}
+              onSelect={handleMapPinSelect}
+              height={520}
+              title={`Scenario ${scenario.code}`}
+              autoZoomOnSelect={true}
+              focusZoom={8.6}
+              focusSeq={focusSeq}
+              onResetZoom={handleResetOverview}
+            />
+          </div>
 
-          <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
-            {scenario.stops.map((st, idx) => {
-              const isActive = selectedStopId === st.pointKey;
-              const pillCls =
-                st.who === "samen" ? "blue" : st.who === "esmee" ? "mark" : st.who === "opt" ? "amber" : "quiet";
-              return (
-                <button
-                  key={st.id}
-                  type="button"
-                  onClick={() => setSelectedStopId(st.pointKey)}
-                  className="esmee-card-soft"
-                  style={{
-                    textAlign: "left",
-                    cursor: "pointer",
-                    borderColor: isActive ? "var(--action)" : "var(--ink)",
-                    background: isActive ? "var(--peer)" : "var(--card)",
-                    padding: "12px 14px",
-                  }}
-                >
-                  <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: "8px", flexWrap: "wrap" }}>
-                    <strong style={{ fontFamily: "var(--display)", fontSize: "15.5px" }}>
-                      {idx + 1}. {st.title}
-                    </strong>
-                    <span className={`esmee-pill ${pillCls}`} style={{ fontSize: "11px" }}>{st.whoLabel}</span>
-                  </div>
-                  <div className="esmee-muted" style={{ fontSize: "12.5px", marginTop: "2px" }}>
-                    {st.days} · {st.budget}
-                  </div>
-                  <DetailGate min={2}>
-                    <ul style={{ margin: "6px 0 0", paddingLeft: "18px", fontSize: "13px" }}>
-                      {st.activities.map((act, i) => <li key={i}>{act}</li>)}
-                    </ul>
-                  </DetailGate>
-                </button>
-              );
-            })}
+          <div ref={stopsWrapRef}>
+            <div className="jungle-controls-row">
+              <button
+                type="button"
+                className={`esmee-btn esmee-btn-sm ${autoFollow ? "esmee-btn-mark" : ""}`}
+                onClick={() => setAutoFollow((v) => !v)}
+              >
+                Kaart volgt scroll: {autoFollow ? "Aan" : "Uit"}
+              </button>
+              <button
+                type="button"
+                className="esmee-btn esmee-btn-sm"
+                onClick={handleResetOverview}
+              >
+                Hele route tonen
+              </button>
+            </div>
+
+            <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
+              {scenario.stops.map((st, idx) => {
+                const isActive = activeStopId === st.id;
+                const pillCls =
+                  st.who === "samen" ? "blue" : st.who === "esmee" ? "mark" : st.who === "opt" ? "amber" : "quiet";
+                return (
+                  <button
+                    key={st.id}
+                    ref={(el) => {
+                      stopCardRefs.current[st.id] = el;
+                    }}
+                    type="button"
+                    onClick={() => {
+                      setActiveStopId(st.id);
+                      setFocusSeq((n) => n + 1);
+                    }}
+                    className={`jungle-stop-card ${isActive ? "is-active" : ""}`}
+                  >
+                    <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: "8px", flexWrap: "wrap" }}>
+                      <strong style={{ fontFamily: "var(--display)", fontSize: "15.5px" }}>
+                        {idx + 1}. {st.title}
+                      </strong>
+                      <span className={`esmee-pill ${pillCls}`} style={{ fontSize: "11px" }}>{st.whoLabel}</span>
+                    </div>
+                    <div className="esmee-muted" style={{ fontSize: "12.5px", marginTop: "2px" }}>
+                      {st.days} · {st.budget}
+                    </div>
+                    <DetailGate min={2}>
+                      <ul style={{ margin: "6px 0 0", paddingLeft: "18px", fontSize: "13px" }}>
+                        {st.activities.map((act, i) => <li key={i}>{act}</li>)}
+                      </ul>
+                    </DetailGate>
+                  </button>
+                );
+              })}
+            </div>
           </div>
         </div>
 

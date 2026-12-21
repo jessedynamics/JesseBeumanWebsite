@@ -562,6 +562,58 @@
   gap: 8px;
 }
 
+/* ---------- Jungle scrollytelling map & stop cards ---------- */
+.jungle-scrolly-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+.jungle-map-sticky {
+  position: sticky;
+  top: 86px;
+}
+@media (max-width: 820px) {
+  .jungle-scrolly-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .jungle-map-sticky {
+    position: relative;
+    top: auto;
+  }
+  .jungle-map-sticky .esmee-map-canvas {
+    height: 320px !important;
+  }
+}
+.jungle-controls-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.jungle-stop-card {
+  text-align: left;
+  width: 100%;
+  cursor: pointer;
+  background: var(--card);
+  border: 2px solid var(--ink);
+  border-radius: 6px;
+  padding: 13px 15px;
+  color: var(--ink);
+  transition: border-color .15s ease-out, background-color .15s ease-out, box-shadow .15s ease-out, transform .15s ease-out;
+}
+.jungle-stop-card:hover {
+  background: var(--peer);
+}
+.jungle-stop-card.is-active {
+  background: var(--peer);
+  border: 3px solid var(--ink);
+  padding: 12px 14px;
+  box-shadow: 5px 5px 0 0 var(--mark), 5px 5px 0 2px var(--ink);
+}
+
 /* ---------- Flight Explorer & Skyscanner-style cards ---------- */
 .sky-picks-grid {
   display: grid;

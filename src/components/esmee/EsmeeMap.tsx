@@ -12,6 +12,10 @@ interface EsmeeMapProps {
   selectedId?: string | null;
   onSelect?: (id: string) => void;
   title?: string;
+  autoZoomOnSelect?: boolean;
+  focusZoom?: number;
+  focusSeq?: number;
+  onResetZoom?: () => void;
 }
 
 const TOPO_TILES = "https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}";
@@ -47,29 +51,44 @@ export function EsmeeMap({
   selectedId = null,
   onSelect,
   title,
+  autoZoomOnSelect = false,
+  focusZoom = 8.6,
+  focusSeq = 0,
+  onResetZoom,
 }: EsmeeMapProps) {
   const containerRef = useRef<HTMLDivElement | null>(null);
   const mapRef = useRef<MapLibreMap | null>(null);
   const markersRef = useRef<MapLibreMarker[]>([]);
+  const markerElsRef = useRef<Map<string, HTMLButtonElement>>(new Map());
   const maplibreModRef = useRef<typeof import("maplibre-gl") | null>(null);
+  const onSelectRef = useRef(onSelect);
+  const pinsRef = useRef(pins);
+  const prevPinsSigRef = useRef<string>("");
+
+  useEffect(() => {
+    onSelectRef.current = onSelect;
+    pinsRef.current = pins;
+  }, [onSelect, pins]);
 
   const [mode, setMode] = useState<"map" | "sat">("map");
   const [ready, setReady] = useState(false);
   const [localSelected, setLocalSelected] = useState<string | null>(selectedId);
 
-  const activeId = selectedId ?? localSelected;
+  const isControlled = selectedId !== undefined && onSelect !== undefined;
+  const activeId = isControlled ? selectedId : localSelected;
   const activePin = pins.find((p) => p.id === activeId) ?? null;
 
   const fitAll = () => {
     const map = mapRef.current;
     const ml = maplibreModRef.current;
-    if (!map || !ml || pins.length === 0) return;
-    if (pins.length === 1) {
-      map.flyTo({ center: [pins[0].coords.lng, pins[0].coords.lat], zoom: 10, duration: 500 });
+    const currentPins = pinsRef.current;
+    if (!map || !ml || currentPins.length === 0) return;
+    if (currentPins.length === 1) {
+      map.flyTo({ center: [currentPins[0].coords.lng, currentPins[0].coords.lat], zoom: 10, duration: 500 });
       return;
     }
     const bounds = new ml.LngLatBounds();
-    pins.forEach((p) => bounds.extend([p.coords.lng, p.coords.lat]));
+    currentPins.forEach((p) => bounds.extend([p.coords.lng, p.coords.lat]));
     map.fitBounds(bounds, { padding: 56, maxZoom: 11.5, duration: 550 });
   };
 
@@ -104,10 +123,12 @@ export function EsmeeMap({
       mapRef.current = map;
     }
     init();
+    const els = markerElsRef.current;
     return () => {
       cancelled = true;
       markersRef.current.forEach((m) => m.remove());
       markersRef.current = [];
+      els.clear();
       if (mapRef.current) {
         mapRef.current.remove();
         mapRef.current = null;
@@ -129,7 +150,10 @@ export function EsmeeMap({
     }
   }, [mode, ready]);
 
-  // Draw routes & markers whenever pins / routes / selection change
+  // Draw routes & markers when pins / routes change (separated from activeId so scrolling never flickers)
+  const pinsSignature = pins.map((p) => p.id).join("|");
+  const routesSignature = routes.map((r) => `${r.from}-${r.to}-${r.style}-${r.color}`).join("|");
+
   useEffect(() => {
     const map = mapRef.current;
     const ml = maplibreModRef.current;
@@ -138,6 +162,7 @@ export function EsmeeMap({
     // Clear old markers
     markersRef.current.forEach((m) => m.remove());
     markersRef.current = [];
+    markerElsRef.current.clear();
 
     // Update route lines via GeoJSON
     const pinMap = new Map(pins.map((p) => [p.id, p]));
@@ -203,31 +228,68 @@ export function EsmeeMap({
       const el = document.createElement("button");
       el.type = "button";
       const cls = ["esmee-map-pin", pin.group];
-      if (pin.id === activeId) cls.push("selected");
       el.className = cls.join(" ");
       el.textContent = pin.shortLabel || pin.label;
       el.title = pin.label;
       el.addEventListener("click", (ev) => {
         ev.stopPropagation();
         setLocalSelected(pin.id);
-        onSelect?.(pin.id);
-        map.easeTo({ center: [pin.coords.lng, pin.coords.lat], duration: 350 });
+        onSelectRef.current?.(pin.id);
+        if (autoZoomOnSelect) {
+          map.flyTo({ center: [pin.coords.lng, pin.coords.lat], zoom: focusZoom, duration: 700, essential: true });
+        } else {
+          map.easeTo({ center: [pin.coords.lng, pin.coords.lat], duration: 350 });
+        }
       });
 
+      markerElsRef.current.set(pin.id, el);
       const marker = new ml.Marker({ element: el, anchor: "center" })
         .setLngLat([pin.coords.lng, pin.coords.lat])
         .addTo(map);
       markersRef.current.push(marker);
     });
-  }, [pins, routes, activeId, ready, onSelect]);
 
-  // Refit bounds when pin set changes (e.g. switching scenario)
-  const pinsSignature = pins.map((p) => p.id).join("|");
+    // Apply current active highlight immediately
+    markerElsRef.current.forEach((el, id) => {
+      el.classList.toggle("selected", id === activeId);
+    });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [pinsSignature, routesSignature, ready]);
+
+  // Toggle active marker class smoothly without recreating DOM nodes
   useEffect(() => {
     if (!ready) return;
-    fitAll();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+    markerElsRef.current.forEach((el, id) => {
+      el.classList.toggle("selected", id === activeId);
+    });
+  }, [activeId, ready]);
+
+  // Refit bounds when pin set changes (e.g. switching scenario)
+  useEffect(() => {
+    if (!ready) return;
+    if (prevPinsSigRef.current !== pinsSignature) {
+      prevPinsSigRef.current = pinsSignature;
+      fitAll();
+    }
   }, [ready, pinsSignature]);
+
+  // Auto pan & zoom smoothly when activeId changes in scrollytelling mode
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !ready || !autoZoomOnSelect) return;
+    if (!activeId) {
+      fitAll();
+      return;
+    }
+    const target = pinsRef.current.find((p) => p.id === activeId);
+    if (!target) return;
+    map.flyTo({
+      center: [target.coords.lng, target.coords.lat],
+      zoom: focusZoom,
+      duration: 800,
+      essential: true,
+    });
+  }, [activeId, ready, autoZoomOnSelect, focusZoom, focusSeq]);
 
   return (
     <div className="esmee-map-box">
@@ -260,7 +322,10 @@ export function EsmeeMap({
           type="button"
           className="esmee-btn esmee-btn-sm"
           style={{ padding: "5px 10px", fontSize: "12.5px" }}
-          onClick={fitAll}
+          onClick={() => {
+            fitAll();
+            onResetZoom?.();
+          }}
         >
           Reset zoom
         </button>
