@@ -13,6 +13,7 @@ function formatEur(n: number) {
 }
 
 function SkyLegCard({ legGroup }: { legGroup: FlightLegGroup }) {
+  if (!legGroup || !Array.isArray(legGroup.steps)) return null;
   return (
     <div className="sky-card">
       <div className="sky-card-head">
@@ -190,14 +191,14 @@ export function FlightExplorer({
         if (table.extraFilter.field === "depDate" && r.depDate !== extra) return false;
       }
       if (q) {
-        const hay = `${r.airline} ${r.routeShort} ${r.retShort ?? ""} ${r.dateLabel} ${r.badge ?? ""} ${r.bagLabel}`.toLowerCase();
+        const hay = `${r.airline || ""} ${r.routeShort || ""} ${r.retShort ?? ""} ${r.dateLabel || ""} ${r.badge ?? ""} ${r.bagLabel || ""}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
     });
     return [...list].sort((a, b) => {
       if (sortBy === "dur") return (a.durMin || 9999) - (b.durMin || 9999);
-      if (sortBy === "date") return a.depDate.localeCompare(b.depDate);
+      if (sortBy === "date") return (a.depDate || "").localeCompare(b.depDate || "");
       return a.price - b.price;
     });
   }
@@ -439,7 +440,7 @@ export function FlightExplorer({
                                   <td colSpan={7}>
                                     <div className="sky-detail-grid">
                                       <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
-                                        <SkyLegCard legGroup={r.outLeg} />
+                                        {r.outLeg && <SkyLegCard legGroup={r.outLeg} />}
                                         {r.retLeg && <SkyLegCard legGroup={r.retLeg} />}
                                       </div>
 

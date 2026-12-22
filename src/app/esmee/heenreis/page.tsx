@@ -9,10 +9,13 @@ import { DetailGate } from "@/components/esmee/DetailLevelContext";
 import { RA_FLIGHT_ALERTS, RA_FLIGHT_PICKS, RA_FLIGHT_TABLES } from "@/data/esmee/flights-raja-ampat";
 import { AOW_VARIANT_COMPARE, DIVE_SCHOOLS, RA_MAP_PINS, RA_MAP_ROUTES } from "@/data/esmee/raja-ampat";
 
+const HEEN_PINS = RA_MAP_PINS.filter((p) => ["ra-soq", "ra-waisai", "ra-sr", "ra-kri"].includes(p.id));
+const HEEN_ROUTES = RA_MAP_ROUTES.filter(
+  (r) => ["ra-soq", "ra-waisai", "ra-sr"].includes(r.from) && ["ra-waisai", "ra-sr", "ra-kri"].includes(r.to)
+);
+
 export default function HeenreisPage() {
   const [selectedPin, setSelectedPin] = useState<string | null>("ra-sr");
-  const heenPins = RA_MAP_PINS.filter((p) => ["ra-soq", "ra-waisai", "ra-sr", "ra-kri"].includes(p.id));
-  const heenRoutes = RA_MAP_ROUTES.filter((r) => ["ra-soq", "ra-waisai", "ra-sr"].includes(r.from) && ["ra-waisai", "ra-sr", "ra-kri"].includes(r.to));
 
   return (
     <>
@@ -50,8 +53,8 @@ export default function HeenreisPage() {
           </div>
         </div>
         <EsmeeMap
-          pins={heenPins}
-          routes={heenRoutes}
+          pins={HEEN_PINS}
+          routes={HEEN_ROUTES}
           selectedId={selectedPin}
           onSelect={setSelectedPin}
           height={340}

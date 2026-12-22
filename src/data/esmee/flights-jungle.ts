@@ -345,8 +345,8 @@ export const JUNGLE_FLIGHT_DESTS: JungleFlightDestConfig[] = [
     checkedDate: "21 dec 2026 (live)",
     summaryNote: "Voordeligste én snelste optie van alle vier. Terugvluchten KUL → AMS zijn allemaal 1 ticket doorgelabeld in 16–18 uur.",
     picks: [
-      { tableKey: "soq_kul", flightId: "sk-gamh", tag: "Heen · Haalt 09:00 ferry", title: "Garuda + Malaysia (20 kg)", meta: "Do 4 mrt 13:30 → 22:15 (zelfde dag)", price: 328 },
-      { tableKey: "soq_kul", flightId: "sk-ga-aa-am", tag: "Heen · Goedkoopst", title: "Garuda + AirAsia (23 kg)", meta: "Self-transfer DPS · aankomst +1", price: 285 },
+      { tableKey: "soq_kul", flightId: "skul-gamh", tag: "Heen · Haalt 09:00 ferry", title: "Garuda + Malaysia (20 kg)", meta: "Do 4 mrt 13:30 → 22:15 (zelfde dag)", price: 328 },
+      { tableKey: "soq_kul", flightId: "skul-gaak-pm", tag: "Heen · Goedkoopst", title: "Garuda + AirAsia (23 kg)", meta: "Self-transfer DPS · aankomst +1", price: 285 },
       { tableKey: "kul_ams", flightId: "ka-qr", tag: "Terug · 1 ticket 25 kg", title: "Qatar Airways (17u05)", meta: "Do 11 mrt · doorgelabeld", price: 324 },
       { tableKey: "kul_ams", flightId: "ka-ey", tag: "Terug · Snelste 1-stop", title: "Etihad Airways (16u00)", meta: "Do 11 mrt · 25 kg bagage", price: 328 },
     ],
@@ -374,9 +374,9 @@ export const JUNGLE_FLIGHT_DESTS: JungleFlightDestConfig[] = [
     checkedDate: "20 dec 2026 (live)",
     summaryNote: "Alleen ochtendvluchten komen dezelfde dag aan (let op 09:00-ferry Waisai!). Terugvlucht via KUL is soms goedkoper voor Esmee.",
     picks: [
-      { tableKey: "soq_kno", flightId: "sk-ga-0815", tag: "Heen · Zelfde dag (23 kg)", title: "Garuda Indonesia", meta: "Do 4 mrt 08:15 → 18:10 (let op ferry)", price: 416 },
-      { tableKey: "soq_kno", flightId: "sk-jt-1530", tag: "Heen · Goedkoopst", title: "Lion Air (10 kg)", meta: "Do 4 mrt 15:30 · nacht Jakarta", price: 344 },
-      { tableKey: "kno_ams", flightId: "ka-bt-tk-11", tag: "Terug · Do 11 mrt", title: "Batik + Turkish (20/23 kg)", meta: "Self-transfer KUL · vr/za € 441", price: 456 },
+      { tableKey: "soq_kno", flightId: "sk-ga-fast", tag: "Heen · Zelfde dag (23 kg)", title: "Garuda Indonesia", meta: "Do 4 mrt 08:15 → 18:10 (let op ferry)", price: 416 },
+      { tableKey: "soq_kno", flightId: "sk-jt-pm", tag: "Heen · Goedkoopst", title: "Lion Air (10 kg)", meta: "Do 4 mrt 15:30 · nacht Jakarta", price: 344 },
+      { tableKey: "kno_ams", flightId: "ka-tk-11", tag: "Terug · Do 11 mrt", title: "Batik + Turkish (20/23 kg)", meta: "Self-transfer KUL · vr/za € 441", price: 456 },
       { tableKey: "kno_ams", flightId: "ka-ga-12", tag: "Terug · Vr 12 mrt 2×23 kg", title: "Garuda 1-stop", meta: "CGK re-check · stabiel comfort", price: 547 },
     ],
     tables: [

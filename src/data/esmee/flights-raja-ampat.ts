@@ -34,7 +34,7 @@ export const RA_FLIGHT_PICKS: FlightPickCard[] = [
   },
   {
     tableKey: "heen",
-    flightId: "ow-ga-3",
+    flightId: "out-ga-wed3",
     tag: "Enkele heenreis · 1 ticket",
     title: "Garuda / KLM (2×23 kg)",
     meta: "Wo 3 feb 20:25 → vr 5 feb 06:20 · do 4 feb € 792",
