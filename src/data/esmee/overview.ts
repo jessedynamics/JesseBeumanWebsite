@@ -116,10 +116,10 @@ export const OPEN_DECISIONS: OpenDecision[] = [
     id: "dec-flight",
     priority: "hoog",
     title: "Jesse's vlucht AMS → Sorong (+ enkele reis vs. retour)",
-    currentState: "Nog niet geboekt. Prijzen liggen op € 597 – € 792 (enkel) of € 1.135 – € 1.248 (retour).",
-    recommendation: "Wacht met een retour AMS ⇄ SOQ tot de jungle vaststaat. Ga je naar een jungle buiten Indonesië? Boek dan een enkele heenvlucht (Garuda € 768 – € 792, 2×23 kg) en vlieg terug vanaf KUL/KNO/BKI/HKT.",
+    currentState: "Nog niet geboekt (heenvluchten 22 dec: € 592 – € 910 enkel; retour 12 dec: € 1.135 – € 1.248).",
+    recommendation: "Aankomst Scuba Republic 4–6 feb: Garuda 1-stop ma 1 feb € 799 (+€ 20 Sorong) of do 4 feb € 825 (nog 2 stoelen!, Imlek-drukte). Goedkoopst met 23–25 kg: Etihad+Garuda via Bali (€ 592† Trip.com / € 650 Kiwi).",
     href: "/esmee/heenreis",
-    hrefLabel: "Bekijk alle 29 vluchten",
+    hrefLabel: "Bekijk alle 30 vluchten",
   },
   {
     id: "dec-arrival",

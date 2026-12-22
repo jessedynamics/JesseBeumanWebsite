@@ -1686,107 +1686,9 @@
   ],
   "heen": [
     {
-      "id": "out-ga-wed3",
-      "pick": true,
-      "badge": "09:00 ferry vr 5 feb",
-      "badgeTone": "green",
-      "dateLabel": "Wo 3 feb",
-      "depDate": "2027-02-03",
-      "airline": "Garuda Indonesia / KLM",
-      "single": true,
-      "transferType": "single",
-      "routeShort": "AMS → KUL → CGK → SOQ",
-      "timesShort": "20:25 → Vr 5 feb 06:20",
-      "durLabel": "25u 55",
-      "durMin": 1555,
-      "stops": 2,
-      "bagLabel": "2 × 23 kg",
-      "bagKg": 46,
-      "price": 768,
-      "platforms": [
-        "Skyscanner € 768",
-        "Trip.com € 820",
-        "Kiwi € 953"
-      ],
-      "notes": [
-        "Goedkoopste 1-ticket heenvlucht naar Sorong (+€ 6 vs 9 dec, € 123 goedkoper dan 19 nov).",
-        "Volledig beschermd 1 ticket met 2×23 kg ruimbagage. Landt vr 5 feb 06:20 (1 extra dag vóór za 6 feb)."
-      ],
-      "links": [
-        {
-          "label": "Skyscanner (€ 768)",
-          "url": "https://www.skyscanner.nl/transport/vluchten/ams/soq/270203/itinerary/H4sIAAAAAAAA_-N6xsjlw8XFxWFpampmamBiIgRmm5kbm5iaSXFzvOYXYJJgVhDRkFSCclgU-DU0tNh0jY2MLIyNQLShsZEVi6WBhaUDoxcDlxcXkglw04xNDKQ4YQYIIswS0uAiyiygfiFuLk5DIwszM0sDI2OYYawaXDDDWBXYNERQDAPSVsxmFkYgswDlv8kK6QAAAA==?adultsv2=1&cabinclass=economy&rtn=0&outboundaltsenabled=false&inboundaltsenabled=false",
-          "primary": true
-        },
-        {
-          "label": "Trip.com (€ 820)",
-          "url": "https://www.trip.com/flights/showfarefirst?dcity=ams&acity=soq&ddate=2027-02-03&triptype=ow&class=y&quantity=1&curr=EUR&locale=en-XX&midpolicyid=1%3AAMS-JKT%3AGA9089%7C2%3AJKT-SOQ%3AGA682"
-        }
-      ],
-      "outLeg": {
-        "title": "Heenvlucht: Amsterdam → Sorong",
-        "summary": "25u 55 • 2 tussenstops (KUL, CGK) • Aankomst vr 5 feb 2027 06:20",
-        "arrival": "vr 5 feb 2027 06:20",
-        "duration": "25u 55",
-        "steps": [
-          {
-            "kind": "leg",
-            "dep": "20:25",
-            "arr": "15:40+1",
-            "dur": "12u 15",
-            "from": "AMS Amsterdam Schiphol",
-            "to": "KUL Kuala Lumpur Internationaal",
-            "airline": "Garuda Indonesia (uitgevoerd door KLM)",
-            "fn": "GA9089",
-            "bag": "2 × 23 kg ruim",
-            "cab": "7 kg cabin + pers. item"
-          },
-          {
-            "kind": "layover",
-            "dur": "1u 20",
-            "layKind": "normal",
-            "text": "Kuala Lumpur (KUL) — technische tussenstop / zelfde toestel, bagage blijft aan boord."
-          },
-          {
-            "kind": "leg",
-            "dep": "17:00",
-            "arr": "18:10",
-            "dur": "2u 10",
-            "from": "KUL Kuala Lumpur Internationaal",
-            "to": "CGK Jakarta (Soekarno-Hatta T3)",
-            "airline": "Garuda Indonesia (uitgevoerd door KLM)",
-            "fn": "GA9089",
-            "bag": "2 × 23 kg ruim",
-            "cab": "7 kg cabin + pers. item"
-          },
-          {
-            "kind": "layover",
-            "dur": "6u 00",
-            "layKind": "normal",
-            "text": "Jakarta (CGK T3) — normale Garuda-overstap (bij aankomst in Indonesië standaard even langs douane in T3)."
-          },
-          {
-            "kind": "leg",
-            "dep": "00:10+1",
-            "arr": "06:20",
-            "dur": "4u 10",
-            "from": "CGK Jakarta (Soekarno-Hatta T3)",
-            "to": "SOQ Sorong (Domine Eduard Osok)",
-            "airline": "Garuda Indonesia",
-            "fn": "GA682",
-            "bag": "2 × 23 kg ruim",
-            "cab": "7 kg cabin + pers. item"
-          }
-        ]
-      },
-      "meta": {
-        "win": "B"
-      }
-    },
-    {
       "id": "out-ga-thu4",
       "pick": true,
-      "badge": "09:00 ferry za 6 feb",
+      "badge": "09:00 ferry za 6 feb · 2 stoelen!",
       "badgeTone": "green",
       "dateLabel": "Do 4 feb",
       "depDate": "2027-02-04",
@@ -1800,26 +1702,31 @@
       "stops": 2,
       "bagLabel": "2 × 23 kg",
       "bagKg": 46,
-      "price": 792,
+      "price": 825,
       "platforms": [
-        "Skyscanner € 792",
-        "Booking € 798",
-        "Trip € 834",
-        "Kiwi € 953"
+        "Skyscanner (BudgetAir) € 825",
+        "Trip.com € 863 (2 stoelen!)",
+        "Google € 811*",
+        "Kiwi € 897 (2 stoelen!)"
       ],
       "notes": [
-        "Beste timing voor Waisai 7 feb: landt za 6 feb 06:20, nul self-transfers, 2×23 kg bagage.",
-        "Tip: als je zeker weet dat je vanaf Sorong terugvliegt, is een retourticket (€ 1.197–€ 1.227) veel voordeliger dan deze losse € 792."
+        "Beste 1-ticket heenvlucht voor aankomst Scuba Republic op za 6 feb (~11:30 via de 09:00 ferry).",
+        "Nog maar 2 stoelen beschikbaar tegen dit tarief bij Trip.com (€ 863) en Kiwi (€ 897).",
+        "Imlek-waarschuwing (vr 5 – za 6 feb): losse binnenlandse GA682 CGK→SOQ kost op za 6 feb al € 631."
       ],
       "links": [
         {
-          "label": "Skyscanner (€ 792)",
-          "url": "https://www.skyscanner.nl/transport/vluchten/ams/soq/270204/itinerary/H4sIAAAAAAAA_-N6xsjlw8XFxWFpampmamBiIgRmm5kbm5iaSXFzvOYXYJJgURDRkFSCclgV-DU0tNh0jY2MLIyNQLShsZEVi6WBhaUDoxcDlxcXkglw04xNDKQ4YQYIIswS0uAiyiygfiFuLk5DIwszM0sDI2OYYWwaXDDD2BTYNERQDAPSVsxmFkYgswAgorHe6QAAAA==?adultsv2=1&cabinclass=economy&rtn=0&outboundaltsenabled=false&inboundaltsenabled=false",
+          "label": "Skyscanner (€ 825)",
+          "url": "https://www.skyscanner.nl/transport/vluchten/ams/soq/270204/?adultsv2=1&cabinclass=economy&childrenv2=&ref=home&rtn=0&outboundaltsenabled=false&inboundaltsenabled=false",
           "primary": true
         },
         {
-          "label": "Trip.com (€ 834)",
-          "url": "https://www.trip.com/flights/showfarefirst?dcity=ams&acity=soq&ddate=2027-02-04&triptype=ow&class=y&quantity=1&curr=EUR&locale=en-XX&midpolicyid=1%3AAMS-JKT%3AGA9089%7C2%3AJKT-SOQ%3AGA682"
+          "label": "Trip.com (€ 863)",
+          "url": "https://www.trip.com/flights/ams-to-soq/tickets-ams-soq?dcity=ams&acity=soq&ddate=2027-02-04&rdate=&flighttype=ow&class=y&quantity=1&curr=EUR&locale=en_xx"
+        },
+        {
+          "label": "Kiwi (€ 897)",
+          "url": "https://www.kiwi.com/nl/search/results/amsterdam-nederland/luchthaven-dominique-edward-osok-sorong-indonesie/2027-02-04/no-return/?enableSelfTransfer=false&sortBy=price&bags=0.1-"
         }
       ],
       "outLeg": {
@@ -1835,7 +1742,7 @@
             "dur": "12u 15",
             "from": "AMS Amsterdam Schiphol",
             "to": "KUL Kuala Lumpur Internationaal",
-            "airline": "Garuda Indonesia (uitgevoerd door KLM)",
+            "airline": "Garuda Indonesia (uitgevoerd door KLM KL809)",
             "fn": "GA9089",
             "bag": "2 × 23 kg ruim",
             "cab": "7 kg cabin + pers. item"
@@ -1844,7 +1751,7 @@
             "kind": "layover",
             "dur": "1u 20",
             "layKind": "normal",
-            "text": "Kuala Lumpur (KUL) — technische tussenstop / zelfde toestel, bagage blijft aan boord."
+            "text": "Kuala Lumpur (KUL) — normale doorverbinding / zelfde toestel (KL809/GA9089), bagage blijft aan boord."
           },
           {
             "kind": "leg",
@@ -1853,7 +1760,7 @@
             "dur": "2u 10",
             "from": "KUL Kuala Lumpur Internationaal",
             "to": "CGK Jakarta (Soekarno-Hatta T3)",
-            "airline": "Garuda Indonesia (uitgevoerd door KLM)",
+            "airline": "Garuda Indonesia (uitgevoerd door KLM KL809)",
             "fn": "GA9089",
             "bag": "2 × 23 kg ruim",
             "cab": "7 kg cabin + pers. item"
@@ -1862,7 +1769,7 @@
             "kind": "layover",
             "dur": "6u 00",
             "layKind": "normal",
-            "text": "Jakarta (CGK T3) — normale Garuda-overstap (bij aankomst in Indonesië standaard even langs douane in T3)."
+            "text": "Jakarta (CGK T3) — normale Garuda-overstap (let op: bij int'l → binnenlands in Indonesië meldt Trip.com douane + koffer ophalen & opnieuw afgeven in T3)."
           },
           {
             "kind": "leg",
@@ -1879,686 +1786,17 @@
         ]
       },
       "meta": {
-        "win": "B"
-      }
-    },
-    {
-      "id": "out-cz-fri5",
-      "pick": true,
-      "badge": "14:00 ferry zo 7 feb",
-      "badgeTone": "red",
-      "dateLabel": "Vr 5 feb",
-      "depDate": "2027-02-05",
-      "airline": "China Southern + Lion Air",
-      "single": false,
-      "transferType": "self",
-      "routeShort": "AMS → CAN → SUB → AMQ → SOQ",
-      "timesShort": "21:40 → Zo 7 feb 11:30",
-      "durLabel": "29u 50",
-      "durMin": 1790,
-      "stops": 3,
-      "bagLabel": "10 kg (Lion)",
-      "bagKg": 10,
-      "price": 647,
-      "platforms": [
-        "Skyscanner € 647",
-        "Trip.com € 667"
-      ],
-      "notes": [
-        "Nieuwe sterke vrijdag-budgetoptie: 3,5 uur sneller dan IndiGo+Lion en landt zo 7 feb 11:30 (haalt de 14:00 ferry naar Waisai, geen Sorong-hotel nodig).",
-        "Let op: 10 kg gratis ruimbagage op het binnenlandse Lion Air-stuk (SUB → AMQ → SOQ)."
-      ],
-      "links": [
-        {
-          "label": "Skyscanner (€ 647)",
-          "url": "https://www.skyscanner.nl/transport/vluchten/ams/soq/270205/itinerary/H4sIAAAAAAAA_3XOTQrCMBAFYG1tbScLS0HRLiR0FQQhzeS3K7cWvKzX8hJCkqYFcfVmFu_jwTuDCQAqp5RWXMqWQD0Iq7UdtOtI9Tk02bmgR8b6OjwlbW7lHYVEJ2KOOXL72E4beMK633pYG5RcdaneLtLpR9rZAY2n4qzQXmYhdzO1p0VP5rNmzGPcGRFzzK0Js16w7ifMcYFdEoBdFo6w61_uC7JM-yE1AQAA?adultsv2=1&cabinclass=economy&rtn=0&outboundaltsenabled=false&inboundaltsenabled=false",
-          "primary": true
-        },
-        {
-          "label": "Trip.com (€ 667)",
-          "url": "https://www.trip.com/flights/showfarefirst?dcity=ams&acity=soq&ddate=2027-02-05&triptype=ow&class=y&quantity=1&curr=EUR&locale=en-XX&midpolicyid=1%3AAMS-CAN%3ACZ308%7C2%3ACAN-SUB%3ACZ8137%7C3%3ASUB-SOQ%3AJT878"
-        }
-      ],
-      "outLeg": {
-        "title": "Heenvlucht: Amsterdam → Sorong",
-        "summary": "29u 50 • 3 tussenstops (CAN, SUB, AMQ) • Aankomst zo 7 feb 2027 11:30",
-        "arrival": "zo 7 feb 2027 11:30",
-        "duration": "29u 50",
-        "steps": [
-          {
-            "kind": "leg",
-            "dep": "21:40",
-            "arr": "16:00+1",
-            "dur": "11u 20",
-            "from": "AMS Amsterdam Schiphol",
-            "to": "CAN Guangzhou Baiyun",
-            "airline": "China Southern Airlines",
-            "fn": "CZ308",
-            "bag": "1 × 23 kg ruim",
-            "cab": "8 kg cabin"
-          },
-          {
-            "kind": "layover",
-            "dur": "2u 00",
-            "layKind": "normal",
-            "text": "Guangzhou (CAN) — vlotte normale overstap, bagage doorgelabeld naar Surabaya."
-          },
-          {
-            "kind": "leg",
-            "dep": "18:00",
-            "arr": "22:00",
-            "dur": "5u 00",
-            "from": "CAN Guangzhou Baiyun",
-            "to": "SUB Surabaya (Juanda)",
-            "airline": "China Southern Airlines",
-            "fn": "CZ8137",
-            "bag": "1 × 23 kg ruim",
-            "cab": "8 kg cabin"
-          },
-          {
-            "kind": "layover",
-            "dur": "7u 00",
-            "layKind": "self",
-            "text": "Surabaya (SUB) — koffer ophalen, door immigratie & opnieuw inchecken bij Lion Air."
-          },
-          {
-            "kind": "leg",
-            "dep": "05:00+1",
-            "arr": "09:40",
-            "dur": "2u 40",
-            "from": "SUB Surabaya",
-            "to": "AMQ Ambon",
-            "airline": "Lion Air",
-            "fn": "JT878",
-            "bag": "10 kg ruim (Lion!)",
-            "cab": "7 kg cabin"
-          },
-          {
-            "kind": "layover",
-            "dur": "0u 45",
-            "layKind": "normal",
-            "text": "Ambon (AMQ) — korte tussenstop (zelfde vluchtnummer JT878)."
-          },
-          {
-            "kind": "leg",
-            "dep": "10:25",
-            "arr": "11:30",
-            "dur": "1u 05",
-            "from": "AMQ Ambon",
-            "to": "SOQ Sorong",
-            "airline": "Lion Air",
-            "fn": "JT878",
-            "bag": "10 kg ruim (Lion!)",
-            "cab": "7 kg cabin"
-          }
-        ]
-      },
-      "meta": {
-        "win": "B"
-      }
-    },
-    {
-      "id": "out-6ega-tue2",
-      "pick": false,
-      "badge": "14:00 ferry do 4 feb (krap)",
-      "badgeTone": "red",
-      "dateLabel": "Di 2 feb",
-      "depDate": "2027-02-02",
-      "airline": "IndiGo + Garuda (via Bali)",
-      "single": false,
-      "transferType": "self",
-      "routeShort": "AMS → BOM → MAA → DPS → SOQ",
-      "timesShort": "12:40 → Do 4 feb 12:10",
-      "durLabel": "39u 30",
-      "durMin": 2370,
-      "stops": 3,
-      "bagLabel": "1 × 23 kg",
-      "bagKg": 23,
-      "price": 597,
-      "platforms": [
-        "Skyscanner € 597",
-        "Trip.com € 614",
-        "Kiwi € 695"
-      ],
-      "notes": [
-        "Allergoedkoopste heenvlucht inclusief 23 kg ruimbagage (ook beschikbaar op wo 3 feb voor € 597).",
-        "Lange reistijd (39u30) met 14u10 avond/nacht self-transfer op Bali (DPS)."
-      ],
-      "links": [
-        {
-          "label": "Skyscanner (€ 597)",
-          "url": "https://www.skyscanner.nl/transport/vluchten/ams/soq/270202/itinerary/H4sIAAAAAAAA_43PwQrCMAyAYe3KaDNBHR5kBxmeiiC0yRrbnTwPn9bX8iWcc1sHXjwlOfwfBJ4COgBQ0Xv2tmnKYecbEdqqUK_tThxFvTHmPB5ZLczpkl8J0RGOsxWI93W3ggcs-mSxq-Y8N5AsZQ4_lnTeuUHrYCHMWrCx0hOgk7U3-JfV92UB2mFgjhZpwmStJkz2H8MXCyMWqM048Md6A4dJ5iQ1AQAA?adultsv2=1&cabinclass=economy&rtn=0&outboundaltsenabled=false&inboundaltsenabled=false",
-          "primary": true
-        }
-      ],
-      "outLeg": {
-        "title": "Heenvlucht: Amsterdam → Sorong",
-        "summary": "39u 30 • 3 tussenstops (BOM, MAA, DPS) • Aankomst do 4 feb 2027 12:10",
-        "arrival": "do 4 feb 2027 12:10",
-        "duration": "39u 30",
-        "steps": [
-          {
-            "kind": "leg",
-            "dep": "12:40",
-            "arr": "02:30+1",
-            "dur": "9u 20",
-            "from": "AMS Amsterdam Schiphol",
-            "to": "BOM Mumbai (T2)",
-            "airline": "IndiGo",
-            "fn": "6E22",
-            "bag": "1 × 23–30 kg ruim",
-            "cab": "7 kg cabin + pers. item"
-          },
-          {
-            "kind": "layover",
-            "dur": "3u 40",
-            "layKind": "normal",
-            "text": "Mumbai (BOM T2) — normale IndiGo-overstap."
-          },
-          {
-            "kind": "leg",
-            "dep": "06:10",
-            "arr": "08:20",
-            "dur": "2u 10",
-            "from": "BOM Mumbai",
-            "to": "MAA Chennai",
-            "airline": "IndiGo",
-            "fn": "6E1511",
-            "bag": "1 × 23–30 kg ruim",
-            "cab": "7 kg cabin"
-          },
-          {
-            "kind": "layover",
-            "dur": "0u 40",
-            "layKind": "normal",
-            "text": "Chennai (MAA) — korte technische stop (zelfde toestel 6E1511)."
-          },
-          {
-            "kind": "leg",
-            "dep": "09:00",
-            "arr": "17:50",
-            "dur": "6u 20",
-            "from": "MAA Chennai",
-            "to": "DPS Denpasar (Bali)",
-            "airline": "IndiGo",
-            "fn": "6E1511",
-            "bag": "1 × 23–30 kg ruim",
-            "cab": "7 kg cabin"
-          },
-          {
-            "kind": "layover",
-            "dur": "14u 10",
-            "layKind": "self",
-            "text": "Denpasar (DPS) — koffer ophalen, nacht/avond op Bali (hotel ≈ € 22) & volgende ochtend inchecken bij Garuda."
-          },
-          {
-            "kind": "leg",
-            "dep": "08:00+1",
-            "arr": "12:10",
-            "dur": "3u 10",
-            "from": "DPS Denpasar (Bali)",
-            "to": "SOQ Sorong (Domine Eduard Osok)",
-            "airline": "Garuda Indonesia",
-            "fn": "GA686",
-            "bag": "20–23 kg ruim",
-            "cab": "7 kg cabin"
-          }
-        ]
-      },
-      "meta": {
-        "win": "A"
-      }
-    },
-    {
-      "id": "out-6ega-wed3",
-      "pick": false,
-      "badge": "14:00 ferry vr 5 feb",
-      "badgeTone": "red",
-      "dateLabel": "Wo 3 feb",
-      "depDate": "2027-02-03",
-      "airline": "IndiGo + Garuda (via Bali)",
-      "single": false,
-      "transferType": "self",
-      "routeShort": "AMS → BOM → MAA → DPS → SOQ",
-      "timesShort": "12:40 → Vr 5 feb 12:10",
-      "durLabel": "39u 30",
-      "durMin": 2370,
-      "stops": 3,
-      "bagLabel": "1 × 23 kg",
-      "bagKg": 23,
-      "price": 597,
-      "platforms": [
-        "Skyscanner € 597",
-        "Trip.com € 618",
-        "Kiwi € 694"
-      ],
-      "notes": [
-        "Allergoedkoopste heenvlucht in Venster B inclusief 23 kg ruimbagage."
-      ],
-      "links": [
-        {
-          "label": "Skyscanner (€ 597)",
-          "url": "https://www.skyscanner.nl/transport/vluchten/ams/soq/270203/itinerary/H4sIAAAAAAAA_43PvQrCMBDAcU0_SK6CWhwkgxSnIAjJpTmTTs7Bp_W1fAlrTT_Axenuhv8PDp4MIgDw4Bw53bb1sNPNWtSy4q_tjh2zZqPUOR15w9TpUl4torGYZscQ7-u4ggcs-tkiI6e8VDBbXB1-rNw4YwYtwkKYNK-DFCMgZmuv8C-r7-sKhEFPFDTaESsaPmJF_zF8MZ8wb7uMPH2sNyW6Urw1AQAA?adultsv2=1&cabinclass=economy&rtn=0&outboundaltsenabled=false&inboundaltsenabled=false",
-          "primary": true
-        }
-      ],
-      "outLeg": {
-        "title": "Heenvlucht: Amsterdam → Sorong",
-        "summary": "39u 30 • 3 tussenstops (BOM, MAA, DPS) • Aankomst vr 5 feb 2027 12:10",
-        "arrival": "vr 5 feb 2027 12:10",
-        "duration": "39u 30",
-        "steps": [
-          {
-            "kind": "leg",
-            "dep": "12:40",
-            "arr": "02:30+1",
-            "dur": "9u 20",
-            "from": "AMS Amsterdam Schiphol",
-            "to": "BOM Mumbai (T2)",
-            "airline": "IndiGo",
-            "fn": "6E22",
-            "bag": "1 × 23–30 kg ruim",
-            "cab": "7 kg cabin + pers. item"
-          },
-          {
-            "kind": "layover",
-            "dur": "3u 40",
-            "layKind": "normal",
-            "text": "Mumbai (BOM T2) — normale IndiGo-overstap."
-          },
-          {
-            "kind": "leg",
-            "dep": "06:10",
-            "arr": "08:20",
-            "dur": "2u 10",
-            "from": "BOM Mumbai",
-            "to": "MAA Chennai",
-            "airline": "IndiGo",
-            "fn": "6E1511",
-            "bag": "1 × 23–30 kg ruim",
-            "cab": "7 kg cabin"
-          },
-          {
-            "kind": "layover",
-            "dur": "0u 40",
-            "layKind": "normal",
-            "text": "Chennai (MAA) — korte technische stop (zelfde toestel 6E1511)."
-          },
-          {
-            "kind": "leg",
-            "dep": "09:00",
-            "arr": "17:50",
-            "dur": "6u 20",
-            "from": "MAA Chennai",
-            "to": "DPS Denpasar (Bali)",
-            "airline": "IndiGo",
-            "fn": "6E1511",
-            "bag": "1 × 23–30 kg ruim",
-            "cab": "7 kg cabin"
-          },
-          {
-            "kind": "layover",
-            "dur": "14u 10",
-            "layKind": "self",
-            "text": "Denpasar (DPS) — koffer ophalen, nacht/avond op Bali (hotel ≈ € 22) & volgende ochtend inchecken bij Garuda."
-          },
-          {
-            "kind": "leg",
-            "dep": "08:00+1",
-            "arr": "12:10",
-            "dur": "3u 10",
-            "from": "DPS Denpasar (Bali)",
-            "to": "SOQ Sorong (Domine Eduard Osok)",
-            "airline": "Garuda Indonesia",
-            "fn": "GA686",
-            "bag": "20–23 kg ruim",
-            "cab": "7 kg cabin"
-          }
-        ]
-      },
-      "meta": {
-        "win": "B"
-      }
-    },
-    {
-      "id": "out-6ejt-tue2",
-      "pick": false,
-      "badge": "09:00 ferry do 4 feb",
-      "badgeTone": "red",
-      "dateLabel": "Di 2 feb",
-      "depDate": "2027-02-02",
-      "airline": "IndiGo + Lion Air",
-      "single": false,
-      "transferType": "self",
-      "routeShort": "AMS → BOM → CGK → UPG → SOQ",
-      "timesShort": "12:40 → Do 4 feb 06:00",
-      "durLabel": "33u 20",
-      "durMin": 2000,
-      "stops": 3,
-      "bagLabel": "10 kg (Lion)",
-      "bagKg": 10,
-      "price": 640,
-      "platforms": [
-        "Skyscanner € 640",
-        "Trip.com € 658",
-        "Kiwi € 757"
-      ],
-      "notes": [
-        "Scherp geprijsde budgetoptie voor Venster A: landt do 4 feb 06:00 (haalt ruim de 09:00 ferry naar Waisai)."
-      ],
-      "links": [
-        {
-          "label": "Skyscanner (€ 640)",
-          "url": "https://www.skyscanner.nl/transport/vluchten/ams/soq/270202/itinerary/H4sIAAAAAAAA_3XPQQrCMBAFUE1DaaeiUiioixK6GoRCMkkT05Vbi5f1XF5CiTUNiKs_f_EfDDwYTABQ-GGwgzSmDrd1WpM8VcVzt2cHJjaI3VwywbA9570mUprmHBnRdT2t4A7JfrFMtDKR43Gxttj_WFxZqYJ2g0SImnF-0Rpsu_JTOLpgSe9ozjHzRgZqgmReV1AquljrJemvxd-PYbRE_td6AVBJ2VY0AQAA?adultsv2=1&cabinclass=economy&rtn=0&outboundaltsenabled=false&inboundaltsenabled=false",
-          "primary": true
-        }
-      ],
-      "outLeg": {
-        "title": "Heenvlucht: Amsterdam → Sorong",
-        "summary": "33u 20 • 3 tussenstops (BOM, CGK, UPG) • Aankomst do 4 feb 2027 06:00",
-        "arrival": "do 4 feb 2027 06:00",
-        "duration": "33u 20",
-        "steps": [
-          {
-            "kind": "leg",
-            "dep": "12:40",
-            "arr": "02:30+1",
-            "dur": "9u 20",
-            "from": "AMS Amsterdam Schiphol",
-            "to": "BOM Mumbai (Chhatrapati Shivaji T2)",
-            "airline": "IndiGo",
-            "fn": "6E22",
-            "bag": "1 × 30 kg ruim",
-            "cab": "7 kg cabin + pers. item"
-          },
-          {
-            "kind": "layover",
-            "dur": "3u 55",
-            "layKind": "normal",
-            "text": "Mumbai (BOM T2) — airside overstap op 1 IndiGo-ticket (geen India-visum nodig mits 1 PNR)."
-          },
-          {
-            "kind": "leg",
-            "dep": "06:25",
-            "arr": "14:45",
-            "dur": "6u 50",
-            "from": "BOM Mumbai (T2)",
-            "to": "CGK Jakarta (Soekarno-Hatta T2)",
-            "airline": "IndiGo",
-            "fn": "6E1601",
-            "bag": "1 × 30 kg ruim",
-            "cab": "7 kg cabin + pers. item"
-          },
-          {
-            "kind": "layover",
-            "dur": "6u 45",
-            "layKind": "self",
-            "text": "Jakarta (CGK T2 → T1B via gratis Skytrain) — koffer ophalen, door immigratie & opnieuw inchecken bij Lion Air!"
-          },
-          {
-            "kind": "leg",
-            "dep": "21:30",
-            "arr": "00:55+1",
-            "dur": "2u 25",
-            "from": "CGK Jakarta (Terminal 1B)",
-            "to": "UPG Makassar (Sultan Hasanuddin)",
-            "airline": "Lion Air",
-            "fn": "JT940",
-            "bag": "10 kg ruim (Lion!)",
-            "cab": "7 kg cabin"
-          },
-          {
-            "kind": "layover",
-            "dur": "1u 45",
-            "layKind": "normal",
-            "text": "Makassar (UPG) — binnenlandse Lion Air-doorverbinding (zelfde vluchtnummer JT940)."
-          },
-          {
-            "kind": "leg",
-            "dep": "02:40",
-            "arr": "06:00",
-            "dur": "2u 20",
-            "from": "UPG Makassar",
-            "to": "SOQ Sorong (Domine Eduard Osok)",
-            "airline": "Lion Air",
-            "fn": "JT940",
-            "bag": "10 kg ruim (Lion!)",
-            "cab": "7 kg cabin"
-          }
-        ]
-      },
-      "meta": {
-        "win": "A"
-      }
-    },
-    {
-      "id": "out-6ejt-thu4",
-      "pick": false,
-      "badge": "09:00 ferry za 6 feb",
-      "badgeTone": "red",
-      "dateLabel": "Do 4 feb",
-      "depDate": "2027-02-04",
-      "airline": "IndiGo + Lion Air",
-      "single": false,
-      "transferType": "self",
-      "routeShort": "AMS → BOM → CGK → UPG → SOQ",
-      "timesShort": "12:40 → Za 6 feb 06:00",
-      "durLabel": "33u 20",
-      "durMin": 2000,
-      "stops": 3,
-      "bagLabel": "10 kg (Lion)",
-      "bagKg": 10,
-      "price": 647,
-      "platforms": [
-        "Skyscanner € 647",
-        "Kiwi € 751"
-      ],
-      "notes": [
-        "Bekende budgetroute via Mumbai & Jakarta. Voor € 145 extra heb je echter Garuda 1-ticket (€ 792, 7,5 uur sneller, 2×23 kg)."
-      ],
-      "links": [
-        {
-          "label": "Skyscanner (€ 647)",
-          "url": "https://www.skyscanner.nl/transport/vluchten/ams/soq/270204/itinerary/H4sIAAAAAAAA_3XPQQrCMBAFUI1taKeiUhDURQldDUIhmaSJ6cqtxct6Li-hxNoExNWfv_gPBh4MRgAofN_bXhpTh9s6rUmequK53bFDJtaI7VRywbA5804TKU1TDozouhwXcIdkHy0zW7ngeIzWBrsfK1NWqqDdIBFmzTgftT02bfkpHF2wpHc05bDyRgZqhGReV1AquljrJemvxd-P4WwJ_td6AUzk82A0AQAA?adultsv2=1&cabinclass=economy&rtn=0&outboundaltsenabled=false&inboundaltsenabled=false",
-          "primary": true
-        }
-      ],
-      "outLeg": {
-        "title": "Heenvlucht: Amsterdam → Sorong",
-        "summary": "33u 20 • 3 tussenstops (BOM, CGK, UPG) • Aankomst za 6 feb 2027 06:00",
-        "arrival": "za 6 feb 2027 06:00",
-        "duration": "33u 20",
-        "steps": [
-          {
-            "kind": "leg",
-            "dep": "12:40",
-            "arr": "02:30+1",
-            "dur": "9u 20",
-            "from": "AMS Amsterdam Schiphol",
-            "to": "BOM Mumbai (Chhatrapati Shivaji T2)",
-            "airline": "IndiGo",
-            "fn": "6E22",
-            "bag": "1 × 30 kg ruim",
-            "cab": "7 kg cabin + pers. item"
-          },
-          {
-            "kind": "layover",
-            "dur": "3u 55",
-            "layKind": "normal",
-            "text": "Mumbai (BOM T2) — airside overstap op 1 IndiGo-ticket (geen India-visum nodig mits 1 PNR)."
-          },
-          {
-            "kind": "leg",
-            "dep": "06:25",
-            "arr": "14:45",
-            "dur": "6u 50",
-            "from": "BOM Mumbai (T2)",
-            "to": "CGK Jakarta (Soekarno-Hatta T2)",
-            "airline": "IndiGo",
-            "fn": "6E1601",
-            "bag": "1 × 30 kg ruim",
-            "cab": "7 kg cabin + pers. item"
-          },
-          {
-            "kind": "layover",
-            "dur": "6u 45",
-            "layKind": "self",
-            "text": "Jakarta (CGK T2 → T1B via gratis Skytrain) — koffer ophalen, door immigratie & opnieuw inchecken bij Lion Air!"
-          },
-          {
-            "kind": "leg",
-            "dep": "21:30",
-            "arr": "00:55+1",
-            "dur": "2u 25",
-            "from": "CGK Jakarta (Terminal 1B)",
-            "to": "UPG Makassar (Sultan Hasanuddin)",
-            "airline": "Lion Air",
-            "fn": "JT940",
-            "bag": "10 kg ruim (Lion!)",
-            "cab": "7 kg cabin"
-          },
-          {
-            "kind": "layover",
-            "dur": "1u 45",
-            "layKind": "normal",
-            "text": "Makassar (UPG) — binnenlandse Lion Air-doorverbinding (zelfde vluchtnummer JT940)."
-          },
-          {
-            "kind": "leg",
-            "dep": "02:40",
-            "arr": "06:00",
-            "dur": "2u 20",
-            "from": "UPG Makassar",
-            "to": "SOQ Sorong (Domine Eduard Osok)",
-            "airline": "Lion Air",
-            "fn": "JT940",
-            "bag": "10 kg ruim (Lion!)",
-            "cab": "7 kg cabin"
-          }
-        ]
-      },
-      "meta": {
-        "win": "B"
-      }
-    },
-    {
-      "id": "out-6ejt-fri5",
-      "pick": false,
-      "badge": "09:00 ferry zo 7 feb",
-      "badgeTone": "red",
-      "dateLabel": "Vr 5 feb",
-      "depDate": "2027-02-05",
-      "airline": "IndiGo + Lion Air",
-      "single": false,
-      "transferType": "self",
-      "routeShort": "AMS → BOM → CGK → UPG → SOQ",
-      "timesShort": "12:40 → Zo 7 feb 06:00",
-      "durLabel": "33u 20",
-      "durMin": 2000,
-      "stops": 3,
-      "bagLabel": "10 kg (Lion)",
-      "bagKg": 10,
-      "price": 706,
-      "platforms": [
-        "Skyscanner € 706",
-        "Trip.com € 730"
-      ],
-      "notes": [
-        "Laatst mogelijke vertrek voor de 09:00 ferry op zondag 7 feb. China Southern+Lion op vr 5 feb (€ 647) is goedkoper én sneller (landt 11:30 voor 14:00 ferry)."
-      ],
-      "links": [
-        {
-          "label": "Skyscanner (€ 706)",
-          "url": "https://www.skyscanner.nl/transport/vluchten/ams/soq/270205/itinerary/H4sIAAAAAAAA_3XPQQrCMBAFUI2atlNRKQjqooSuBqGQTNLEdOXW4GU9l5dQYm0K4urPX_wHAw8GAQBy33W2k8ZU8bZOa5KnMn9ud-ywEmvEZihcMKzPvNVEStOQPSO6zsMM7jDZJ8uMFhccj8naYPtjLZWVKmo3mAijZpxP2h7rpviUDF20pHc0ZL_wRkYqwGRelVAouljrJemvlb0fw9ES_K_1AgpZeyY0AQAA?adultsv2=1&cabinclass=economy&rtn=0&outboundaltsenabled=false&inboundaltsenabled=false",
-          "primary": true
-        }
-      ],
-      "outLeg": {
-        "title": "Heenvlucht: Amsterdam → Sorong",
-        "summary": "33u 20 • 3 tussenstops (BOM, CGK, UPG) • Aankomst zo 7 feb 2027 06:00",
-        "arrival": "zo 7 feb 2027 06:00",
-        "duration": "33u 20",
-        "steps": [
-          {
-            "kind": "leg",
-            "dep": "12:40",
-            "arr": "02:30+1",
-            "dur": "9u 20",
-            "from": "AMS Amsterdam Schiphol",
-            "to": "BOM Mumbai (Chhatrapati Shivaji T2)",
-            "airline": "IndiGo",
-            "fn": "6E22",
-            "bag": "1 × 30 kg ruim",
-            "cab": "7 kg cabin + pers. item"
-          },
-          {
-            "kind": "layover",
-            "dur": "3u 55",
-            "layKind": "normal",
-            "text": "Mumbai (BOM T2) — airside overstap op 1 IndiGo-ticket (geen India-visum nodig mits 1 PNR)."
-          },
-          {
-            "kind": "leg",
-            "dep": "06:25",
-            "arr": "14:45",
-            "dur": "6u 50",
-            "from": "BOM Mumbai (T2)",
-            "to": "CGK Jakarta (Soekarno-Hatta T2)",
-            "airline": "IndiGo",
-            "fn": "6E1601",
-            "bag": "1 × 30 kg ruim",
-            "cab": "7 kg cabin + pers. item"
-          },
-          {
-            "kind": "layover",
-            "dur": "6u 45",
-            "layKind": "self",
-            "text": "Jakarta (CGK T2 → T1B via gratis Skytrain) — koffer ophalen, door immigratie & opnieuw inchecken bij Lion Air!"
-          },
-          {
-            "kind": "leg",
-            "dep": "21:30",
-            "arr": "00:55+1",
-            "dur": "2u 25",
-            "from": "CGK Jakarta (Terminal 1B)",
-            "to": "UPG Makassar (Sultan Hasanuddin)",
-            "airline": "Lion Air",
-            "fn": "JT940",
-            "bag": "10 kg ruim (Lion!)",
-            "cab": "7 kg cabin"
-          },
-          {
-            "kind": "layover",
-            "dur": "1u 45",
-            "layKind": "normal",
-            "text": "Makassar (UPG) — binnenlandse Lion Air-doorverbinding (zelfde vluchtnummer JT940)."
-          },
-          {
-            "kind": "leg",
-            "dep": "02:40",
-            "arr": "06:00",
-            "dur": "2u 20",
-            "from": "UPG Makassar",
-            "to": "SOQ Sorong (Domine Eduard Osok)",
-            "airline": "Lion Air",
-            "fn": "JT940",
-            "bag": "10 kg ruim (Lion!)",
-            "cab": "7 kg cabin"
-          }
-        ]
-      },
-      "meta": {
-        "win": "B"
+        "win": "6feb"
       }
     },
     {
       "id": "out-ga-mon1",
-      "pick": false,
-      "badge": "09:00 ferry wo 3 feb",
+      "pick": true,
+      "badge": "1-stop · +1n Sorong → do 4 feb",
       "badgeTone": "green",
       "dateLabel": "Ma 1 feb",
       "depDate": "2027-02-01",
-      "airline": "Garuda Indonesia (1-stop!)",
+      "airline": "Garuda Indonesia (1-stop)",
       "single": true,
       "transferType": "single",
       "routeShort": "AMS → CGK → SOQ",
@@ -2568,29 +1806,29 @@
       "stops": 1,
       "bagLabel": "2 × 23 kg",
       "bagKg": 46,
-      "price": 884,
+      "price": 799,
       "platforms": [
-        "Skyscanner € 884",
-        "Momondo € 901",
-        "Trip € 918",
-        "Kiwi € 1.016"
+        "Skyscanner (BudgetAir) € 799",
+        "Google € 799*",
+        "Trip.com € 835"
       ],
       "notes": [
-        "Beste 1-ticket heenvlucht in Venster A: nonstop Amsterdam → Jakarta (GA89) en slechts 1 overstap! Nu goedkoper dan Etihad (€ 904)."
+        "Goedkoopste 1-ticket optie in het hele overzicht (−€ 85 sinds 12 dec) en slechts 1 overstap (nonstop GA89 AMS → CGK).",
+        "Landt wo 3 feb 06:20: met 1 nacht in Sorong (~€ 20) sta je met de 09:00 ferry op do 4 feb ~11:30 bij Scuba Republic (totaal € 819)."
       ],
       "links": [
         {
-          "label": "Skyscanner (€ 884)",
-          "url": "https://www.skyscanner.nl/transport/vluchten/ams/soq/270201/itinerary/H4sIAAAAAAAA_-OawsjlxsXFxWFpampmamBiIgRmm5kbG5sYSHFyvOYXYJJgVOBTgjKZFLi02HSNjYwsjI2gtBWThaUDoxcDlxcXkl4hbi5OQyMLMzNLAyNjmEHMGlxK3FCmApuGCIZRzGYWRiCzAIUYbDWXAAAA?adultsv2=1&cabinclass=economy&rtn=0&outboundaltsenabled=false&inboundaltsenabled=false",
+          "label": "Skyscanner (€ 799)",
+          "url": "https://www.skyscanner.nl/transport/vluchten/ams/soq/270201/?adultsv2=1&cabinclass=economy&childrenv2=&ref=home&rtn=0&outboundaltsenabled=false&inboundaltsenabled=false",
           "primary": true
         },
         {
-          "label": "Momondo (€ 901)",
-          "url": "https://www.momondo.nl/flight-search/AMS-SOQ/2027-02-01?sort=price_a&fs=layoverdur%3D-1200%3Bbfc%3D1"
+          "label": "Trip.com (€ 835)",
+          "url": "https://www.trip.com/flights/ams-to-soq/tickets-ams-soq?dcity=ams&acity=soq&ddate=2027-02-01&rdate=&flighttype=ow&class=y&quantity=1&curr=EUR&locale=en_xx"
         },
         {
-          "label": "Trip.com (€ 918)",
-          "url": "https://www.trip.com/flights/showfarefirst?dcity=ams&acity=soq&ddate=2027-02-01&triptype=ow&class=y&quantity=1&curr=EUR&locale=en-XX&midpolicyid=1%3AAMS-JKT%3AGA089%7C2%3AJKT-SOQ%3AGA682"
+          "label": "Google Flights (€ 799*)",
+          "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTAxagcIARIDQU1TcgcIARIDU09RQAFIAXABggELCP___________wGYAQI&curr=EUR"
         }
       ],
       "outLeg": {
@@ -2615,7 +1853,7 @@
             "kind": "layover",
             "dur": "14u 10",
             "layKind": "normal",
-            "text": "Jakarta (CGK T3) — lange dagoverstap in Terminal 3 (eventueel dagkamer luchthavenhotel ≈ € 23–€ 35)."
+            "text": "Jakarta (CGK T3) — lange dagoverstap in Terminal 3 (douane + koffer re-check bij int'l → binnenlands; daghotel optioneel ≈ € 23–€ 35)."
           },
           {
             "kind": "leg",
@@ -2623,7 +1861,7 @@
             "arr": "06:20",
             "dur": "4u 10",
             "from": "CGK Jakarta (Soekarno-Hatta T3)",
-            "to": "SOQ Sorong",
+            "to": "SOQ Sorong (Domine Eduard Osok)",
             "airline": "Garuda Indonesia",
             "fn": "GA682",
             "bag": "2 × 23 kg ruim",
@@ -2632,51 +1870,58 @@
         ]
       },
       "meta": {
-        "win": "A"
+        "win": "4feb"
       }
     },
     {
-      "id": "out-ey-mon1",
-      "pick": false,
-      "badge": "09:00 ferry wo 3 feb",
-      "badgeTone": "green",
-      "dateLabel": "Ma 1 feb",
-      "depDate": "2027-02-01",
-      "airline": "Etihad + Garuda",
-      "single": true,
-      "transferType": "single",
-      "routeShort": "AMS → AUH → CGK → SOQ",
-      "timesShort": "21:20 → Wo 3 feb 06:20",
-      "durLabel": "25u 00",
-      "durMin": 1500,
+      "id": "out-eyga-tue2",
+      "pick": true,
+      "badge": "Goedkoopst 23 kg · 14:00 ferry",
+      "badgeTone": "blue",
+      "dateLabel": "Di 2 feb",
+      "depDate": "2027-02-02",
+      "airline": "Etihad + Garuda (via Bali)",
+      "single": false,
+      "transferType": "self",
+      "routeShort": "AMS → AUH → DPS → SOQ",
+      "timesShort": "21:20 → Do 4 feb 12:10",
+      "durLabel": "30u 50",
+      "durMin": 1850,
       "stops": 2,
-      "bagLabel": "1 tas (€ 904)",
+      "bagLabel": "1 × 23–25 kg",
       "bagKg": 23,
-      "price": 904,
+      "price": 592,
       "platforms": [
-        "Momondo € 904 (1 tas)",
-        "Skyscanner € 844* (0 kg)",
-        "Kiwi € 1.041"
+        "Trip.com € 592† (incl. ruim)",
+        "Kiwi € 650 (23 kg)",
+        "Skyscanner € 554* (€ 651 m. tas)",
+        "Google € 548*"
       ],
       "notes": [
-        "Snelste verbinding (25u 00), maar fors gestegen (+€ 114 sinds 9 dec). Skyscanner € 844 is zonder ruimbagage."
+        "Nieuwe beste budgetroute: ~8u 40 sneller dan IndiGo via Bali en inclusief 23–25 kg ruimbagage.",
+        "†Controleer het € 592-tarief bij Trip.com in de laatste betaalstap: het € 575-basistarief rekent € 138 extra voor ruimbagage op Etihad.",
+        "Landt do 4 feb 12:10 → haalt de 14:00 ferry naar Waisai (krap bij vertraging)."
       ],
       "links": [
         {
-          "label": "Momondo (€ 904 incl. tas)",
-          "url": "https://www.momondo.nl/flight-search/AMS-SOQ/2027-02-01?sort=price_a&fs=layoverdur%3D-1200%3Bbfc%3D1",
+          "label": "Trip.com (€ 592†)",
+          "url": "https://www.trip.com/flights/ams-to-soq/tickets-ams-soq?dcity=ams&acity=soq&ddate=2027-02-02&rdate=&flighttype=ow&class=y&quantity=1&curr=EUR&locale=en_xx",
           "primary": true
         },
         {
-          "label": "Skyscanner (€ 844* excl. tas)",
-          "url": "https://www.skyscanner.nl/transport/vluchten/ams/soq/270201/itinerary/H4sIAAAAAAAA_13OsQ6CMBAGYNsaUo5BQ2pCOhGnxoSk3l1byuSM7_8KLr6EqIjKdP8__F8ObgJGANA5hBg8c_3KMVHw2Vb6vtvLRrQHZ45zkW3h8FR0hEQZ5ztIxosYN3CFn_1iEXu7zLXrvpZx5s9C4kFxWmMTUFdQnrGPMXskW74B5eBjqemvldXTsE0-xSf2AEEnwuLpAAAA?adultsv2=1&cabinclass=economy&rtn=0&outboundaltsenabled=false&inboundaltsenabled=false"
+          "label": "Kiwi (€ 650)",
+          "url": "https://www.kiwi.com/nl/search/results/amsterdam-nederland/luchthaven-dominique-edward-osok-sorong-indonesie/2027-02-02/no-return/?enableSelfTransfer=true&sortBy=price&bags=0.1-"
+        },
+        {
+          "label": "Skyscanner (€ 554*)",
+          "url": "https://www.skyscanner.nl/transport/vluchten/ams/soq/270202/?adultsv2=1&cabinclass=economy&childrenv2=&ref=home&rtn=0&outboundaltsenabled=false&inboundaltsenabled=false"
         }
       ],
       "outLeg": {
-        "title": "Heenvlucht: Amsterdam → Sorong",
-        "summary": "25u 00 • 2 tussenstops (AUH, CGK) • Aankomst wo 3 feb 2027 06:20",
-        "arrival": "wo 3 feb 2027 06:20",
-        "duration": "25u 00",
+        "title": "Heenvlucht: Amsterdam → Sorong (via Bali)",
+        "summary": "30u 50 • 2 tussenstops (AUH, DPS) • Aankomst do 4 feb 2027 12:10",
+        "arrival": "do 4 feb 2027 12:10",
+        "duration": "30u 50",
         "steps": [
           {
             "kind": "leg",
@@ -2687,14 +1932,992 @@
             "to": "AUH Abu Dhabi",
             "airline": "Etihad Airways",
             "fn": "EY42",
-            "bag": "1 × 23 kg (bij € 904)",
+            "bag": "23–25 kg ruim†",
             "cab": "7 kg cabin"
           },
           {
             "kind": "layover",
-            "dur": "1u 55",
+            "dur": "2u 00",
             "layKind": "normal",
-            "text": "Abu Dhabi (AUH) — snelle normale overstap."
+            "text": "Abu Dhabi (AUH) — normale Etihad-overstap, bagage doorgelabeld naar Bali."
+          },
+          {
+            "kind": "leg",
+            "dep": "08:50",
+            "arr": "22:15",
+            "dur": "9u 25",
+            "from": "AUH Abu Dhabi",
+            "to": "DPS Denpasar (Bali Int'l)",
+            "airline": "Etihad Airways",
+            "fn": "EY478",
+            "bag": "23–25 kg ruim†",
+            "cab": "7 kg cabin"
+          },
+          {
+            "kind": "layover",
+            "dur": "9u 45",
+            "layKind": "self",
+            "text": "Denpasar (DPS Int'l → Binnenlands) — los ticket: immigratie, koffer ophalen, nacht/avond op Bali (hotel ≈ € 22) & volgende ochtend opnieuw inchecken bij Garuda."
+          },
+          {
+            "kind": "leg",
+            "dep": "08:00+1",
+            "arr": "12:10",
+            "dur": "3u 10",
+            "from": "DPS Denpasar (Bali Dom.)",
+            "to": "SOQ Sorong (Domine Eduard Osok)",
+            "airline": "Garuda Indonesia",
+            "fn": "GA686",
+            "bag": "23 kg ruim",
+            "cab": "7 kg cabin"
+          }
+        ]
+      },
+      "meta": {
+        "win": "4feb"
+      }
+    },
+    {
+      "id": "out-eyga-wed3",
+      "pick": false,
+      "badge": "14:00 ferry vr 5 feb",
+      "badgeTone": "red",
+      "dateLabel": "Wo 3 feb",
+      "depDate": "2027-02-03",
+      "airline": "Etihad + Garuda (via Bali)",
+      "single": false,
+      "transferType": "self",
+      "routeShort": "AMS → AUH → DPS → SOQ",
+      "timesShort": "21:20 → Vr 5 feb 12:10",
+      "durLabel": "30u 50",
+      "durMin": 1850,
+      "stops": 2,
+      "bagLabel": "1 × 23–25 kg",
+      "bagKg": 23,
+      "price": 597,
+      "platforms": [
+        "Trip.com € 597† (incl. ruim)",
+        "Skyscanner € 566* (€ 652 m. tas)",
+        "Kiwi € 665 (23 kg)",
+        "Google € 567*"
+      ],
+      "notes": [
+        "Zelfde route als di 2 feb maar 1 dag later (aankomst Scuba Republic vr 5 feb ~16:30).",
+        "†Controleer bij Trip.com het ruimbagage-tarief (€ 597 vs € 580 excl. tas) vlak vóór betalen."
+      ],
+      "links": [
+        {
+          "label": "Trip.com (€ 597†)",
+          "url": "https://www.trip.com/flights/ams-to-soq/tickets-ams-soq?dcity=ams&acity=soq&ddate=2027-02-03&rdate=&flighttype=ow&class=y&quantity=1&curr=EUR&locale=en_xx",
+          "primary": true
+        },
+        {
+          "label": "Kiwi (€ 665)",
+          "url": "https://www.kiwi.com/nl/search/results/amsterdam-nederland/luchthaven-dominique-edward-osok-sorong-indonesie/2027-02-03/no-return/?enableSelfTransfer=true&sortBy=price&bags=0.1-"
+        },
+        {
+          "label": "Skyscanner (€ 566*)",
+          "url": "https://www.skyscanner.nl/transport/vluchten/ams/soq/270203/?adultsv2=1&cabinclass=economy&childrenv2=&ref=home&rtn=0&outboundaltsenabled=false&inboundaltsenabled=false"
+        }
+      ],
+      "outLeg": {
+        "title": "Heenvlucht: Amsterdam → Sorong (via Bali)",
+        "summary": "30u 50 • 2 tussenstops (AUH, DPS) • Aankomst vr 5 feb 2027 12:10",
+        "arrival": "vr 5 feb 2027 12:10",
+        "duration": "30u 50",
+        "steps": [
+          {
+            "kind": "leg",
+            "dep": "21:20",
+            "arr": "06:50+1",
+            "dur": "6u 30",
+            "from": "AMS Amsterdam Schiphol",
+            "to": "AUH Abu Dhabi",
+            "airline": "Etihad Airways",
+            "fn": "EY42",
+            "bag": "23–25 kg ruim†",
+            "cab": "7 kg cabin"
+          },
+          {
+            "kind": "layover",
+            "dur": "2u 00",
+            "layKind": "normal",
+            "text": "Abu Dhabi (AUH) — normale Etihad-overstap, bagage doorgelabeld naar Bali."
+          },
+          {
+            "kind": "leg",
+            "dep": "08:50",
+            "arr": "22:15",
+            "dur": "9u 25",
+            "from": "AUH Abu Dhabi",
+            "to": "DPS Denpasar (Bali Int'l)",
+            "airline": "Etihad Airways",
+            "fn": "EY478",
+            "bag": "23–25 kg ruim†",
+            "cab": "7 kg cabin"
+          },
+          {
+            "kind": "layover",
+            "dur": "9u 45",
+            "layKind": "self",
+            "text": "Denpasar (DPS Int'l → Binnenlands) — los ticket: immigratie, koffer ophalen, nacht/avond op Bali (hotel ≈ € 22) & volgende ochtend opnieuw inchecken bij Garuda."
+          },
+          {
+            "kind": "leg",
+            "dep": "08:00+1",
+            "arr": "12:10",
+            "dur": "3u 10",
+            "from": "DPS Denpasar (Bali Dom.)",
+            "to": "SOQ Sorong (Domine Eduard Osok)",
+            "airline": "Garuda Indonesia",
+            "fn": "GA686",
+            "bag": "23 kg ruim",
+            "cab": "7 kg cabin"
+          }
+        ]
+      },
+      "meta": {
+        "win": "5feb"
+      }
+    },
+    {
+      "id": "out-ga-wed3",
+      "pick": true,
+      "badge": "09:00 ferry vr 5 feb",
+      "badgeTone": "green",
+      "dateLabel": "Wo 3 feb",
+      "depDate": "2027-02-03",
+      "airline": "Garuda Indonesia / KLM",
+      "single": true,
+      "transferType": "single",
+      "routeShort": "AMS → KUL → CGK → SOQ",
+      "timesShort": "20:25 → Vr 5 feb 06:20",
+      "durLabel": "25u 55",
+      "durMin": 1555,
+      "stops": 2,
+      "bagLabel": "2 × 23 kg",
+      "bagKg": 46,
+      "price": 858,
+      "platforms": [
+        "Google (Gotogate) € 858",
+        "Skyscanner € 862",
+        "Trip.com € 894",
+        "Kiwi € 977"
+      ],
+      "notes": [
+        "Beste 1-ticket vlucht voor aankomst Scuba Republic op vr 5 feb (~11:30). Sinds 12 dec wel +€ 90 gestegen (was € 768).",
+        "Volledig beschermd ticket met 2×23 kg ruimbagage."
+      ],
+      "links": [
+        {
+          "label": "Google Flights (€ 858)",
+          "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTAzagcIARIDQU1TcgcIARIDU09RQAFIAXABggELCP___________wGYAQI&curr=EUR",
+          "primary": true
+        },
+        {
+          "label": "Skyscanner (€ 862)",
+          "url": "https://www.skyscanner.nl/transport/vluchten/ams/soq/270203/?adultsv2=1&cabinclass=economy&childrenv2=&ref=home&rtn=0&outboundaltsenabled=false&inboundaltsenabled=false"
+        },
+        {
+          "label": "Trip.com (€ 894)",
+          "url": "https://www.trip.com/flights/ams-to-soq/tickets-ams-soq?dcity=ams&acity=soq&ddate=2027-02-03&rdate=&flighttype=ow&class=y&quantity=1&curr=EUR&locale=en_xx"
+        }
+      ],
+      "outLeg": {
+        "title": "Heenvlucht: Amsterdam → Sorong",
+        "summary": "25u 55 • 2 tussenstops (KUL, CGK) • Aankomst vr 5 feb 2027 06:20",
+        "arrival": "vr 5 feb 2027 06:20",
+        "duration": "25u 55",
+        "steps": [
+          {
+            "kind": "leg",
+            "dep": "20:25",
+            "arr": "15:40+1",
+            "dur": "12u 15",
+            "from": "AMS Amsterdam Schiphol",
+            "to": "KUL Kuala Lumpur Internationaal",
+            "airline": "Garuda Indonesia (uitgevoerd door KLM KL809)",
+            "fn": "GA9089",
+            "bag": "2 × 23 kg ruim",
+            "cab": "7 kg cabin + pers. item"
+          },
+          {
+            "kind": "layover",
+            "dur": "1u 20",
+            "layKind": "normal",
+            "text": "Kuala Lumpur (KUL) — normale doorverbinding / zelfde toestel (KL809/GA9089), bagage blijft aan boord."
+          },
+          {
+            "kind": "leg",
+            "dep": "17:00",
+            "arr": "18:10",
+            "dur": "2u 10",
+            "from": "KUL Kuala Lumpur Internationaal",
+            "to": "CGK Jakarta (Soekarno-Hatta T3)",
+            "airline": "Garuda Indonesia (uitgevoerd door KLM KL809)",
+            "fn": "GA9089",
+            "bag": "2 × 23 kg ruim",
+            "cab": "7 kg cabin + pers. item"
+          },
+          {
+            "kind": "layover",
+            "dur": "6u 00",
+            "layKind": "normal",
+            "text": "Jakarta (CGK T3) — normale Garuda-overstap (let op: bij int'l → binnenlands in Indonesië meldt Trip.com douane + koffer ophalen & opnieuw afgeven in T3)."
+          },
+          {
+            "kind": "leg",
+            "dep": "00:10+1",
+            "arr": "06:20",
+            "dur": "4u 10",
+            "from": "CGK Jakarta (Soekarno-Hatta T3)",
+            "to": "SOQ Sorong (Domine Eduard Osok)",
+            "airline": "Garuda Indonesia",
+            "fn": "GA682",
+            "bag": "2 × 23 kg ruim",
+            "cab": "7 kg cabin + pers. item"
+          }
+        ]
+      },
+      "meta": {
+        "win": "5feb"
+      }
+    },
+    {
+      "id": "out-qr-tue2",
+      "pick": true,
+      "badge": "Beste 1-ticket di 2 feb",
+      "badgeTone": "green",
+      "dateLabel": "Di 2 feb",
+      "depDate": "2027-02-02",
+      "airline": "Qatar Airways + Garuda",
+      "single": true,
+      "transferType": "single",
+      "routeShort": "AMS → DOH → CGK → SOQ",
+      "timesShort": "15:05 → Do 4 feb 06:20",
+      "durLabel": "31u 15",
+      "durMin": 1875,
+      "stops": 2,
+      "bagLabel": "1 × 25 kg",
+      "bagKg": 25,
+      "price": 910,
+      "platforms": [
+        "Skyscanner (Gotogate) € 910",
+        "Qatar direct € 938",
+        "Trip.com € 956"
+      ],
+      "notes": [
+        "Beste 1-ticket voor aankomst op do 4 feb zonder Sorong-hotel (Garuda/KLM di 2 feb sprong naar € 1.177–€ 1.540).",
+        "Inclusief 25 kg ruimbagage op alle legs; Qatar Airways rechtstreeks kost € 938."
+      ],
+      "links": [
+        {
+          "label": "Skyscanner (€ 910)",
+          "url": "https://www.skyscanner.nl/transport/vluchten/ams/soq/270202/?adultsv2=1&cabinclass=economy&childrenv2=&ref=home&rtn=0&outboundaltsenabled=false&inboundaltsenabled=false",
+          "primary": true
+        },
+        {
+          "label": "Trip.com (€ 956)",
+          "url": "https://www.trip.com/flights/ams-to-soq/tickets-ams-soq?dcity=ams&acity=soq&ddate=2027-02-02&rdate=&flighttype=ow&class=y&quantity=1&curr=EUR&locale=en_xx"
+        }
+      ],
+      "outLeg": {
+        "title": "Heenvlucht: Amsterdam → Sorong",
+        "summary": "31u 15 • 2 tussenstops (DOH, CGK) • Aankomst do 4 feb 2027 06:20",
+        "arrival": "do 4 feb 2027 06:20",
+        "duration": "31u 15",
+        "steps": [
+          {
+            "kind": "leg",
+            "dep": "15:05",
+            "arr": "23:20",
+            "dur": "6u 15",
+            "from": "AMS Amsterdam Schiphol",
+            "to": "DOH Doha (Hamad)",
+            "airline": "Qatar Airways",
+            "fn": "QR274",
+            "bag": "1 × 25 kg ruim",
+            "cab": "7 kg cabin + pers. item"
+          },
+          {
+            "kind": "layover",
+            "dur": "3u 20",
+            "layKind": "normal",
+            "text": "Doha (DOH) — normale Qatar-overstap, bagage doorgelabeld."
+          },
+          {
+            "kind": "leg",
+            "dep": "02:40+1",
+            "arr": "15:10",
+            "dur": "8u 30",
+            "from": "DOH Doha (Hamad)",
+            "to": "CGK Jakarta (Soekarno-Hatta T3)",
+            "airline": "Qatar Airways",
+            "fn": "QR956",
+            "bag": "1 × 25 kg ruim",
+            "cab": "7 kg cabin + pers. item"
+          },
+          {
+            "kind": "layover",
+            "dur": "9u 00",
+            "layKind": "normal",
+            "text": "Jakarta (CGK T3) — normale overstap (douane + koffer ophalen & opnieuw afgeven bij int'l → binnenlands)."
+          },
+          {
+            "kind": "leg",
+            "dep": "00:10+1",
+            "arr": "06:20",
+            "dur": "4u 10",
+            "from": "CGK Jakarta (Soekarno-Hatta T3)",
+            "to": "SOQ Sorong (Domine Eduard Osok)",
+            "airline": "Garuda Indonesia",
+            "fn": "GA682",
+            "bag": "1 × 25 kg ruim",
+            "cab": "7 kg cabin + pers. item"
+          }
+        ]
+      },
+      "meta": {
+        "win": "4feb"
+      }
+    },
+    {
+      "id": "out-qr-wed3",
+      "pick": false,
+      "badge": "1-ticket via Bali",
+      "badgeTone": "green",
+      "dateLabel": "Wo 3 feb",
+      "depDate": "2027-02-03",
+      "airline": "Qatar Airways + Garuda (via Bali)",
+      "single": true,
+      "transferType": "single",
+      "routeShort": "AMS → DOH → DPS → SOQ",
+      "timesShort": "21:50 → Vr 5 feb 12:10",
+      "durLabel": "30u 20",
+      "durMin": 1820,
+      "stops": 2,
+      "bagLabel": "1 × 25 kg",
+      "bagKg": 25,
+      "price": 951,
+      "platforms": [
+        "Skyscanner € 951 (QR274/962)",
+        "Trip.com € 990 (QR284/960)",
+        "Google € 939*"
+      ],
+      "notes": [
+        "Beschermd 1-ticket via Bali (14:00 ferry vr 5 feb). Garuda/KLM (€ 858–€ 862) is € 93 goedkoper én haalt de 09:00 ferry.",
+        "Skyscanner (€ 951) toont de vroegere QR274/QR962-combinatie (37u 05, 14u 40 in DPS)."
+      ],
+      "links": [
+        {
+          "label": "Skyscanner (€ 951)",
+          "url": "https://www.skyscanner.nl/transport/vluchten/ams/soq/270203/?adultsv2=1&cabinclass=economy&childrenv2=&ref=home&rtn=0&outboundaltsenabled=false&inboundaltsenabled=false",
+          "primary": true
+        },
+        {
+          "label": "Trip.com (€ 990)",
+          "url": "https://www.trip.com/flights/ams-to-soq/tickets-ams-soq?dcity=ams&acity=soq&ddate=2027-02-03&rdate=&flighttype=ow&class=y&quantity=1&curr=EUR&locale=en_xx"
+        }
+      ],
+      "outLeg": {
+        "title": "Heenvlucht: Amsterdam → Sorong (via Bali)",
+        "summary": "30u 20 • 2 tussenstops (DOH, DPS) • Aankomst vr 5 feb 2027 12:10",
+        "arrival": "vr 5 feb 2027 12:10",
+        "duration": "30u 20",
+        "steps": [
+          {
+            "kind": "leg",
+            "dep": "21:50",
+            "arr": "06:05+1",
+            "dur": "6u 15",
+            "from": "AMS Amsterdam Schiphol",
+            "to": "DOH Doha (Hamad)",
+            "airline": "Qatar Airways",
+            "fn": "QR284",
+            "bag": "1 × 25 kg ruim",
+            "cab": "7 kg cabin + pers. item"
+          },
+          {
+            "kind": "layover",
+            "dur": "2u 05",
+            "layKind": "normal",
+            "text": "Doha (DOH) — normale Qatar-overstap."
+          },
+          {
+            "kind": "leg",
+            "dep": "08:10",
+            "arr": "22:40",
+            "dur": "9u 30",
+            "from": "DOH Doha (Hamad)",
+            "to": "DPS Denpasar (Bali)",
+            "airline": "Qatar Airways",
+            "fn": "QR960",
+            "bag": "1 × 25 kg ruim",
+            "cab": "7 kg cabin + pers. item"
+          },
+          {
+            "kind": "layover",
+            "dur": "9u 20",
+            "layKind": "normal",
+            "text": "Denpasar (DPS) — nachtoverstap op 1 ticket (douane + koffer re-check bij int'l → binnenlands)."
+          },
+          {
+            "kind": "leg",
+            "dep": "08:00+1",
+            "arr": "12:10",
+            "dur": "3u 10",
+            "from": "DPS Denpasar (Bali)",
+            "to": "SOQ Sorong (Domine Eduard Osok)",
+            "airline": "Garuda Indonesia",
+            "fn": "GA686",
+            "bag": "1 × 25 kg ruim",
+            "cab": "7 kg cabin + pers. item"
+          }
+        ]
+      },
+      "meta": {
+        "win": "5feb"
+      }
+    },
+    {
+      "id": "out-cz-wed3",
+      "pick": false,
+      "badge": "10 kg · 14:00 ferry vr 5 feb",
+      "badgeTone": "red",
+      "dateLabel": "Wo 3 feb",
+      "depDate": "2027-02-03",
+      "airline": "China Southern + Lion Air",
+      "single": false,
+      "transferType": "self",
+      "routeShort": "AMS → CAN → SUB → AMQ → SOQ",
+      "timesShort": "21:40 → Vr 5 feb 11:30",
+      "durLabel": "29u 50",
+      "durMin": 1790,
+      "stops": 3,
+      "bagLabel": "10 kg (Lion)",
+      "bagKg": 10,
+      "price": 660,
+      "platforms": [
+        "Skyscanner (Vliegwinkel) € 660",
+        "Trip.com € 667",
+        "Kiwi € 701"
+      ],
+      "notes": [
+        "Snelle budgetoptie op wo 3 feb (29u 50), landt vr 5 feb 11:30 (14:00 ferry naar Waisai).",
+        "Let op: slechts 10 kg gratis ruimbagage op het binnenlandse Lion Air-stuk (SUB → AMQ → SOQ)."
+      ],
+      "links": [
+        {
+          "label": "Skyscanner (€ 660)",
+          "url": "https://www.skyscanner.nl/transport/vluchten/ams/soq/270203/?adultsv2=1&cabinclass=economy&childrenv2=&ref=home&rtn=0&outboundaltsenabled=false&inboundaltsenabled=false",
+          "primary": true
+        },
+        {
+          "label": "Trip.com (€ 667)",
+          "url": "https://www.trip.com/flights/ams-to-soq/tickets-ams-soq?dcity=ams&acity=soq&ddate=2027-02-03&rdate=&flighttype=ow&class=y&quantity=1&curr=EUR&locale=en_xx"
+        }
+      ],
+      "outLeg": {
+        "title": "Heenvlucht: Amsterdam → Sorong",
+        "summary": "29u 50 • 3 tussenstops (CAN, SUB, AMQ) • Aankomst vr 5 feb 2027 11:30",
+        "arrival": "vr 5 feb 2027 11:30",
+        "duration": "29u 50",
+        "steps": [
+          {
+            "kind": "leg",
+            "dep": "21:40",
+            "arr": "16:00+1",
+            "dur": "11u 20",
+            "from": "AMS Amsterdam Schiphol",
+            "to": "CAN Guangzhou Baiyun",
+            "airline": "China Southern Airlines",
+            "fn": "CZ308",
+            "bag": "1 × 23 kg ruim",
+            "cab": "8 kg cabin"
+          },
+          {
+            "kind": "layover",
+            "dur": "2u 00",
+            "layKind": "normal",
+            "text": "Guangzhou (CAN) — normale overstap, bagage doorgelabeld naar Surabaya."
+          },
+          {
+            "kind": "leg",
+            "dep": "18:00",
+            "arr": "22:00",
+            "dur": "5u 00",
+            "from": "CAN Guangzhou Baiyun",
+            "to": "SUB Surabaya (Juanda)",
+            "airline": "China Southern Airlines",
+            "fn": "CZ8137",
+            "bag": "1 × 23 kg ruim",
+            "cab": "8 kg cabin"
+          },
+          {
+            "kind": "layover",
+            "dur": "7u 00",
+            "layKind": "self",
+            "text": "Surabaya (SUB) — immigratie, koffer ophalen & opnieuw inchecken bij Lion Air."
+          },
+          {
+            "kind": "leg",
+            "dep": "05:00+1",
+            "arr": "09:40",
+            "dur": "2u 40",
+            "from": "SUB Surabaya",
+            "to": "AMQ Ambon",
+            "airline": "Lion Air",
+            "fn": "JT878",
+            "bag": "10 kg ruim (Lion limiet)",
+            "cab": "7 kg cabin"
+          },
+          {
+            "kind": "layover",
+            "dur": "0u 45",
+            "layKind": "normal",
+            "text": "Ambon (AMQ) — korte tussenstop (zelfde vluchtnummer JT878)."
+          },
+          {
+            "kind": "leg",
+            "dep": "10:25",
+            "arr": "11:30",
+            "dur": "1u 05",
+            "from": "AMQ Ambon",
+            "to": "SOQ Sorong (Domine Eduard Osok)",
+            "airline": "Lion Air",
+            "fn": "JT878",
+            "bag": "10 kg ruim (Lion limiet)",
+            "cab": "7 kg cabin"
+          }
+        ]
+      },
+      "meta": {
+        "win": "5feb"
+      }
+    },
+    {
+      "id": "out-6ejt-tue2",
+      "pick": false,
+      "badge": "10 kg · 09:00 ferry do 4 feb",
+      "badgeTone": "red",
+      "dateLabel": "Di 2 feb",
+      "depDate": "2027-02-02",
+      "airline": "IndiGo + Lion Air",
+      "single": false,
+      "transferType": "self",
+      "routeShort": "AMS → BOM → CGK → UPG → SOQ",
+      "timesShort": "12:40 → Do 4 feb 06:00",
+      "durLabel": "33u 20",
+      "durMin": 2000,
+      "stops": 3,
+      "bagLabel": "10 kg (Lion)",
+      "bagKg": 10,
+      "price": 663,
+      "platforms": [
+        "Trip.com € 663",
+        "Kiwi € 665 (10 kg)"
+      ],
+      "notes": [
+        "Landt do 4 feb 06:00 (ochtendferry 09:00). Let op: Lion Air 10 kg ruimbagagelimiet & controleer India-transitvisumregel.",
+        "Etihad + Garuda via Bali (€ 592†) is goedkoper én met 23–25 kg bagage."
+      ],
+      "links": [
+        {
+          "label": "Trip.com (€ 663)",
+          "url": "https://www.trip.com/flights/ams-to-soq/tickets-ams-soq?dcity=ams&acity=soq&ddate=2027-02-02&rdate=&flighttype=ow&class=y&quantity=1&curr=EUR&locale=en_xx",
+          "primary": true
+        },
+        {
+          "label": "Kiwi (€ 665)",
+          "url": "https://www.kiwi.com/nl/search/results/amsterdam-nederland/luchthaven-dominique-edward-osok-sorong-indonesie/2027-02-02/no-return/?enableSelfTransfer=true&sortBy=price&bags=0.1-"
+        }
+      ],
+      "outLeg": {
+        "title": "Heenvlucht: Amsterdam → Sorong",
+        "summary": "33u 20 • 3 tussenstops (BOM, CGK, UPG) • Aankomst do 4 feb 2027 06:00",
+        "arrival": "do 4 feb 2027 06:00",
+        "duration": "33u 20",
+        "steps": [
+          {
+            "kind": "leg",
+            "dep": "12:40",
+            "arr": "02:30+1",
+            "dur": "9u 20",
+            "from": "AMS Amsterdam Schiphol",
+            "to": "BOM Mumbai (T2)",
+            "airline": "IndiGo",
+            "fn": "6E22",
+            "bag": "10 kg ruim (bundel)*",
+            "cab": "7 kg cabin"
+          },
+          {
+            "kind": "layover",
+            "dur": "3u 55",
+            "layKind": "normal",
+            "text": "Mumbai (BOM T2) — normale IndiGo-overstap (check vooraf India-transitvisumregels)."
+          },
+          {
+            "kind": "leg",
+            "dep": "06:25",
+            "arr": "14:45",
+            "dur": "6u 50",
+            "from": "BOM Mumbai (T2)",
+            "to": "CGK Jakarta (Soekarno-Hatta)",
+            "airline": "IndiGo",
+            "fn": "6E1601",
+            "bag": "10 kg ruim (bundel)*",
+            "cab": "7 kg cabin"
+          },
+          {
+            "kind": "layover",
+            "dur": "6u 45",
+            "layKind": "self",
+            "text": "Jakarta (CGK T2 → T1B via gratis Skytrain) — immigratie, koffer ophalen & opnieuw inchecken bij Lion Air."
+          },
+          {
+            "kind": "leg",
+            "dep": "21:30",
+            "arr": "00:55+1",
+            "dur": "2u 25",
+            "from": "CGK Jakarta (T1B)",
+            "to": "UPG Makassar",
+            "airline": "Lion Air",
+            "fn": "JT940",
+            "bag": "10 kg ruim (Lion limiet)",
+            "cab": "7 kg cabin"
+          },
+          {
+            "kind": "layover",
+            "dur": "1u 45",
+            "layKind": "normal",
+            "text": "Makassar (UPG) — binnenlandse Lion Air-doorverbinding (zelfde vluchtnummer JT940)."
+          },
+          {
+            "kind": "leg",
+            "dep": "02:40",
+            "arr": "06:00",
+            "dur": "2u 20",
+            "from": "UPG Makassar",
+            "to": "SOQ Sorong (Domine Eduard Osok)",
+            "airline": "Lion Air",
+            "fn": "JT940",
+            "bag": "10 kg ruim (Lion limiet)",
+            "cab": "7 kg cabin"
+          }
+        ]
+      },
+      "meta": {
+        "win": "4feb"
+      }
+    },
+    {
+      "id": "out-6ejt-wed3",
+      "pick": false,
+      "badge": "10 kg · 09:00 ferry vr 5 feb",
+      "badgeTone": "red",
+      "dateLabel": "Wo 3 feb",
+      "depDate": "2027-02-03",
+      "airline": "IndiGo + Lion Air",
+      "single": false,
+      "transferType": "self",
+      "routeShort": "AMS → BOM → CGK → UPG → SOQ",
+      "timesShort": "12:40 → Vr 5 feb 06:00",
+      "durLabel": "33u 20",
+      "durMin": 2000,
+      "stops": 3,
+      "bagLabel": "10 kg (Lion)",
+      "bagKg": 10,
+      "price": 680,
+      "platforms": [
+        "Kiwi € 680 (10 kg)",
+        "Skyscanner (eDreams) € 636* (0 kg)"
+      ],
+      "notes": [
+        "Landt vr 5 feb 06:00 (ochtendferry 09:00). Let op: 10 kg Lion Air ruimbagagelimiet.",
+        "eDreams € 636* is exclusief ruimbagage."
+      ],
+      "links": [
+        {
+          "label": "Kiwi (€ 680)",
+          "url": "https://www.kiwi.com/nl/search/results/amsterdam-nederland/luchthaven-dominique-edward-osok-sorong-indonesie/2027-02-03/no-return/?enableSelfTransfer=true&sortBy=price&bags=0.1-",
+          "primary": true
+        },
+        {
+          "label": "Skyscanner (€ 636*)",
+          "url": "https://www.skyscanner.nl/transport/vluchten/ams/soq/270203/?adultsv2=1&cabinclass=economy&childrenv2=&ref=home&rtn=0&outboundaltsenabled=false&inboundaltsenabled=false"
+        }
+      ],
+      "outLeg": {
+        "title": "Heenvlucht: Amsterdam → Sorong",
+        "summary": "33u 20 • 3 tussenstops (BOM, CGK, UPG) • Aankomst vr 5 feb 2027 06:00",
+        "arrival": "vr 5 feb 2027 06:00",
+        "duration": "33u 20",
+        "steps": [
+          {
+            "kind": "leg",
+            "dep": "12:40",
+            "arr": "02:30+1",
+            "dur": "9u 20",
+            "from": "AMS Amsterdam Schiphol",
+            "to": "BOM Mumbai (T2)",
+            "airline": "IndiGo",
+            "fn": "6E22",
+            "bag": "10 kg ruim (bundel)*",
+            "cab": "7 kg cabin"
+          },
+          {
+            "kind": "layover",
+            "dur": "3u 55",
+            "layKind": "normal",
+            "text": "Mumbai (BOM T2) — normale IndiGo-overstap (check vooraf India-transitvisumregels)."
+          },
+          {
+            "kind": "leg",
+            "dep": "06:25",
+            "arr": "14:45",
+            "dur": "6u 50",
+            "from": "BOM Mumbai (T2)",
+            "to": "CGK Jakarta (Soekarno-Hatta)",
+            "airline": "IndiGo",
+            "fn": "6E1601",
+            "bag": "10 kg ruim (bundel)*",
+            "cab": "7 kg cabin"
+          },
+          {
+            "kind": "layover",
+            "dur": "6u 45",
+            "layKind": "self",
+            "text": "Jakarta (CGK T2 → T1B via gratis Skytrain) — immigratie, koffer ophalen & opnieuw inchecken bij Lion Air."
+          },
+          {
+            "kind": "leg",
+            "dep": "21:30",
+            "arr": "00:55+1",
+            "dur": "2u 25",
+            "from": "CGK Jakarta (T1B)",
+            "to": "UPG Makassar",
+            "airline": "Lion Air",
+            "fn": "JT940",
+            "bag": "10 kg ruim (Lion limiet)",
+            "cab": "7 kg cabin"
+          },
+          {
+            "kind": "layover",
+            "dur": "1u 45",
+            "layKind": "normal",
+            "text": "Makassar (UPG) — binnenlandse Lion Air-doorverbinding (zelfde vluchtnummer JT940)."
+          },
+          {
+            "kind": "leg",
+            "dep": "02:40",
+            "arr": "06:00",
+            "dur": "2u 20",
+            "from": "UPG Makassar",
+            "to": "SOQ Sorong (Domine Eduard Osok)",
+            "airline": "Lion Air",
+            "fn": "JT940",
+            "bag": "10 kg ruim (Lion limiet)",
+            "cab": "7 kg cabin"
+          }
+        ]
+      },
+      "meta": {
+        "win": "5feb"
+      }
+    },
+    {
+      "id": "out-6ejt-thu4",
+      "pick": false,
+      "badge": "10 kg · 09:00 ferry za 6 feb",
+      "badgeTone": "red",
+      "dateLabel": "Do 4 feb",
+      "depDate": "2027-02-04",
+      "airline": "IndiGo + Lion Air",
+      "single": false,
+      "transferType": "self",
+      "routeShort": "AMS → BOM → CGK → UPG → SOQ",
+      "timesShort": "12:40 → Za 6 feb 06:00",
+      "durLabel": "33u 20",
+      "durMin": 2000,
+      "stops": 3,
+      "bagLabel": "10 kg (Lion)",
+      "bagKg": 10,
+      "price": 681,
+      "platforms": [
+        "Skyscanner (Kiwi) € 681",
+        "Kiwi € 681 (10 kg)"
+      ],
+      "notes": [
+        "Beste budgetoptie voor aankomst Scuba Republic op za 6 feb (~11:30). Let op: 10 kg Lion Air limiet.",
+        "Voor € 144 extra heb je Garuda/KLM (€ 825): 1 beschermd ticket, 7,5 uur sneller en 2×23 kg ruimbagage."
+      ],
+      "links": [
+        {
+          "label": "Kiwi (€ 681)",
+          "url": "https://www.kiwi.com/nl/search/results/amsterdam-nederland/luchthaven-dominique-edward-osok-sorong-indonesie/2027-02-04/no-return/?enableSelfTransfer=true&sortBy=price&bags=0.1-",
+          "primary": true
+        },
+        {
+          "label": "Skyscanner (€ 681)",
+          "url": "https://www.skyscanner.nl/transport/vluchten/ams/soq/270204/?adultsv2=1&cabinclass=economy&childrenv2=&ref=home&rtn=0&outboundaltsenabled=false&inboundaltsenabled=false"
+        }
+      ],
+      "outLeg": {
+        "title": "Heenvlucht: Amsterdam → Sorong",
+        "summary": "33u 20 • 3 tussenstops (BOM, CGK, UPG) • Aankomst za 6 feb 2027 06:00",
+        "arrival": "za 6 feb 2027 06:00",
+        "duration": "33u 20",
+        "steps": [
+          {
+            "kind": "leg",
+            "dep": "12:40",
+            "arr": "02:30+1",
+            "dur": "9u 20",
+            "from": "AMS Amsterdam Schiphol",
+            "to": "BOM Mumbai (T2)",
+            "airline": "IndiGo",
+            "fn": "6E22",
+            "bag": "10 kg ruim (bundel)*",
+            "cab": "7 kg cabin"
+          },
+          {
+            "kind": "layover",
+            "dur": "3u 55",
+            "layKind": "normal",
+            "text": "Mumbai (BOM T2) — normale IndiGo-overstap (check vooraf India-transitvisumregels)."
+          },
+          {
+            "kind": "leg",
+            "dep": "06:25",
+            "arr": "14:45",
+            "dur": "6u 50",
+            "from": "BOM Mumbai (T2)",
+            "to": "CGK Jakarta (Soekarno-Hatta)",
+            "airline": "IndiGo",
+            "fn": "6E1601",
+            "bag": "10 kg ruim (bundel)*",
+            "cab": "7 kg cabin"
+          },
+          {
+            "kind": "layover",
+            "dur": "6u 45",
+            "layKind": "self",
+            "text": "Jakarta (CGK T2 → T1B via gratis Skytrain) — immigratie, koffer ophalen & opnieuw inchecken bij Lion Air."
+          },
+          {
+            "kind": "leg",
+            "dep": "21:30",
+            "arr": "00:55+1",
+            "dur": "2u 25",
+            "from": "CGK Jakarta (T1B)",
+            "to": "UPG Makassar",
+            "airline": "Lion Air",
+            "fn": "JT940",
+            "bag": "10 kg ruim (Lion limiet)",
+            "cab": "7 kg cabin"
+          },
+          {
+            "kind": "layover",
+            "dur": "1u 45",
+            "layKind": "normal",
+            "text": "Makassar (UPG) — binnenlandse Lion Air-doorverbinding (zelfde vluchtnummer JT940)."
+          },
+          {
+            "kind": "leg",
+            "dep": "02:40",
+            "arr": "06:00",
+            "dur": "2u 20",
+            "from": "UPG Makassar",
+            "to": "SOQ Sorong (Domine Eduard Osok)",
+            "airline": "Lion Air",
+            "fn": "JT940",
+            "bag": "10 kg ruim (Lion limiet)",
+            "cab": "7 kg cabin"
+          }
+        ]
+      },
+      "meta": {
+        "win": "6feb"
+      }
+    },
+    {
+      "id": "out-azey-tue2",
+      "pick": false,
+      "badge": "3 stops · tas +€ 35",
+      "badgeTone": "amber",
+      "dateLabel": "Di 2 feb",
+      "depDate": "2027-02-02",
+      "airline": "ITA + Etihad + Garuda",
+      "single": true,
+      "transferType": "single",
+      "routeShort": "AMS → FCO → AUH → CGK → SOQ",
+      "timesShort": "17:55 → Do 4 feb 06:20",
+      "durLabel": "28u 25",
+      "durMin": 1705,
+      "stops": 3,
+      "bagLabel": "25 kg (+€ 35)",
+      "bagKg": 25,
+      "price": 911,
+      "platforms": [
+        "Skyscanner (Gotogate) € 876* + € 35 = € 911",
+        "Google € 867* (0 kg)"
+      ],
+      "notes": [
+        "Beschermd 1-ticket, maar 3 tussenstops en ruimbagage kost +€ 35 bij Gotogate (totaal € 911).",
+        "Qatar + Garuda (€ 910 op di 2 feb) heeft 1 tussenstop minder en 25 kg direct inbegrepen."
+      ],
+      "links": [
+        {
+          "label": "Skyscanner (€ 876*)",
+          "url": "https://www.skyscanner.nl/transport/vluchten/ams/soq/270202/?adultsv2=1&cabinclass=economy&childrenv2=&ref=home&rtn=0&outboundaltsenabled=false&inboundaltsenabled=false",
+          "primary": true
+        },
+        {
+          "label": "Google Flights (€ 867*)",
+          "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTAyagcIARIDQU1TcgcIARIDU09RQAFIAXABggELCP___________wGYAQI&curr=EUR"
+        }
+      ],
+      "outLeg": {
+        "title": "Heenvlucht: Amsterdam → Sorong",
+        "summary": "28u 25 • 3 tussenstops (FCO, AUH, CGK) • Aankomst do 4 feb 2027 06:20",
+        "arrival": "do 4 feb 2027 06:20",
+        "duration": "28u 25",
+        "steps": [
+          {
+            "kind": "leg",
+            "dep": "17:55",
+            "arr": "20:10",
+            "dur": "2u 15",
+            "from": "AMS Amsterdam Schiphol",
+            "to": "FCO Rome (Fiumicino)",
+            "airline": "Etihad (uitgevoerd door ITA Airways AZ109)",
+            "fn": "EY2801",
+            "bag": "25 kg bij +€ 35 (0 kg basis*)",
+            "cab": "7 kg cabin"
+          },
+          {
+            "kind": "layover",
+            "dur": "1u 50",
+            "layKind": "normal",
+            "text": "Rome (FCO) — normale overstap."
+          },
+          {
+            "kind": "leg",
+            "dep": "22:00",
+            "arr": "07:05+1",
+            "dur": "6u 05",
+            "from": "FCO Rome (Fiumicino)",
+            "to": "AUH Abu Dhabi",
+            "airline": "Etihad Airways",
+            "fn": "EY84",
+            "bag": "25 kg bij +€ 35 (0 kg basis*)",
+            "cab": "7 kg cabin"
+          },
+          {
+            "kind": "layover",
+            "dur": "1u 40",
+            "layKind": "normal",
+            "text": "Abu Dhabi (AUH) — normale Etihad-overstap."
           },
           {
             "kind": "leg",
@@ -2703,9 +2926,9 @@
             "dur": "8u 35",
             "from": "AUH Abu Dhabi",
             "to": "CGK Jakarta (T3)",
-            "airline": "Etihad Airways (op. by Hi Fly)",
+            "airline": "Etihad (uitgevoerd door Hi Fly)",
             "fn": "EY472",
-            "bag": "1 × 23 kg (bij € 904)",
+            "bag": "25 kg bij +€ 35 (0 kg basis*)",
             "cab": "7 kg cabin"
           },
           {
@@ -2720,109 +2943,16 @@
             "arr": "06:20",
             "dur": "4u 10",
             "from": "CGK Jakarta (T3)",
-            "to": "SOQ Sorong",
-            "airline": "Etihad (op. by Garuda)",
-            "fn": "EY7076 / GA682",
-            "bag": "1 × 23 kg (bij € 904)",
+            "to": "SOQ Sorong (Domine Eduard Osok)",
+            "airline": "Etihad (uitgevoerd door Garuda GA682)",
+            "fn": "EY7076",
+            "bag": "25 kg bij +€ 35 (0 kg basis*)",
             "cab": "7 kg cabin"
           }
         ]
       },
       "meta": {
-        "win": "A"
-      }
-    },
-    {
-      "id": "out-qr-fri5",
-      "pick": false,
-      "badge": "14:00 ferry zo 7 feb (krap)",
-      "badgeTone": "green",
-      "dateLabel": "Vr 5 feb",
-      "depDate": "2027-02-05",
-      "airline": "Qatar Airways + Garuda",
-      "single": true,
-      "transferType": "single",
-      "routeShort": "AMS → DOH → DPS → SOQ",
-      "timesShort": "21:50 → Zo 7 feb 12:10",
-      "durLabel": "30u 20",
-      "durMin": 1820,
-      "stops": 2,
-      "bagLabel": "1 × 25 kg",
-      "bagKg": 25,
-      "price": 966,
-      "platforms": [
-        "Skyscanner € 966",
-        "Qatar direct € 1.007",
-        "Trip € 1.028"
-      ],
-      "notes": [
-        "Enige 1-ticket optie bij vertrek op vrijdagavond 5 feb. Landt zo 7 feb 12:10 (krap voor 14:00 ferry)."
-      ],
-      "links": [
-        {
-          "label": "Skyscanner (€ 966)",
-          "url": "https://www.skyscanner.nl/transport/vluchten/ams/soq/270205/itinerary/H4sIAAAAAAAA_2XMwQrCMBAEUGtpmm4FpaBITsHTIgjpplmzPXmu__8LXvwJaZtawdPMHObBK4MnAGgJgYPrumbqfPcxkKn1e3_Yngt7RLqkoazC4qpuvhUvlLLPKXaPbNgs2AysmBPz_WuEFTsh_mPCbsIG-AGaGqqWIrM48qaagdLqxSrtDmG0iKKnlH3OkUfrA7wZZjjpAAAA?adultsv2=1&cabinclass=economy&rtn=0&outboundaltsenabled=false&inboundaltsenabled=false",
-          "primary": true
-        }
-      ],
-      "outLeg": {
-        "title": "Heenvlucht: Amsterdam → Sorong",
-        "summary": "30u 20 • 2 tussenstops (DOH, DPS) • Aankomst zo 7 feb 2027 12:10",
-        "arrival": "zo 7 feb 2027 12:10",
-        "duration": "30u 20",
-        "steps": [
-          {
-            "kind": "leg",
-            "dep": "21:50",
-            "arr": "06:05+1",
-            "dur": "6u 15",
-            "from": "AMS Amsterdam Schiphol",
-            "to": "DOH Doha (Hamad)",
-            "airline": "Qatar Airways",
-            "fn": "QR284",
-            "bag": "1 × 25 kg ruim",
-            "cab": "7 kg cabin"
-          },
-          {
-            "kind": "layover",
-            "dur": "2u 05",
-            "layKind": "normal",
-            "text": "Doha (DOH) — vlotte normale Qatar-overstap."
-          },
-          {
-            "kind": "leg",
-            "dep": "08:10",
-            "arr": "22:40",
-            "dur": "9u 30",
-            "from": "DOH Doha",
-            "to": "DPS Denpasar (Bali)",
-            "airline": "Qatar Airways",
-            "fn": "QR960",
-            "bag": "1 × 25 kg ruim",
-            "cab": "7 kg cabin"
-          },
-          {
-            "kind": "layover",
-            "dur": "9u 20",
-            "layKind": "normal",
-            "text": "Denpasar (DPS) — nachtoverstap op 1 ticket."
-          },
-          {
-            "kind": "leg",
-            "dep": "08:00+1",
-            "arr": "12:10",
-            "dur": "3u 10",
-            "from": "DPS Denpasar (Bali)",
-            "to": "SOQ Sorong",
-            "airline": "Garuda Indonesia",
-            "fn": "GA686",
-            "bag": "20 kg ruim",
-            "cab": "7 kg cabin"
-          }
-        ]
-      },
-      "meta": {
-        "win": "B"
+        "win": "4feb"
       }
     }
   ],
