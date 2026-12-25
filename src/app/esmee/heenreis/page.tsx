@@ -23,20 +23,20 @@ export default function HeenreisPage() {
         <span className="esmee-pill mark">Huidig plan · Jesse (vlucht nog niet geboekt)</span>
         <h1>Heenreis naar Sorong &amp; AOW bij Scuba Republic</h1>
         <p className="esmee-lead">
-          <strong>Samenvatting &amp; aanbeveling (heenvluchten hercontrole 22 dec 2026):</strong> Scuba Republic (SSI, 20 min vanaf Waisai) is de beste keuze voor de AOW-cursus (€ 461 voor cursus + 3 nachten + boot naar Kri). Voor aankomst <strong>4–6 feb 2027</strong> is <strong>Garuda/KLM do 4 feb (€ 825, 2×23 kg, nog 2 stoelen!)</strong> of <strong>Garuda 1-stop ma 1 feb (€ 799 + € 20 Sorong)</strong> de beste 1-ticket optie; met self-transfer is <strong>Etihad + Garuda via Bali (€ 592† – € 597† Trip.com / € 650 Kiwi)</strong> nu het voordeligst.
+          <strong>Samenvatting &amp; aanbeveling (retourvluchten hercontrole 25 dec 2026):</strong> Vertrek op <strong>do 4 feb</strong> blijft goedkoper dan wo 3 feb (€ 1.277 vs € 1.320). Na de Misool-boot (eindigt <strong>wo 3 mrt</strong>) is <strong>di 9 mrt</strong> (6 dgn marge) het voordeligst: <strong>Turkish + Garuda € 1.197</strong> (1 ticket, 20 kg) of <strong>Garuda/KLM € 1.234</strong> (1 ticket, 2×23 kg). Voor <strong>≤ 30 dgn e-VOA</strong> is <strong>vr 5 mrt (€ 1.277)</strong> de beste 1-ticket optie. Losse heenvluchten (22 dec): vanaf € 592† (self-transfer) of € 799 (Garuda).
         </p>
         <div className="esmee-stats">
           <div className="esmee-stat">
-            <div className="esmee-stat-lbl">Beste 1-ticket heen</div>
-            <div className="esmee-stat-val">€ 799</div>
+            <div className="esmee-stat-lbl">Beste 1-ticket retour</div>
+            <div className="esmee-stat-val">€ 1.197</div>
           </div>
           <div className="esmee-stat">
-            <div className="esmee-stat-lbl">Goedkoopst (self-transfer)</div>
-            <div className="esmee-stat-val">€ 592</div>
+            <div className="esmee-stat-lbl">Garuda/KLM (2×23 kg)</div>
+            <div className="esmee-stat-val">€ 1.234</div>
           </div>
           <div className="esmee-stat">
-            <div className="esmee-stat-lbl">Beste retour (12 dec)</div>
-            <div className="esmee-stat-val">€ 1.135</div>
+            <div className="esmee-stat-lbl">Goedkoopst (self-tr.)</div>
+            <div className="esmee-stat-val">€ 1.146</div>
           </div>
           <div className="esmee-stat">
             <div className="esmee-stat-lbl">AOW + 3n Scuba Rep.</div>
@@ -64,7 +64,7 @@ export default function HeenreisPage() {
 
       <section>
         <div className="esmee-section-head">
-          <h2>Alle 30 onderzochte vluchten (heenvluchten bijgewerkt 22 dec 2026; retour/terug 12 dec 2026)</h2>
+          <h2>Alle 29 onderzochte vluchten (retour 25 dec 2026; heen 22 dec 2026; terug 12 dec 2026)</h2>
           <p className="esmee-muted">Klik op een rij voor het volledige Skyscanner-stappenplan per vlucht, overstap en bagage in kg.</p>
         </div>
         <FlightExplorer

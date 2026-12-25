@@ -9,36 +9,36 @@ const data = raw as {
 
 export const RA_FLIGHT_PICKS: FlightPickCard[] = [
   {
-    tableKey: "heen",
-    flightId: "out-ga-thu4",
-    tag: "Beste 1-ticket heen (za 6 feb)",
-    title: "Garuda / KLM (2×23 kg · 2 stoelen!)",
-    meta: "Do 4 feb 20:25 → za 6 feb 06:20 · 09:00 ferry",
-    price: 825,
-  },
-  {
-    tableKey: "heen",
-    flightId: "out-ga-mon1",
-    tag: "Goedkoopste 1-ticket (1-stop)",
-    title: "Garuda ma 1 feb (+€ 20 Sorong)",
-    meta: "Nonstop GA89 · −€ 85 vs 12 dec · do 4 feb ferry",
-    price: 799,
-  },
-  {
-    tableKey: "heen",
-    flightId: "out-eyga-tue2",
-    tag: "Goedkoopst met 23–25 kg",
-    title: "Etihad + Garuda via Bali (self-tr.)",
-    meta: "Di 2 feb (€ 592†) / wo 3 feb (€ 597†) · 14:00 ferry",
-    price: 592,
+    tableKey: "retour",
+    flightId: "rt-tkga-4-9",
+    tag: "Goedkoopste 1-ticket retour (25 dec)",
+    title: "Turkish + Garuda (20 kg · 6 dgn marge)",
+    meta: "Do 4 feb – di 9 mrt · Nyepi-vrij via CGK",
+    price: 1197,
   },
   {
     tableKey: "retour",
-    flightId: "rt-ga-4-12",
-    tag: "Retour · Beste comfort (12 dec)",
-    title: "Garuda / KLM (1 ticket, 2×23 kg)",
-    meta: "Do 4 feb – vr 12 mrt · 13:30 terug (geen hotel)",
-    price: 1200,
+    flightId: "rt-ga-4-9",
+    tag: "Beste comfort retour (25 dec)",
+    title: "Garuda / KLM (2×23 kg · 1 ticket)",
+    meta: "Do 4 feb – di 9 mrt · 25u55 heen / 30u05 terug",
+    price: 1234,
+  },
+  {
+    tableKey: "retour",
+    flightId: "rt-ga-4-5",
+    tag: "≤ 30 dgn e-VOA retour (25 dec)",
+    title: "Garuda / KLM (2 dgn marge · 2×23 kg)",
+    meta: "Do 4 feb – vr 5 mrt · geen visumverlenging",
+    price: 1277,
+  },
+  {
+    tableKey: "retour",
+    flightId: "rt-eyjt-4-9",
+    tag: "Goedkoopst totaal (self-transfer)",
+    title: "Etihad + Lion via Bali (25 / 10 kg)",
+    meta: "Do 4 feb – di 9 mrt (€ 1.166 op za 6 mrt)",
+    price: 1146,
   },
 ];
 
@@ -46,15 +46,15 @@ export const RA_FLIGHT_TABLES: FlightTableConfig[] = [
   {
     key: "retour",
     title: "1. Retourvluchten (AMS ⇄ SOQ)",
-    subtitle: "Peildatum 12 dec 2026 · 1 volwassene · alle vluchten zijn volledige retourtjes op 1 boeking.",
+    subtitle: "Hercontrole 25 dec 2026 · heen do 4 feb (controle wo 3 feb) · terug 5–9 mrt 2027 (2–6 dgn marge na Misool-boot 3 mrt) · Skyscanner, Trip.com & Momondo.",
     directionLabel: "Retour",
     rows: data.retour,
     extraFilter: {
-      label: "Filter",
+      label: "Marge / visum",
       field: "win",
       options: [
-        { value: "B", label: "Waisai 7 feb" },
-        { value: "A", label: "Waisai 4 feb" },
+        { value: "voa", label: "≤ 30 dgn e-VOA" },
+        { value: "ext", label: "> 30 dgn (verlengen)" },
       ],
     },
   },
@@ -86,17 +86,17 @@ export const RA_FLIGHT_TABLES: FlightTableConfig[] = [
 export const RA_FLIGHT_ALERTS = [
   {
     tone: "blue" as const,
-    title: "Enkele reis (22 dec) vs. retour (12 dec)",
-    text: "Losse heenvluchten AMS → SOQ (aankomst Scuba Republic 4–6 feb) kosten nu € 592 – € 910. Vlieg je na de Misool-boot (3 mrt) door naar de jungle? Kies dan een enkele heenreis (Garuda € 799 1-stop / € 825 do 4 feb, of Etihad+Garuda via Bali € 592†). †Controleer bij Trip.com in de laatste stap of ruimbagage écht inbegrepen is (het € 575/€ 580-tarief rekent € 138 extra).",
+    title: "Retour hercontrole 25 dec 2026 (na Misool-boot 3 mrt)",
+    text: "Do 4 feb blijft goedkoper dan wo 3 feb (€ 1.277 vs € 1.320 voor vr 5 mrt). Di 9 mrt (6 dgn marge) is het goedkoopst: Turkish + Garuda € 1.197 (20 kg, 1 ticket), Garuda/KLM € 1.234 (2×23 kg, 1 ticket) of Etihad + Lion € 1.146 (self-transfer via Bali).",
   },
   {
     tone: "amber" as const,
-    title: "Imlek-drukte (5–6 feb) & 10 kg Lion Air",
-    text: "Losse binnenlandse GA682 CGK→SOQ steeg op vr 5 & za 6 feb al naar € 631–€ 638. Op do 4 feb zijn er nog maar 2 stoelen bij Trip.com (€ 863) en Kiwi (€ 897) voor Garuda/KLM. Lion Air geeft slechts 10 kg ruimbagage gratis; voor aankomst Scuba Republic za 6 feb moet je landing op za 6 feb ≤ 12:15 zijn.",
+    title: "Marge, e-VOA (30 dgn) & 10 kg Lion Air",
+    text: "De Misool-boot eindigt wo 3 mrt. Vr 5 mrt (€ 1.277, 2 dgn marge) blijft binnen de 30-dagen e-VOA (bespaart ≈ € 25); zo 7 mrt (€ 1.253) geeft 4 dgn marge en di 9 mrt (€ 1.197–€ 1.234) 6 dgn marge (+1× e-VOA verlengen). Let op: Lion Air geeft slechts 10 kg ruimbagage gratis.",
   },
   {
     tone: "red" as const,
-    title: "Nyepi (ma 8 mrt 2027) & BRU/DUS/EIN",
-    text: "Op ma 8 mrt 2027 is Bali (DPS) 24 uur dicht i.v.m. Nyepi (routes via Jakarta CGK hebben geen last). BRU en DUS kloppen AMS niet (1-ticket vanaf € 1.176, middag 15:10) en Eindhoven (EIN) heeft 0 bruikbare vluchten.",
+    title: "Nyepi (ma 8 mrt 2027) & do 4 mrt krap",
+    text: "Op ma 8 mrt 2027 is Bali (DPS) 24 uur dicht i.v.m. Nyepi. Vermijd de CZ+AK+SJ+JT self-transfer (€ 1.184) die 8 mrt via DPS gaat; Turkish + Garuda (€ 1.354) en Garuda via CGK zijn Nyepi-vrij. Do 4 mrt (€ 1.416) heeft maar 1 dag marge en een 54u30 terugreis.",
   },
 ];

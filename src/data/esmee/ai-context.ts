@@ -97,7 +97,7 @@ export function buildTravelResearchContext(currentPath?: string): string {
 
   sections.push(
     [
-      "# VLUCHTEN AMSTERDAM ⇄ SORONG (heenvluchten bijgewerkt 22 dec 2026; retour & losse terug 12 dec 2026)",
+      "# VLUCHTEN AMSTERDAM ⇄ SORONG (retour bijgewerkt 25 dec 2026; heenvluchten 22 dec 2026; losse terug 12 dec 2026)",
       ...RA_FLIGHT_TABLES.flatMap((t) => [
         `## ${t.title}`,
         ...t.rows.map(compactFlight),
